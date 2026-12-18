@@ -13,9 +13,9 @@ html[data-theme=light]{
   --bg:#FFFFFF; --bg-rgb:255,255,255; --bg-2:#F5F5F7; --card:#FFFFFF; --card-2:#F5F5F7;
   --fg:#1D1D1F; --fg-rgb:29,29,31; --fg-2:#424245; --fg-3:#6E6E73; --fg-4:#86868B;
   --line:#E5E5EA; --line-2:#D2D2D7;
-  --g:#3BF08A; --g-rgb:59,240,138; --g-dim:rgba(59,240,138,.22); --g-line:#3BF08A; --g-text:#1D1D1F; --neg:#D70015;
+  --g:#3BF08A; --g-rgb:59,240,138; --g-dim:transparent; --g-line:#3BF08A; --g-text:#3BF08A; --neg:#D70015;
   --hi-rgb:0,0,0; --on-fg:#FFFFFF; --on-g:#03130A; --btn-hover:#000000; --thumb:#FFFFFF; --tip-rgb:255,255,255;
-  --s1:#FFFFFF; --s2:#FFFFFF; --s3:#FFFFFF; --g-tint:#EAFDF1; --warn:#B25000; --foot:#F5F5F7; --av1:#FFFFFF; --av2:#F5F5F7;
+  --s1:#FFFFFF; --s2:#FFFFFF; --s3:#FFFFFF; --g-tint:#FFFFFF; --warn:#B25000; --foot:#F5F5F7; --av1:#FFFFFF; --av2:#F5F5F7;
   --sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',Arial,sans-serif;
 }
 /* Apple-style rhythm: white and #F5F5F7 bands, borderless white tiles, soft shadow */
@@ -425,12 +425,14 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 @media (max-width:1100px){.app-shell{grid-template-columns:minmax(0,1fr)}.feat{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px}.feat button{display:block;white-space:nowrap;padding:10px 16px;border-color:var(--line-2);border-radius:999px}.feat button .n,.feat button span.d{display:none}.feat button b{font-size:14px}}
 @media (max-width:600px){#appFrame{height:680px}.device-bar .btn{display:none}}
 
-/* Light: electric green from the dark theme. Fills and lines use it as-is; green labels become a green marker with dark ink so they stay legible on white. */
-html[data-theme=light] .m-delta,html[data-theme=light] .arch-detail li i,html[data-theme=light] .story-txt .tag,html[data-theme=light] .math b,html[data-theme=light] .pc .role,html[data-theme=light] .badge.g,html[data-theme=light] .log b,html[data-theme=light] .qa .ans .r,html[data-theme=light] .feat button.on .n{background:#3BF08A;color:#03130A;padding:1px 6px;border-radius:4px;display:inline-block;width:fit-content;max-width:max-content;height:auto;align-self:flex-start;justify-self:start;line-height:1.5;box-shadow:none}
-html[data-theme=light] .badge.g{border-color:#3BF08A}
-html[data-theme=light] .m-pills button.on{background:#3BF08A;border-color:#3BF08A;color:#03130A}
-html[data-theme=light] .gate .shield{background:#3BF08A;border-color:#3BF08A;color:#03130A}
-html[data-theme=light] .ind-tabs button.on{border-color:#3BF08A;border-bottom-width:3px}
-html[data-theme=light] .tam-c a:hover,html[data-theme=light] .foot-row a:hover{color:#1D1D1F;border-color:#3BF08A}
-html[data-theme=light] .brand-dot,html[data-theme=light] .dot{box-shadow:0 0 0 3px rgba(59,240,138,.25)}
-html[data-theme=light] .feat button.on .n{align-self:start;padding:1px 5px}
+
+/* Light: dark-theme electric green as lettering; no tinted green fills */
+html[data-theme=light] .h2 .mute,html[data-theme=light] .story-txt h3 .mute{color:#3BF08A}
+html[data-theme=light] .m-delta,html[data-theme=light] .arch-detail li i,html[data-theme=light] .story-txt .tag,html[data-theme=light] .math b,html[data-theme=light] .pc .role,html[data-theme=light] .badge.g,html[data-theme=light] .log b,html[data-theme=light] .qa .ans .r,html[data-theme=light] .feat button.on .n{color:#3BF08A;font-weight:600;background:none}
+html[data-theme=light] .m-pills button.on{background:#FFFFFF;border-color:#3BF08A;color:#3BF08A;font-weight:600}
+html[data-theme=light] .gate .shield{background:#FFFFFF;border-color:#3BF08A;color:#3BF08A}
+html[data-theme=light] .feat button.on{background:#FFFFFF;border-color:#3BF08A;box-shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.12)}
+html[data-theme=light] .mc.on{background:#FFFFFF;border-color:#3BF08A}
+html[data-theme=light] .ind-tabs button.on{border-color:#3BF08A;color:#1D1D1F}
+html[data-theme=light] .tam-c a:hover,html[data-theme=light] .foot-row a:hover{color:#3BF08A;border-color:#3BF08A}
+html[data-theme=light] .brand-dot,html[data-theme=light] .dot{box-shadow:none}

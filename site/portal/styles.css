@@ -6,7 +6,7 @@
 }
 html[data-theme=light]{
   --bg:#F5F5F7; --surface:#FFFFFF; --surface-2:#F5F5F7; --ink:#1D1D1F; --ink-2:#424245; --ink-3:#6E6E73; --line:#E5E5EA;
-  --accent:#3BF08A; --accent-soft:rgba(59,240,138,.28); --brass:#3BF08A; --brass-soft:rgba(59,240,138,.28); --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#3BF08A;
+  --accent:#3BF08A; --accent-soft:#F5F5F7; --brass:#3BF08A; --brass-soft:#F5F5F7; --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#3BF08A;
   --shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.1); --on-accent:#03130A;
   --font-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Helvetica Neue',sans-serif; --font-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Helvetica Neue',sans-serif;
 }
@@ -140,6 +140,8 @@ input[type=text],input[type=number],select,textarea{width:100%;font:inherit;back
   .top h1{font-size:26px}.arch{grid-template-columns:repeat(3,1fr)}.gate{grid-template-columns:105px 1fr 40px}
 }
 
-/* Light: electric green fills; green text reads as dark ink so it stays legible on white */
-html[data-theme=light] a,html[data-theme=light] .back-site:hover,html[data-theme=light] .nav button.on,html[data-theme=light] .tag.live,html[data-theme=light] .chip:hover,html[data-theme=light] .st.done,html[data-theme=light] .st.wait,html[data-theme=light] .path div.now,html[data-theme=light] .arch .full{color:#03130A}
-html[data-theme=light] .pos,html[data-theme=light] .up,html[data-theme=light] .iq .lvl,html[data-theme=light] .tag.sim,html[data-theme=light] .trace .ok,html[data-theme=light] .badge .ic,html[data-theme=light] .mtabs button.on{color:#03130A}
+
+/* Light: green lettering, neutral fills */
+html[data-theme=light] .nav button.on,html[data-theme=light] .mtabs button.on{background:#F5F5F7;color:#3BF08A}
+html[data-theme=light] .tag.live,html[data-theme=light] .tag.sim,html[data-theme=light] .st.done,html[data-theme=light] .st.wait{background:#FFFFFF;box-shadow:inset 0 0 0 1px #3BF08A;color:#3BF08A}
+html[data-theme=light] .pos,html[data-theme=light] .trace .ok,html[data-theme=light] .path div.now,html[data-theme=light] .arch .full{font-weight:600}

@@ -13,7 +13,7 @@ html[data-theme=light]{
   --bg:#FFFFFF; --bg-rgb:255,255,255; --bg-2:#F5F5F7; --card:#FFFFFF; --card-2:#F5F5F7;
   --fg:#1D1D1F; --fg-rgb:29,29,31; --fg-2:#424245; --fg-3:#6E6E73; --fg-4:#86868B;
   --line:#E5E5EA; --line-2:#D2D2D7;
-  --g:#83FC6D; --g-rgb:131,252,109; --g-dim:transparent; --g-line:#83FC6D; --g-text:#83FC6D; --neg:#D70015;
+  --g:#34A824; --g-rgb:52,168,36; --g-dim:transparent; --g-line:#34A824; --g-text:#34A824; --neg:#D70015;
   --hi-rgb:0,0,0; --on-fg:#FFFFFF; --on-g:#03130A; --btn-hover:#000000; --thumb:#FFFFFF; --tip-rgb:255,255,255;
   --s1:#FFFFFF; --s2:#FFFFFF; --s3:#FFFFFF; --g-tint:#FFFFFF; --warn:#B25000; --foot:#F5F5F7; --av1:#FFFFFF; --av2:#F5F5F7;
   --sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',Arial,sans-serif;
@@ -427,12 +427,12 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 
 
 /* Light: dark-theme electric green as lettering; no tinted green fills */
-html[data-theme=light] .h2 .mute,html[data-theme=light] .story-txt h3 .mute{color:#83FC6D}
-html[data-theme=light] .m-delta,html[data-theme=light] .arch-detail li i,html[data-theme=light] .story-txt .tag,html[data-theme=light] .math b,html[data-theme=light] .pc .role,html[data-theme=light] .badge.g,html[data-theme=light] .log b,html[data-theme=light] .qa .ans .r,html[data-theme=light] .feat button.on .n{color:#83FC6D;font-weight:600;background:none}
-html[data-theme=light] .m-pills button.on{background:#FFFFFF;border-color:#83FC6D;color:#83FC6D;font-weight:600}
-html[data-theme=light] .gate .shield{background:#FFFFFF;border-color:#83FC6D;color:#83FC6D}
-html[data-theme=light] .feat button.on{background:#FFFFFF;border-color:#83FC6D;box-shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.12)}
-html[data-theme=light] .mc.on{background:#FFFFFF;border-color:#83FC6D}
-html[data-theme=light] .ind-tabs button.on{border-color:#83FC6D;color:#1D1D1F}
-html[data-theme=light] .tam-c a:hover,html[data-theme=light] .foot-row a:hover{color:#83FC6D;border-color:#83FC6D}
+html[data-theme=light] .h2 .mute,html[data-theme=light] .story-txt h3 .mute{color:#34A824}
+html[data-theme=light] .m-delta,html[data-theme=light] .arch-detail li i,html[data-theme=light] .story-txt .tag,html[data-theme=light] .math b,html[data-theme=light] .pc .role,html[data-theme=light] .badge.g,html[data-theme=light] .log b,html[data-theme=light] .qa .ans .r,html[data-theme=light] .feat button.on .n{color:#34A824;font-weight:600;background:none}
+html[data-theme=light] .m-pills button.on{background:#FFFFFF;border-color:#34A824;color:#34A824;font-weight:600}
+html[data-theme=light] .gate .shield{background:#FFFFFF;border-color:#34A824;color:#34A824}
+html[data-theme=light] .feat button.on{background:#FFFFFF;border-color:#34A824;box-shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.12)}
+html[data-theme=light] .mc.on{background:#FFFFFF;border-color:#34A824}
+html[data-theme=light] .ind-tabs button.on{border-color:#34A824;color:#1D1D1F}
+html[data-theme=light] .tam-c a:hover,html[data-theme=light] .foot-row a:hover{color:#34A824;border-color:#34A824}
 html[data-theme=light] .brand-dot,html[data-theme=light] .dot{box-shadow:none}

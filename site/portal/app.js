@@ -433,6 +433,8 @@ RENDER.research = () => {
 };
 
 // ---------- boot ----------
-nav(); go("today");
+const fromHash = () => { const v = location.hash.slice(1); return VIEWS.some(x => x[0] === v) ? v : null; };
+nav(); go(fromHash() || "today");
+window.addEventListener("hashchange", () => { const v = fromHash(); if (v && v !== state.view) go(v); });
 IRMoE.load("moe-weights.json").then(() => { if (state.view === "model") RENDER.model(); }).catch(e => console.error(e));
 })();

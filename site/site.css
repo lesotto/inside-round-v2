@@ -363,3 +363,22 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
+
+/* member app */
+.app-shell{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+.feat{display:flex;flex-direction:column;gap:4px}
+.feat button{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;text-align:left;padding:16px 16px;border-radius:16px;border:1px solid transparent;transition:background .25s,border-color .25s}
+.feat button .n{font-family:var(--mono);font-size:11px;color:var(--fg-3);padding-top:3px;grid-row:span 2}
+.feat button b{font-weight:400;font-size:18px;letter-spacing:-.02em}
+.feat button span.d{font-size:13px;color:var(--fg-3);line-height:1.45;max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.feat button:hover{background:rgba(255,255,255,.03)}
+.feat button.on{background:rgba(59,240,138,.06);border-color:rgba(59,240,138,.28)}
+.feat button.on .n{color:var(--g)}
+.feat button.on span.d{max-height:80px}
+.device{border:1px solid var(--line-2);border-radius:22px;overflow:hidden;background:#0A0A0A;box-shadow:0 40px 120px -40px rgba(59,240,138,.18)}
+.device-bar{display:flex;align-items:center;gap:8px;padding:10px 12px 10px 16px;border-bottom:1px solid var(--line)}
+.device-bar>span{width:9px;height:9px;border-radius:50%;background:rgba(244,244,242,.16)}
+.device-bar p{flex:1;margin:0 8px;font-family:var(--mono);font-size:11.5px;color:var(--fg-3);letter-spacing:.04em;background:rgba(255,255,255,.04);border-radius:999px;padding:7px 14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#appFrame{display:block;width:100%;height:760px;border:0;background:#050505}
+@media (max-width:1100px){.app-shell{grid-template-columns:minmax(0,1fr)}.feat{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px}.feat button{display:block;white-space:nowrap;padding:10px 16px;border-color:var(--line-2);border-radius:999px}.feat button .n,.feat button span.d{display:none}.feat button b{font-size:14px}}
+@media (max-width:600px){#appFrame{height:680px}.device-bar .btn{display:none}}

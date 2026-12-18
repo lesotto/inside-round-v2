@@ -60,7 +60,7 @@ $$("#mnav a").forEach(a => a.addEventListener("click", () => setMenu(false)));
 window.addEventListener("keydown", e => { if (e.key === "Escape") { setMenu(false); closeViewer(); } });
 
 /* ---------- reveal on scroll ---------- */
-$$(".sec-head, .metrics, .arch, .story, .tam, .grow, .people, .docs, .dr").forEach(el => el.classList.add("reveal"));
+$$(".sec-head, .app-shell, .metrics, .arch, .story, .tam, .grow, .people, .docs, .dr").forEach(el => el.classList.add("reveal"));
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   e.target.classList.add("in");
@@ -309,11 +309,32 @@ const ROAD = [
 ];
 $("#road").innerHTML = ROAD.map(r => `<li class="${r.now ? "now" : ""}"><span class="when">${r.w}</span><h4>${r.h}</h4><p>${r.p}</p></li>`).join("");
 
+
+/* ---------- MEMBER APP ---------- */
+const FEATS = [
+  ["today", "Today", "Daily briefing: portfolio value, net TVPI, IRR, DPI, the news feed on every holding and what needs you today."],
+  ["deals", "Deal room", "Review each open deal on its own: memo, terms, risks, a returns calculator and a guided commit flow."],
+  ["portfolio", "Portfolio", "Every past investment, marked and tracked, with cash flows, multiples and company detail."],
+  ["ask", "Ask", "Ask anything about a deal or your account. The expert router picks the right specialist and cites sources."],
+  ["autopilot", "Autopilot", "Watch the back office run: investor relations, books, compliance, fund admin and legal, with approvals."],
+  ["iq", "Venture IQ", "Levels, XP, streaks and lessons that build venture skill toward co-lead and board roles."],
+  ["model", "Model lab", "Test the IR-MoE-6 mixture-of-experts model live and see its routing and accuracy."],
+  ["research", "Research", "Market landscape, competitor pricing and the securities rules the platform is built on, with sources."],
+];
+$("#featList").innerHTML = FEATS.map((f, i) => `<button role="tab" data-v="${f[0]}" class="${i ? "" : "on"}"><span class="n">0${i + 1}</span><b>${f[1]}</b><span class="d">${f[2]}</span></button>`).join("");
+const frame = $("#appFrame");
+$$("#featList button").forEach(b => b.onclick = () => {
+  const v = b.dataset.v;
+  $$("#featList button").forEach(x => x.classList.toggle("on", x === b));
+  $("#featUrl").textContent = "insideround.app/" + v; $("#featOpen").href = "portal/index.html#" + v;
+  try { frame.contentWindow.location.hash = v; } catch (e) { frame.src = "portal/index.html#" + v; }
+});
+
 /* ---------- PEOPLE ---------- */
 const PEOPLE = {
   mgmt: [
     { i: "C", n: "Chad", r: "Founder & Managing Partner", b: "Built a deal-by-deal investing practice for corporate professionals, including the Starbridge syndicate. Chairs the investment committee and sets member standards." },
-    { i: "LO", n: "Les Ottolenghi", r: "Co-founder · Technology & AI (proposed)", b: "Former CIO and technology executive. Designs governed AI agent systems at FuzeBox and leads the IR-MoE-6 model and automated back office." },
+    { i: "—", n: "Chief Technology & AI Officer", r: "Open seat · search underway", b: "Owns the member app, the IR-MoE-6 model, the automated back office and the audit trail behind every agent action.", open: true },
     { i: "—", n: "Chief Compliance Officer", r: "Open seat · search underway", b: "Owns exempt reporting adviser filings, KYC and AML policy, the employer pre-clearance program and the human approval gate.", open: true },
     { i: "—", n: "Head of Fund Operations", r: "Open seat · search underway", b: "Owns banking, wires, audit readiness, K-1 delivery and oversight of the bookkeeping and fund administration agents.", open: true },
     { i: "—", n: "Head of Member Experience", r: "Open seat", b: "Owns onboarding, Venture IQ programming, member events and the quality bar for every answer the platform sends.", open: true },
@@ -324,7 +345,7 @@ const PEOPLE = {
     { i: "—", n: "Audit & Risk Chair", r: "Board · to be appointed", b: "Oversees valuation policy, the compliance program and the annual review of AI agent controls.", open: true },
     { i: "C", n: "Chad", r: "Board · Founder seat", b: "Represents management on the board and reports deal flow, member growth and performance quarterly." },
     { i: "OA", n: "Operator Advisory Council", r: "12 seats · Fortune 500 operators", b: "Senior operators by sector (health, energy, supply chain, finance, infrastructure) who pressure-test each deal before launch." },
-    { i: "LO", n: "Les Ottolenghi", r: "Technology & AI governance advisor", b: "Advises on model risk, agent audit trails and provenance of every automated decision." },
+    { i: "—", n: "Technology & AI Governance Advisor", r: "Advisory seat · to be appointed", b: "Advises on model risk, agent audit trails and provenance of every automated decision.", open: true },
     { i: "MR", n: "Member Representative", r: "Elected annually by members", b: "Brings the member view on fees, communications and conflicts to every board meeting." },
   ],
 };

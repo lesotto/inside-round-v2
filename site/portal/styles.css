@@ -5,10 +5,13 @@
   --r:12px; --shadow:none; --on-accent:#03130A;
 }
 html[data-theme=light]{
-  --bg:#F5F4F0; --surface:#FFFFFF; --surface-2:#EFEDE7; --ink:#0B0B0C; --ink-2:#45464A; --ink-3:#6E6F73; --line:#E2E0D9;
-  --accent:#08854A; --accent-soft:rgba(8,133,74,.1); --brass:#08854A; --brass-soft:rgba(8,133,74,.1); --neg:#C2392B; --neg-soft:rgba(194,57,43,.1); --pos:#08854A;
-  --shadow:0 1px 2px rgba(20,20,20,.04),0 6px 20px rgba(20,20,20,.04); --on-accent:#FFFFFF;
+  --bg:#F5F5F7; --surface:#FFFFFF; --surface-2:#F5F5F7; --ink:#1D1D1F; --ink-2:#424245; --ink-3:#6E6E73; --line:#E5E5EA;
+  --accent:#058A47; --accent-soft:rgba(5,138,71,.08); --brass:#058A47; --brass-soft:rgba(5,138,71,.08); --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#058A47;
+  --shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.1); --on-accent:#FFFFFF;
+  --font-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Helvetica Neue',sans-serif; --font-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Helvetica Neue',sans-serif;
 }
+html[data-theme=light] .card{border-color:transparent}
+html[data-theme=light] .side{background:#FFFFFF}
 .card h2,.top h1,.brand b{font-weight:300;letter-spacing:-.02em}
 .back-site{display:block;font-size:12px;color:var(--ink-3);text-decoration:none;padding:0 8px 14px;font-family:var(--font-mono);letter-spacing:.06em;text-transform:uppercase}
 .back-site:hover{color:var(--accent)}

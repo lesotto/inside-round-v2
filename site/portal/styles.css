@@ -6,8 +6,8 @@
 }
 html[data-theme=light]{
   --bg:#F5F5F7; --surface:#FFFFFF; --surface-2:#F5F5F7; --ink:#1D1D1F; --ink-2:#424245; --ink-3:#6E6E73; --line:#E5E5EA;
-  --accent:#058A47; --accent-soft:rgba(5,138,71,.08); --brass:#058A47; --brass-soft:rgba(5,138,71,.08); --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#058A47;
-  --shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.1); --on-accent:#FFFFFF;
+  --accent:#3BF08A; --accent-soft:rgba(59,240,138,.28); --brass:#3BF08A; --brass-soft:rgba(59,240,138,.28); --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#3BF08A;
+  --shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.1); --on-accent:#03130A;
   --font-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Helvetica Neue',sans-serif; --font-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Helvetica Neue',sans-serif;
 }
 html[data-theme=light] .card{border-color:transparent}
@@ -101,7 +101,7 @@ input[type=text],input[type=number],select,textarea{width:100%;font:inherit;back
 .lane ul{list-style:none;font-size:13px}
 .lane li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px dashed var(--line)}
 .st{font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;white-space:nowrap;height:fit-content}
-.st.done{background:var(--accent-soft);color:var(--accent)}.st.wait{background:var(--brass-soft);color:var(--brass)}.st.q{background:var(--surface-2);color:var(--ink-3)}.st.run{background:var(--accent);color:#fff}
+.st.done{background:var(--accent-soft);color:var(--accent)}.st.wait{background:var(--brass-soft);color:var(--brass)}.st.q{background:var(--surface-2);color:var(--ink-3)}.st.run{background:var(--accent);color:var(--on-accent)}
 .log{font-family:var(--font-mono);font-size:12px;max-height:260px;overflow:auto;background:var(--surface-2);border-radius:8px;padding:10px 12px;line-height:1.75}
 .badge{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:12px;padding:12px 6px;border-radius:10px;border:1px solid var(--line)}
 .badge .ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--brass-soft);color:var(--brass)}
@@ -139,3 +139,7 @@ input[type=text],input[type=number],select,textarea{width:100%;font:inherit;back
   main{padding:16px 14px 50px}.g3{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.card{min-width:0}.terms{grid-template-columns:1fr 1fr}
   .top h1{font-size:26px}.arch{grid-template-columns:repeat(3,1fr)}.gate{grid-template-columns:105px 1fr 40px}
 }
+
+/* Light: electric green fills; green text reads as dark ink so it stays legible on white */
+html[data-theme=light] a,html[data-theme=light] .back-site:hover,html[data-theme=light] .nav button.on,html[data-theme=light] .tag.live,html[data-theme=light] .chip:hover,html[data-theme=light] .st.done,html[data-theme=light] .st.wait,html[data-theme=light] .path div.now,html[data-theme=light] .arch .full{color:#03130A}
+html[data-theme=light] .pos,html[data-theme=light] .up,html[data-theme=light] .iq .lvl,html[data-theme=light] .tag.sim,html[data-theme=light] .trace .ok,html[data-theme=light] .badge .ic,html[data-theme=light] .mtabs button.on{color:#03130A}

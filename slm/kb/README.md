@@ -1,0 +1,1 @@
+Place grounded source documents here (operating agreement, subscription agreement, PPM, fee schedule, capital-account ledger exports, SEC rule summaries). Each file should carry stable section ids (e.g. OA-4.2) so the SLM can cite them.

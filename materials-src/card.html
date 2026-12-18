@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+@page{size:Letter;margin:0}body{width:8.5in}.p{padding:.6in .65in;min-height:11in}
+h1{font-weight:200;font-size:48px;letter-spacing:-.04em;margin:10px 0 6px}h3{font-weight:400;font-size:15px;margin:20px 0 8px}
+p{font-size:12.5px;line-height:1.55;color:#C8C8C4}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bar{height:6px;background:#1A1A1A;border-radius:4px;overflow:hidden;margin:4px 0 8px}.bar i{display:block;height:100%;background:#3BF08A}
+li{font-size:12.5px;color:#C8C8C4;margin:0 0 6px 16px;line-height:1.5}
+</style></head><body><div class="p">
+<p class="k">Model card · December 2026</p><h1>IR-MoE-6</h1><p>A small mixture-of-experts router for private-investing questions. It reads a question, picks the top 2 of 6 specialist experts, and predicts one of 24 intents so the right agent lane and documents handle it.</p>
+<div class="two"><div><h3>Architecture</h3><table><tr><td>Input</td><td class="mut">Hashed word and character features, 1,024 dims</td></tr><tr><td>Experts</td><td class="mut">6 · hidden size 24 each</td></tr><tr><td>Routing</td><td class="mut">Learned gate, top-2</td></tr><tr><td>Parameters</td><td class="m">157,344 total</td></tr><tr><td>Active per query</td><td class="m">~56,544</td></tr><tr><td>Training time</td><td class="m">9 s on CPU</td></tr><tr><td>Runs in</td><td class="mut">Browser (JavaScript) and Python, parity-tested</td></tr></table>
+<h3>Data</h3><p>4,944 synthetic training questions and 480 held-out questions written with unseen phrasing templates. No member data was used.</p></div>
+<div><h3>Held-out results</h3><table><tr><td>Intent accuracy, all experts</td><td class="m g">87.3%</td></tr><tr><td>Intent accuracy, top-2 only</td><td class="m">83.1%</td></tr><tr><td>Correct expert routing</td><td class="m">84.2%</td></tr></table>
+<h3>By expert</h3>
+<p style="margin:0">Legal docs 97.5%</p><div class="bar"><i style="width:97.5%"></i></div><p style="margin:0">Compliance 92.5%</p><div class="bar"><i style="width:92.5%"></i></div><p style="margin:0">Deal analyst 85.0%</p><div class="bar"><i style="width:85%"></i></div><p style="margin:0">Fund admin 80.0%</p><div class="bar"><i style="width:80%"></i></div><p style="margin:0">Investor relations 75.0%</p><div class="bar"><i style="width:75%"></i></div><p style="margin:0">Bookkeeping 68.8%</p><div class="bar"><i style="width:68.8%"></i></div></div></div>
+<h3>Limits and guardrails</h3><ul><li>It routes; it does not give investment advice. Answers come from ledgers and documents with citations.</li><li>Bookkeeping and investor-relations questions are the weakest; low-confidence questions go to a person.</li><li>Every filing, wire, mass message and large valuation change waits at a human approval gate.</li><li>Production path: distill to a 1–3B language model per expert, LoRA adapters, merge with mergekit-moe (<a href="https://github.com/arcee-ai/mergekit/blob/main/docs/moe.md">docs</a>).</li></ul>
+</div></body></html>

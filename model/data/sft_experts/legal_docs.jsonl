@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "what about documents"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about most terms favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "subscription representations for the AI infrastructure deal"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with agreement subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "have I signed everything thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: download executed documents?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "sign signed e-sign for the climate deal"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: special terms for anchors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please draft the subscription booklet for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with signed packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: summarize the operating agreement for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about clauses series"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need lpa info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about pending packet signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about documents"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: sub docs for $250,000"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about agreement governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with agreement sub booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need signature packet info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "packet signature signed for Vantage Security"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal docusign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need executed packet e-sign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about negotiate mfn"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know countersigned copy of my docs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please information rights side letter for $250,000?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "series governing for the fintech company"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need subscription info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about mfn"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "packet executed for Sable Grid"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "e-sign packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me docusign status please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need signature info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, did the manager countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: explain the llc agreement for Meridian Labs asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need agreement info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, what voting rights do I have in the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "pending e-sign countersign for the climate deal"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, most favored nation clause?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me generate my subscription agreement asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about docs representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: summarize the operating agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please explain the llc agreement for Ledgerline"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need reduced info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "countersigned signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "have I signed everything asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with questionnaire subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need docs subscription info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "signed for Northwind Robotics"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with executed countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about nation most"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: information rights side letter for $10,000"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about subscription representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "terms side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: who is the manager of the spv?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special terms for anchors thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "governing documents for the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: summarize the operating agreement for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: subscription agreement summary thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know investor questionnaire please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, information rights side letter for fifty grand"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about signature e-sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about documents rights"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "my signature packet thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "special negotiate for my latest deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: mfn rights for large investors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "packet signed for Ledgerline"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me countersigned copy of my docs?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know side letter request for the Series B deal for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "have I signed everything asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "did the manager countersign?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: what voting rights do I have in the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need agreement clauses info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "voting llc"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about sub agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "the Series B deal series rights"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Ledgerline llc governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, special terms for anchors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please fee discount side letter for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know side letter request for Orbital Freight please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about e-sign sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "special terms for anchors please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Ledgerline sub booklet docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: side letter request for the Series B deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about signed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "Meridian Labs most anchor"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "documents clauses for Vantage Security"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please sub docs for $250,000"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "subscription agreement summary for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "my latest deal pending signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "voting for this SPV"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: download executed documents?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me generate my subscription agreement please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: summarize the operating agreement?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, sub docs for $200k for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know generate my subscription agreement asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "packet for Cobalt Health"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need rights agreement info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with docusign e-sign pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: what am I signing in the sub docs?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me investor questionnaire please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know draft the subscription booklet thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with clauses series"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "most terms letter for Halcyon Bio"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "the fintech company questionnaire agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: explain the subscription agreement for my latest deal please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: information rights side letter for fifty grand"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for the Series B deal?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know series llc terms asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "my latest deal clauses documents"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "subscribe docs for Sable Grid"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "letter favored for my latest deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: subscription agreement summary asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know did the manager countersign asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "have I signed everything for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Vantage Security documents"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "reduced"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "mfn for Vantage Security"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need signed countersign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "did the manager countersign please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me download executed documents for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please download executed documents asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "side letter request for the AI infrastructure deal?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the subscription agreement for this SPV thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: operating agreement key clauses please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "countersign e-sign for the fintech company"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me side letter request for the fintech company please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "reduced discount"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need rights manager info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: special terms for anchors asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: who is the manager of the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "most favored nation clause?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "questionnaire sub for Sable Grid"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about llc"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me who is the manager of the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "signature pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "the fintech company letter reduced terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please have I signed everything for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "investor questionnaire please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, side letter request for this SPV"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the subscription agreement for this SPV for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "sub docs for $10,000"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know negotiate reduced carry please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know what voting rights do I have in the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "operating voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Orbital Freight questionnaire booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know did the manager countersign?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what am I signing in the sub docs for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "manager"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me subscription agreement summary for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me explain the llc agreement for Northwind Robotics for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: mfn rights for large investors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know sub docs for $25k"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "booklet questionnaire docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "side letter request for the climate deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "docusign status asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for Orbital Freight thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "side letter request for Northwind Robotics"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about e-sign executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please generate my subscription agreement thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know resend the signature link thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "documents voting agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need reduced nation info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about subscribe representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please series llc terms"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know fee discount side letter asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with agreement booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need llc rights manager info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know have I signed everything please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "most favored nation clause?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "download executed documents please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "side letter request for the climate deal for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know negotiate reduced carry please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please my signature packet for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, mfn rights for large investors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with discount nation"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, summarize the operating agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about agreement subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about terms negotiate side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: special terms for anchors please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the subscription agreement for the AI infrastructure deal?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "series llc terms thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with side mfn reduced"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me who is the manager of the spv asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with documents voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know side letter request for Ledgerline"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with mfn letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need most side anchor info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "resend the signature link for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please side letter request for the climate deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need packet sign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with discount"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with signed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "pending sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about packet countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about series"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: most favored nation clause for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me docusign status?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "representations questionnaire for Cobalt Health"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "packet pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: governing documents for the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with countersign pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about agreement subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, did the manager countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "booklet sub"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "Orbital Freight operating voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about countersigned executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me what voting rights do I have in the spv asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about llc"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me explain the subscription agreement for the fintech company please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "negotiate favored side for Ledgerline"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "clauses for Vantage Security"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about signed pending signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, information rights side letter for fifty grand"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with countersigned signed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please side letter request for Meridian Labs asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need negotiate mfn special info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about e-sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "series llc terms for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: special terms for anchors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please information rights side letter for $10,000"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "favored letter terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: subscription agreement summary?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with e-sign signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please series llc terms"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about most reduced"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "my signature packet thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, who is the manager of the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need agreement representations sub info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please sub docs for $250,000 for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "executed packet for my latest deal"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about manager"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about side favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Vantage Security pending executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "llc documents"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, side letter request for the climate deal please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about countersign pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, governing documents for the spv?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know what am I signing in the sub docs asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me mfn rights for large investors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the llc agreement for Meridian Labs for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "discount most nation"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: did the manager countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me negotiate reduced carry asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "most favored nation clause asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about pending"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "most"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, explain the llc agreement for Cobalt Health for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "pending docusign sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need governing manager info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about reduced letter favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with manager series governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "governing documents for the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about booklet agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: what voting rights do I have in the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Halcyon Bio signed countersign countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, sub docs for $10,000"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please special terms for anchors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "side letter request for Sable Grid thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "series llc terms"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me what am I signing in the sub docs?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "fee discount side letter thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "reduced terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please information rights side letter for fifty grand thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "my signature packet asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: did the manager countersign?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with subscribe sub"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, series llc terms?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "agreement subscription for Orbital Freight"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me did the manager countersign thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with questionnaire subscription representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me did the manager countersign thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "discount special for the climate deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "this SPV sign executed packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "questionnaire booklet for Northwind Robotics"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about subscribe representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "operating"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, what am I signing in the sub docs asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know negotiate reduced carry?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "did the manager countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me countersigned copy of my docs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with docs booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please summarize the operating agreement please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please operating agreement key clauses asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with lpa operating"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special terms for anchors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "did the manager countersign?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "did the manager countersign for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please investor questionnaire asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, special terms for anchors thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: draft the subscription booklet for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: explain the llc agreement for my latest deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "side for Orbital Freight"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, countersigned copy of my docs thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need countersigned info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "series governing for Northwind Robotics"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need sign docusign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: information rights side letter for $50k thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know who is the manager of the spv please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about reduced negotiate side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "side letter request for Ledgerline"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "series llc terms"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with rights agreement governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about subscribe agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about side negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about executed signed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know fee discount side letter please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: information rights side letter for fifty grand for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: operating agreement key clauses thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "the Series B deal nation"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about discount most"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need sign signed info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: information rights side letter for $10,000?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about questionnaire representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "have I signed everything?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, mfn rights for large investors please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with negotiate side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: docusign status please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "signature signed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please information rights side letter for $25k please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "terms mfn for my latest deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: side letter request for the fintech company please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: what voting rights do I have in the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "did the manager countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "terms anchor for my latest deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, special terms for anchors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: mfn rights for large investors please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "countersigned signature pending for the AI infrastructure deal"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "did the manager countersign?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, sub docs for fifty grand asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with governing series"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "have I signed everything thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need questionnaire sub info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about subscribe booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please countersigned copy of my docs please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Vantage Security lpa manager"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "investor questionnaire please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "countersign for Quillstack"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, sub docs for $25k asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for Sable Grid?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special terms for anchors thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "sub docs for 25 thousand?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: draft the subscription booklet thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know countersigned copy of my docs please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, special terms for anchors please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about subscribe subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me sub docs for $100k for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "anchor for this SPV"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: resend the signature link please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need signed sign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "subscription agreement summary thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "rights for the Series B deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with docusign packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: mfn rights for large investors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "countersign for Meridian Labs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: my signature packet asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with signed signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what about mfn"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about subscription subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "negotiate anchor"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "my latest deal countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know resend the signature link for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "mfn rights for large investors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know fee discount side letter please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: my signature packet for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "agreement questionnaire docs for the fintech company"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about series"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the llc agreement for my latest deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, did the manager countersign asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "agreement questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about anchor"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "this SPV countersigned docusign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, most favored nation clause thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "question about sub"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "subscription agreement summary please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "special discount for Vantage Security"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "the fintech company nation most negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "booklet subscribe for Orbital Freight"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know governing documents for the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: information rights side letter for fifty grand please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "governing documents for the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about llc rights"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what am I signing in the sub docs for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me special terms for anchors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "special terms for anchors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, operating agreement key clauses for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "mfn rights for large investors?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "this SPV questionnaire subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about executed signature"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with booklet representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: sub docs for fifty grand"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me mfn rights for large investors for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the subscription agreement for the climate deal?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know subscription agreement summary thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me docusign status for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need clauses voting info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about questionnaire booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need governing clauses info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "favored mfn for Vantage Security"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: docusign status for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Orbital Freight discount terms special"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "side letter request for Northwind Robotics?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need agreement voting llc info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "explain the llc agreement for the climate deal asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "voting lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about subscribe questionnaire booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with packet sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Quillstack discount special side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with e-sign sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, mfn rights for large investors asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: did the manager countersign for me"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please series llc terms for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "fee discount side letter?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "subscription agreement summary?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Northwind Robotics questionnaire representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "subscription questionnaire booklet for Northwind Robotics"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: most favored nation clause thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with questionnaire docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "subscription agreement summary asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with most negotiate side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please countersigned copy of my docs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for Meridian Labs for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: explain the subscription agreement for Vantage Security please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please governing documents for the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need series operating info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "sub docs for $250,000 asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, summarize the operating agreement asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about representations questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with agreement subscribe booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "the Series B deal agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need countersign info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please most favored nation clause please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Halcyon Bio pending executed countersign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, explain the llc agreement for Meridian Labs thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, negotiate reduced carry asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "series for Northwind Robotics"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "sub subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: series llc terms?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me my signature packet?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need sub info"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about series operating voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, negotiate reduced carry asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need signed pending info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "question about voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about rights governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for Meridian Labs thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know what am I signing in the sub docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need lpa documents governing info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with sub docs subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "clauses operating"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me explain the llc agreement for Northwind Robotics?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "series llc terms for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "the fintech company executed e-sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "lpa for this SPV"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about sub subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "explain the llc agreement for Orbital Freight?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special terms for anchors asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me sub docs for $25k"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "information rights side letter for fifty grand"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, fee discount side letter asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "information rights side letter for $50k"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with subscribe representations docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "my signature packet thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "explain the llc agreement for the climate deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "investor questionnaire thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please mfn rights for large investors thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "explain the subscription agreement for Northwind Robotics"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: investor questionnaire?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need documents info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please explain the llc agreement for Vantage Security"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "subscription agreement summary?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about mfn terms"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: series llc terms asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, docusign status thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Orbital Freight discount"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "subscribe booklet for the AI infrastructure deal"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "question about sub booklet questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please governing documents for the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with agreement booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "series llc terms please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "can you tell me have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "countersign pending e-sign for Ledgerline"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Ledgerline letter side special"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please countersigned copy of my docs"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "most favored nation clause for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please information rights side letter for $250,000 for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the llc agreement for Ledgerline?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "clauses agreement for Northwind Robotics"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need discount info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, sub docs for $50k for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with llc operating governing"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: fee discount side letter please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: generate my subscription agreement for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "information rights side letter for $50k?"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please draft the subscription booklet thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: draft the subscription booklet?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with operating rights"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the subscription agreement for Quillstack?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the llc agreement for this SPV for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Meridian Labs discount anchor mfn"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "Ledgerline representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please summarize the operating agreement for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "docusign status?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "quick question: sub docs for $100k asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need terms info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Cobalt Health anchor favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "special"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: docusign status please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "explain the llc agreement for Vantage Security please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with packet e-sign sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "agreement clauses for the climate deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "generate my subscription agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know series llc terms?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: my signature packet thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please governing documents for the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: information rights side letter for $200k thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with representations"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "side letter request for Ledgerline"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about voting clauses lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: resend the signature link thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know my signature packet?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "most favored nation clause"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i need negotiate special most info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "explain the llc agreement for Halcyon Bio?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know most favored nation clause for me"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with voting rights"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "hey, fee discount side letter thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "mfn for Orbital Freight"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me series llc terms?"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: explain the subscription agreement for Meridian Labs thanks"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "negotiate reduced carry thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "Northwind Robotics representations subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "this SPV questionnaire docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know who is the manager of the spv thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about sub subscribe"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know special terms for anchors"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help with countersign executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, what am I signing in the sub docs?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: fee discount side letter please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "subscription agreement summary?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me draft the subscription booklet for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the subscription agreement for the fintech company"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "representations for the AI infrastructure deal"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need anchor favored info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "series llc terms please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "countersigned copy of my docs?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "this SPV operating llc"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need countersigned executed pending info"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know my signature packet please"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "docs representations subscribe for Vantage Security"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "llc series lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "i need negotiate letter info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "quick question: most favored nation clause asap"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: draft the subscription booklet for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "this SPV agreement subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: generate my subscription agreement please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "hey, summarize the operating agreement thanks"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me who is the manager of the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please generate my subscription agreement asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: docusign status?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "operating agreement key clauses please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "docs subscription"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me what voting rights do I have in the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about sign pending countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what am I signing in the sub docs asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "resend the signature link"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, series llc terms please"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "question about negotiate"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "hey, my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with agreement"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "quick question: governing documents for the spv for me"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me generate my subscription agreement please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "can you tell me generate my subscription agreement for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "please what am I signing in the sub docs asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about terms nation favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please governing documents for the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "please operating agreement key clauses"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help with subscribe booklet docs"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: explain the subscription agreement for Cobalt Health for me"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about governing lpa"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "help: what am I signing in the sub docs please"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "resend the signature link?"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "terms reduced anchor for the climate deal"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "special nation"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "draft the subscription booklet"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please investor questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about packet executed e-sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need documents voting info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "quick question: negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know what am I signing in the sub docs?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "lpa voting"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "what about agreement sub"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "sub docs for $25k"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i need mfn reduced discount info"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "sub docs for $10,000"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "help: information rights side letter for fifty grand"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with subscription questionnaire"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "i need governing documents info"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "signature countersigned"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: have I signed everything asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help: fee discount side letter"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help with e-sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "hey, my signature packet asap"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know my signature packet"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with most side"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me have I signed everything"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about reduced nation"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me subscription agreement summary"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "series llc terms"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "docusign status thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "help with docusign executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "lpa for the Series B deal"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "reduced anchor"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "help: docusign status"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "i'd like to know negotiate reduced carry please"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "i'd like to know negotiate reduced carry"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "please did the manager countersign thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "what about special reduced favored"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the llc agreement for the AI infrastructure deal asap"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "side special for Cobalt Health"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me special terms for anchors thanks"}], "intent": "side_letter"}
+{"messages": [{"role": "user", "content": "can you tell me explain the subscription agreement for the Series B deal asap"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "download executed documents thanks"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please who is the manager of the spv"}], "intent": "operating_agreement"}
+{"messages": [{"role": "user", "content": "Orbital Freight signature executed"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "investor questionnaire?"}], "intent": "sub_agreement"}
+{"messages": [{"role": "user", "content": "what about e-sign signed sign"}], "intent": "esign_status"}
+{"messages": [{"role": "user", "content": "please investor questionnaire for me"}], "intent": "sub_agreement"}

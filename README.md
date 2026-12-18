@@ -1,0 +1,15 @@
+# Inside Round v2 — investor site + member portal
+
+Matte-black institutional investor site for Inside Round, a deal-by-deal private investing platform for corporate professionals. v1 (functional portal) lives at github.com/lesotto/inside-round-v1.
+
+## What's here
+- `site/index.html` — investor site: cinematic opening film, interactive financial and operating metrics (D3), animated platform architecture (IR-MoE-6 router → 5 agent lanes → human approval gate), outcomes by industry, growth model with visible math, management and board, downloadable materials, secure data room demo (code `IR-2026`, watermarked viewer, role-based access, access log, Q&A routed by the in-browser model).
+- `site/portal/` — v1 member portal restyled to the v2 aesthetic.
+- `site/materials/` — investor presentation, Q4 2026 fact sheet, IR-MoE-6 model card (PDF), platform blueprint (DOCX). Sources in `materials-src/`.
+- `model/`, `slm/` — IR-MoE-6 training, distillation and mergekit-moe plan (unchanged from v1).
+
+## Run locally
+`cd site && python3 -m http.server 8766`
+
+## Labels
+Companies, deals, members, performance and roles are simulated. Film and photography are AI-generated. Data room security is a demo; production uses SSO + MFA, per-document watermarks, expiring links and a tamper-evident audit log. Market and regulatory figures link to sources.

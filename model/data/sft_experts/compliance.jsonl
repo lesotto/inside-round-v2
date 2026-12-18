@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "what about minimum self"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: upload my id for kyc?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know file the state notice in Colorado"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need identity failed info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about self 65 income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my accredited status?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "exemption notice filing for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with verification identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with policy outside disclose"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know has form d been filed for the Series B deal?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "aml verification screening"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about identity check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, when is form d due please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "the climate deal certify verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "506b d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "kyc check failed asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Cobalt Health for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: how do I verify accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "file the state notice in Colorado"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "is my spouse income included for accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "officer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about 506c sec filed"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for Northwind Robotics?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about mnpi"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: how long does kyc take for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please kyc check failed for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with certify qualify spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can I invest given my job at a Fortune 500 company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about 65 net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, material nonpublic information rules for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: am I an accredited investor thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "edgar for Halcyon Bio"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "reg d exemption used for this SPV asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with mnpi conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me file the state notice in Florida"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "upload my id for kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please reg d exemption used for Sable Grid please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with officer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need investment policy info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me reg d exemption used for Orbital Freight"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me how long does kyc take asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, is my spouse income included for accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "outside investment policy at my employer thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my employer?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for Sable Grid for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, verify my identity to invest?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know file the state notice in Florida"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please reg d exemption used for Orbital Freight"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with the fintech company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "d edgar filing for Northwind Robotics"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: kyc check failed?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: can I invest given my job at Microsoft"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "sanctions screening question asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal employer disclose"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "spouse for Ledgerline"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "which state notices are required for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about conduct employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about exemption d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me verify my identity to invest"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "check screening for Ledgerline"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, upload my id for kyc please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "the climate deal policy"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know how long does kyc take for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "does Microsoft require pre-clearance for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me sanctions screening question please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "policy insider pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "why do you need my passport for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with worth"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "form edgar blue for the climate deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, reg d exemption used for Sable Grid thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need identity info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about id failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need aml screening info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need pre-clearance insider info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me does Microsoft require pre-clearance for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: is this 506b or 506c for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need conduct info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: file the state notice in Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need approved id info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know file the state notice in Illinois?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "conduct outside"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know material nonpublic information rules?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can I self certify for $100k thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "my latest deal notice 506b"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with the climate deal thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my accredited status please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "the climate deal d state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Ledgerline failed id"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "exemption d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about d edgar blue"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with accredited income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me can I invest given my job at Pfizer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "reg d exemption used for the fintech company"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need sky sec info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, why do you need my passport for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, material nonpublic information rules asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with income net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: can I self certify for $25k"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about notice"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about 65 minimum"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about passport approved"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about employer conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "screening aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me does a Fortune 500 company require pre-clearance for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Orbital Freight state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "exemption sky d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please has form d been filed for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: outside investment policy at Pfizer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me kyc check failed thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "has form d been filed for Northwind Robotics for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with qualify series"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with sky form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need outside pre-clearance vendor info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with passport id"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please which state notices are required please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please can I self certify for $10,000"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about income accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please sanctions screening question thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need identity info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "minimum investment verification rule asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about self certify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me file the state notice in Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "why do you need my passport?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "506c for Northwind Robotics"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, outside investment policy at my company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about investment"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: do I need to disclose this to JPMorgan thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please why do you need my passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, how do I verify accreditation for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with screening check passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about employer policy"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about series qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Vantage Security certify 65 self"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "aml screening status asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about exemption"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need accreditation certify info"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with net accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with the fintech company thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about mnpi"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Meridian Labs"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me aml screening status thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: minimum investment verification rule?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about passport identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: material nonpublic information rules?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "insider for Meridian Labs"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with investment employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me insider trading concerns with Sable Grid?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with the AI infrastructure deal"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about self accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know is my spouse income included for accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about filed edgar"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with 65 minimum"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "minimum investment verification rule please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me is my spouse income included for accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about 506c d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "is my spouse income included for accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "check id kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "id screening"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, accredited investor income test please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "file the state notice in California thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Ledgerline"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know am I an accredited investor?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: does Pfizer require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me outside investment policy at my company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about exemption form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "employer officer compliance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please kyc check failed asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with aml failed approved"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Meridian Labs id kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know code of conduct and private investing for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know has form d been filed for the AI infrastructure deal thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, do I need to disclose this to my employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with investment"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me verify my identity to invest asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: upload my id for kyc asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me outside investment policy at a Fortune 500 company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need officer info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with id verification approved"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "check for Ledgerline"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, has form d been filed for Cobalt Health asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "which state notices are required?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "insider trading concerns with Meridian Labs"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can I self certify for $200k thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Sable Grid"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: file the state notice in Texas thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "blue sky filing for Florida please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "does my employer require pre-clearance?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know material nonpublic information rules asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: is my spouse income included for accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, upload my id for kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "kyc check failed for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, can I self certify for $10,000 thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "kyc check failed please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me sanctions screening question for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Orbital Freight accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: can I invest given my job at JPMorgan thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please insider trading concerns with Sable Grid for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need aml info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "does a Fortune 500 company require pre-clearance asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: has form d been filed for Ledgerline"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Halcyon Bio income qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about exemption reg"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with minimum worth spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please outside investment policy at my company?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with investment compliance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please is my spouse income included for accreditation?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me insider trading concerns with Cobalt Health"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about identity aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about identity passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "blue sky filing for Colorado asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need 65 accredited certify info"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "which state notices are required asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "spouse 65 for Halcyon Bio"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, why do you need my passport please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "material nonpublic information rules please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me outside investment policy at Microsoft"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, can I invest given my job at my employer for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "insider trading concerns with the fintech company for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about reg"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: how long does kyc take thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "does my employer require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me which state notices are required for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please blue sky filing for Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: why do you need my passport for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need officer info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Sable Grid accredited 65"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about employer pre-clearance conflict"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about notice state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "kyc failed check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for the Series B deal for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about check sanctions aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: outside investment policy at my employer please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "this SPV failed passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "does my employer require pre-clearance thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: do I need to disclose this to JPMorgan"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about sky filing"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "upload my id for kyc asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Northwind Robotics officer investment pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please am I an accredited investor?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about certify income series"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: how long does kyc take asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "blue sky filing for Texas thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about outside employer vendor"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: insider trading concerns with Halcyon Bio asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: is my spouse income included for accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to a Fortune 500 company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with failed screening verification"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need form info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about 506b d form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me blue sky filing for New York thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about 506b"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "failed identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "conduct for Vantage Security"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "mnpi conduct for Halcyon Bio"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Halcyon Bio vendor code"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about series spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me blue sky filing for New York"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, does a Fortune 500 company require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know do I need to disclose this to JPMorgan"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about sanctions"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please has form d been filed for Ledgerline thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know sanctions screening question please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with self minimum"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Northwind Robotics accreditation spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: reg d exemption used for Quillstack please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know insider trading concerns with the Series B deal?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: reg d exemption used for Quillstack asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "blue d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: material nonpublic information rules please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know why do you need my passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know upload my id for kyc for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "filed filing for Orbital Freight"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "investment pre-clearance for the fintech company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about filed"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with mnpi pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "aml identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about id check approved"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me reg d exemption used for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Sable Grid approved identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "the climate deal officer conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with 65"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please kyc check failed asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "the Series B deal employer vendor mnpi"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: kyc check failed asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "passport screening id for Northwind Robotics"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: do I need to disclose this to a Fortune 500 company please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "kyc for my latest deal"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "the fintech company officer employer code"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "check verification for Quillstack"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "how long does kyc take please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "notice"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, can I self certify for fifty grand"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "when is form d due?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about reg exemption"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, blue sky filing for Colorado asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about 506c reg"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please verify my accredited status asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need sky info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: has form d been filed for my latest deal please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: kyc check failed for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about spouse 65 verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: is this 506b or 506c for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "identity kyc for Orbital Freight"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know aml screening status for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can I invest given my job at my employer?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: can I self certify for $25k"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please insider trading concerns with my latest deal for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: is my spouse income included for accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know can I invest given my job at my company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, when is form d due thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "aml for Halcyon Bio"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about 65 verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about filed 506b"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know accredited investor income test?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my accredited status thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me can I invest given my job at Pfizer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Vantage Security sec d form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: is my spouse income included for accreditation?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about investment code"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please has form d been filed for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: minimum investment verification rule?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know minimum investment verification rule asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about identity check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "does Pfizer require pre-clearance asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me file the state notice in New York asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me can I self certify for fifty grand thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, verify my identity to invest thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "edgar state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Quillstack pre-clearance mnpi"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: kyc check failed thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: blue sky filing for Florida thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about id sanctions"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can I invest given my job at a Fortune 500 company thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me upload my id for kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please code of conduct and private investing please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, has form d been filed for the fintech company for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please why do you need my passport asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: why do you need my passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with compliance investment"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: aml screening status"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Vantage Security 506b reg edgar"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about kyc identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "qualify self for Ledgerline"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "sanctions screening aml for Meridian Labs"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "file the state notice in Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Quillstack check identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me can I invest given my job at JPMorgan?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: blue sky filing for Florida"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, can I invest given my job at JPMorgan for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Quillstack passport identity identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: upload my id for kyc for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know upload my id for kyc asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about certify series qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Ledgerline 65 net accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: is my spouse income included for accreditation thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, am I an accredited investor thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "edgar state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "blue sky filing for Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, does my company require pre-clearance please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Orbital Freight identity check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, am I an accredited investor for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know can I self certify for $25k"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about form state"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about notice"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me can I self certify for $250,000"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about id identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about spouse income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need compliance conflict info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "verify 65 for Vantage Security"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about identity"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about outside pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know outside investment policy at Microsoft"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: why do you need my passport asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me how do I verify accreditation for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please do I need to disclose this to my employer for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with officer employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about outside conflict"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "outside investment policy at JPMorgan please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about failed aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for Meridian Labs?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know do I need to disclose this to my bank"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me outside investment policy at JPMorgan?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me verify my accredited status?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my company asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Northwind Robotics self qualify income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about disclose investment conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, am I an accredited investor please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "form for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Sable Grid"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about qualify minimum certify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know when is form d due please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about accreditation income worth"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "this SPV income series qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "why do you need my passport?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "conduct pre-clearance officer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me upload my id for kyc thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about 506b d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: do I need to disclose this to Microsoft"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can I self certify for $25k for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "blue sky filing for New York"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about aml passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please when is form d due for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Orbital Freight investment officer employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "id screening for this SPV"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, is my spouse income included for accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: verify my identity to invest?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about conflict"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "disclose vendor code for my latest deal"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about outside code conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Cobalt Health"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, upload my id for kyc?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "kyc identity approved for Quillstack"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: blue sky filing for Texas thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "verification for the AI infrastructure deal"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "conflict outside disclose for the AI infrastructure deal"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: reg d exemption used for Northwind Robotics"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "aml screening status for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know accredited investor income test please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "accredited investor income test?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please can I invest given my job at my bank thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me why do you need my passport please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about compliance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, blue sky filing for Illinois thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with net 65"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need 506b 506c form info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know blue sky filing for Florida"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: can I invest given my job at a Fortune 500 company thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Quillstack screening failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please verify my accredited status thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about officer outside"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know verify my identity to invest for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, can I invest given my job at JPMorgan"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "spouse for this SPV"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "conflict outside mnpi for the fintech company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, how do I verify accreditation thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with series"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "does my bank require pre-clearance please"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please has form d been filed for Halcyon Bio for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about vendor"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please insider trading concerns with Northwind Robotics asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for the climate deal please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "d for Halcyon Bio"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "am I an accredited investor thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "what about conflict vendor"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about d sky filed"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, aml screening status thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "outside investment policy at Microsoft for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about conflict disclose insider"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "reg d exemption used for Halcyon Bio please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about conflict officer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "outside investment policy at my employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know am I an accredited investor asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: how long does kyc take asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about exemption d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "does a Fortune 500 company require pre-clearance asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "why do you need my passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with series accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me aml screening status"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about self income"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Meridian Labs d d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "506c reg sky for the Series B deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "failed screening check for Ledgerline"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with sanctions check verification"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with worth income qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me upload my id for kyc asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "which state notices are required thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "this SPV screening passport check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know upload my id for kyc for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please am I an accredited investor for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, aml screening status asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please upload my id for kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know aml screening status thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know why do you need my passport asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: has form d been filed for the climate deal for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about notice filed"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need net accreditation info"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "identity kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: aml screening status please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: which state notices are required?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about id aml screening"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can I invest given my job at Microsoft"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me how long does kyc take thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "conduct insider"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about 506b filed"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Northwind Robotics filed form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to Pfizer?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with self verify worth"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: verify my identity to invest"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me file the state notice in Florida for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me code of conduct and private investing thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about verify worth"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "passport kyc aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "passport kyc approved for the climate deal"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "when is form d due"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "the Series B deal compliance disclose outside"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "file the state notice in Texas thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please can I invest given my job at my company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about state filing blue"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me how do I verify accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "which state notices are required thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, how long does kyc take please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need filing d info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me verify my accredited status please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: accredited investor income test?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "does JPMorgan require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "Sable Grid 506c form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please file the state notice in Colorado"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about filing sky"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: outside investment policy at my bank"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about insider"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please which state notices are required?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Cobalt Health minimum verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "outside investment policy at my company for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can I self certify for $10,000 thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my identity to invest please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: minimum investment verification rule thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "officer conflict"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, kyc check failed for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "filed blue"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "upload my id for kyc?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "outside investment policy at a Fortune 500 company"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please insider trading concerns with Quillstack?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "what about approved id"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "filing d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with net accredited self"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "is my spouse income included for accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, sanctions screening question?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about investment employer vendor"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: which state notices are required asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: verify my accredited status?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my identity to invest asap"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need insider conflict info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "verify my identity to invest"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "state reg blue"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: aml screening status for me"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, does a Fortune 500 company require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need kyc id info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with identity screening sanctions"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about net certify accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Halcyon Bio aml"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: sanctions screening question please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please blue sky filing for Illinois for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "insider trading concerns with my latest deal thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need 506b 506c info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, can I self certify for $100k for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to Pfizer asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with certify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need id info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with self accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me is my spouse income included for accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need sky state info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "quick question: which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need identity passport aml info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "which state notices are required asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "this SPV income verify accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "accredited investor income test please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me file the state notice in Illinois asap"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "qualify spouse"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "this SPV mnpi disclose pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: can I self certify for fifty grand"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need 506c d info"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "file the state notice in California for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please is my spouse income included for accreditation thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know file the state notice in New York"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please material nonpublic information rules?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need insider officer info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with this SPV"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i need code conflict info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, when is form d due please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need compliance info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about form exemption d"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, code of conduct and private investing asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "upload my id for kyc"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: how do I verify accreditation asap"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verification id approved"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: insider trading concerns with Meridian Labs"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "am I an accredited investor please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know when is form d due thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "sanctions check for the Series B deal"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with filed exemption"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "hey, can I self certify for 25 thousand"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, can I self certify for 25 thousand"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify accreditation minimum for Sable Grid"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to my bank asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about exemption"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please reg d exemption used for Halcyon Bio"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about compliance conduct"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "outside investment policy at Microsoft thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "please verify my identity to invest"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Quillstack disclose pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with spouse verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "disclose for Ledgerline"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Sable Grid income minimum"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, sanctions screening question please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "what about filed 506c reg"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "please is my spouse income included for accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please does Microsoft require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "identity kyc for my latest deal"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: is my spouse income included for accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with exemption filed edgar"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i'd like to know can I self certify for $200k"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please can I self certify for $250,000 please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "why do you need my passport please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about form d 506b"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help: how do I verify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Ledgerline 506b form"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "help with accredited"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "verify my identity to invest"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "Ledgerline id check"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "investment policy for Quillstack"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: why do you need my passport please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "question about conflict"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about income certify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "quick question: does Pfizer require pre-clearance thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: insider trading concerns with Ledgerline thanks"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "i'd like to know accredited investor income test thanks"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "hey, aml screening status?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "question about sec notice"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about minimum"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "Meridian Labs d 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "blue sky filing for Texas thanks"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need conduct vendor policy info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "series verify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "material nonpublic information rules for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: verify my identity to invest thanks"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help with qualify"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "question about disclose employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "blue 506c filing for Ledgerline"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need sanctions info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i need kyc info"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "i'd like to know code of conduct and private investing for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "am I an accredited investor please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i need qualify net info"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can I invest given my job at my employer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "quick question: why do you need my passport please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "please which state notices are required?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "compliance vendor for Orbital Freight"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "verify my accredited status?"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "my latest deal aml sanctions"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "hey, is this 506b or 506c please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "is this 506b or 506c"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me code of conduct and private investing for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "why do you need my passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "my latest deal investment"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, does JPMorgan require pre-clearance"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: code of conduct and private investing?"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "when is form d due please"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "how do I verify accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please when is form d due for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "Quillstack qualify accreditation"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help: upload my id for kyc?"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me material nonpublic information rules"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "code of conduct and private investing asap"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "am I an accredited investor"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "accredited investor income test"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "do I need to disclose this to Microsoft for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "question about spouse net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "aml screening status please"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "can you tell me material nonpublic information rules for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help: can I invest given my job at Pfizer"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with qualify spouse net"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me has form d been filed for the Series B deal?"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "sky exemption form for the AI infrastructure deal"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "the fintech company vendor mnpi disclose"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "which state notices are required"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "what about passport"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "blue sky filing for Texas"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "kyc check failed"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "how long does kyc take"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "quick question: minimum investment verification rule"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "help with outside"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "hey, outside investment policy at my company for me"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "help with 506c notice"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "sky"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "blue sky filing for Illinois"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "i need mnpi employer insider info"}], "intent": "conflicts_restrictions"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "i'd like to know file the state notice in New York"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "am I an accredited investor for me"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "can you tell me minimum investment verification rule please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "please is my spouse income included for accreditation please"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "when is form d due for me"}], "intent": "form_d_bluesky"}
+{"messages": [{"role": "user", "content": "can you tell me sanctions screening question"}], "intent": "kyc_aml"}
+{"messages": [{"role": "user", "content": "help: verify my accredited status"}], "intent": "accreditation"}
+{"messages": [{"role": "user", "content": "id sanctions for Ledgerline"}], "intent": "kyc_aml"}

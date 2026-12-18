@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside Round: deal-by-deal private investing for corporate leaders</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23050505%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%233BF08A%22 font-family=%22serif%22%3EIR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div><b>Inside Round</b><small>Private growth deals for corporate leaders</small></div></div>
+    <a class="back-site" href="../index.html">← Investor site</a>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot">Member portal · v2. Companies, deals and investor data are simulated; regulatory and market facts link to sources.</div>
+  </aside>
+  <div>
+    <div class="mtabs" id="mtabs"></div>
+    <main>
+      <div class="top">
+        <div><h1 id="vtitle">Today</h1><p id="vsub"></p></div>
+        <div class="iq" title="Venture IQ: earn XP by reviewing deals, completing lessons and asking good questions">
+          <div class="lvl" id="lvl">L4</div>
+          <div><span id="xpLabel">Venture IQ · 1,340 / 2,000 XP</span><div class="bar"><i id="xpBar" style="width:67%"></i></div></div>
+          <span class="tag sim" id="streak">9-day streak</span>
+        </div>
+      </div>
+      <section class="view" id="v-today"></section>
+      <section class="view" id="v-deals"></section>
+      <section class="view" id="v-portfolio"></section>
+      <section class="view" id="v-ask"></section>
+      <section class="view" id="v-autopilot"></section>
+      <section class="view" id="v-iq"></section>
+      <section class="view" id="v-model"></section>
+      <section class="view" id="v-research"></section>
+    </main>
+  </div>
+</div>
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="moe.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

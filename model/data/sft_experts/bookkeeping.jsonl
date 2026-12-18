@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "how much have I contributed in total for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: where is my k1 for 2025"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "capital account for 2026 please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Northwind Robotics qsbs return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "marked valuation for Meridian Labs"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please capital account for 2026"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need tax info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much carry do the leads take please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know qsbs eligibility for Sable Grid for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the Series B deal contributions in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Sable Grid carry"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "value"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know what is my capital account balance please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "why did my latest deal get marked down please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please is my k1 late please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "value for the fintech company"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, how is Cobalt Health valued now?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "drag carry sky"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: are there annual fees asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, how much carry do the leads take asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "total fees on my $100k investment thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: where is my k1 for last year"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me fair value of Northwind Robotics asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need k-1 tax schedule info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need marked value info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with drag costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "is my k1 late"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Halcyon Bio state tax"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Sable Grid marked fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me what's the current mark on Halcyon Bio"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: when do marks update?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "marks markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: where is my k1 for 2026?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, how is Orbital Freight valued now please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me fair value of the climate deal please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: where is my k1 for 2025 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a management fee for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for the AI infrastructure deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about valuation down fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Meridian Labs up down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please tax documents for the AI infrastructure deal thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: why did the fintech company get marked down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "paid contributions"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: tax documents for Cobalt Health?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me are there annual fees thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please capital account for last year?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Northwind Robotics management drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know why did Orbital Freight get marked down?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Quillstack blue costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know qsbs eligibility for the fintech company"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with marks value"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "taxes for Ledgerline"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what's the current mark on Meridian Labs please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "where is my k1 for 2026?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "is there a management fee please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: my contributions and distributions ledger thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "fair value of Northwind Robotics"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, fee drag on my returns thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: my paid in capital?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "fee percent"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know valuation methodology for my holdings for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know tax documents for Sable Grid please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the fintech company 1099"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "written markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please is there a management fee asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please how much did I put into the AI infrastructure deal"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me tax documents for Ledgerline?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about blue charges expenses"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "schedule for the climate deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "ownership balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "fair value of Orbital Freight"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "when do marks update thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please when do marks update thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with written methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how much is the setup fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about contributions contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Quillstack valuation nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me where is my k1 for last quarter?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: when do marks update for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: why did Sable Grid get marked down thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how much did I put into Northwind Robotics please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about nav valuation"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "when will I get my k-1 please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "fee drag on my returns please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: fair value of the Series B deal asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Vantage Security basis contributions balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "filing k1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with percent fee fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need marked fair info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "account capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how much carry do the leads take for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "charges percent"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "in for my latest deal"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "paid contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: is my k1 late please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "why did Northwind Robotics get marked down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me capital account for this year"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need basis contributed cost info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with k-1 return return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the fintech company contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need fair revalued info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: is my k1 late for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me what is my capital account balance?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, what is my capital account balance?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me valuation methodology for my holdings?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me what fees am I paying on Meridian Labs thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "irs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Ledgerline setup annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "the Series B deal qsbs 1099"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, what fees am I paying on the AI infrastructure deal please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "contributed paid"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for Sable Grid"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "are there annual fees for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: valuation methodology for my holdings asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me why did this SPV get marked down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me tax treatment of my spv"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about setup"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, is there a management fee thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how much carry do the leads take thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please is there a management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "the Series B deal cost contributed ownership"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about 1099 tax"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, my contributions and distributions ledger please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what fees am I paying on this SPV asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: what fees am I paying on the climate deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: was the AI infrastructure deal written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: do I need to file a k-1 please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me is my k1 late for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please how much is the setup fee for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please was Quillstack written up thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for Ledgerline asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please show my capital account statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: tax treatment of my spv please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, how much did I put into this SPV?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, my contributions and distributions ledger asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much carry do the leads take?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, was Sable Grid written up thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need fair up marks info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need percent charges info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with qsbs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: show my capital account statement please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "why did Quillstack get marked down please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me what fees am I paying on the AI infrastructure deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about qsbs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: why did the climate deal get marked down thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "irs tax"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please total fees on my $200k investment thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "show my capital account statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me how much carry do the leads take thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, what is my capital account balance please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much is the setup fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, is my k1 late please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please capital account for last year please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "april"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "in capital for the AI infrastructure deal"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "are there annual fees thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about tax april"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: are there annual fees please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the fintech company up methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "why did my latest deal get marked down thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about costs fee sky"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "how is Vantage Security valued now"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "this SPV 1099 return qsbs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about written nav fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need revalued written value info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what's the current mark on Meridian Labs please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need mark nav markdown info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: is there a management fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what fees am I paying on the Series B deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "setup annual for Northwind Robotics"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with valuation marked"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with sky carry management"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need irs 1099 info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about cost ownership"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much carry do the leads take please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when will I get my k-1 please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me why did the Series B deal get marked down please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me is there a management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need return k1 info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, is there a management fee asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me fair value of this SPV thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need fee annual drag info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know tax documents for Halcyon Bio"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, tax documents for this SPV"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: tax documents for the climate deal thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "fair value of Meridian Labs please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "fair value of the fintech company?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about marked revalued written"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: total fees on my fifty grand investment asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "my paid in capital please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how is this SPV valued now asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need contributions contributed info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "where is my k1 for last year?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, total fees on my $100k investment thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with value marks valuation"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: is there a management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: capital account for last quarter please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with nav marked"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "do I need to file a k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me tax treatment of my spv for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me show my capital account statement thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with fee percent management"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "drag fee for the climate deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need fees info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need blue fee costs info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "state"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "filing qsbs for Cobalt Health"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "capital cost for Northwind Robotics"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "was Ledgerline written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "cost statement for Quillstack"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know how much carry do the leads take please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: when will I get my k-1?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know tax treatment of my spv please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "was this SPV written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: my contributions and distributions ledger for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: capital account for 2026 please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "the Series B deal k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about contributed statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: how much did I put into Orbital Freight please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need filing irs info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, how is Quillstack valued now?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need capital basis info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please is there a management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need charges annual expenses info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what's the current mark on the Series B deal please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: show my capital account statement for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know my contributions and distributions ledger?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me when do marks update?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "the climate deal basis ownership statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my paid in capital for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please my contributions and distributions ledger asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a management fee asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "tax state for Orbital Freight"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with contributed in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please when do marks update?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: total fees on my $200k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me was the Series B deal written up please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "carry drag blue for Northwind Robotics"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "costs percent charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "blue carry sky"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "filing return return for Vantage Security"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please are there annual fees?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Orbital Freight mark nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please why did the fintech company get marked down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "is my k1 late"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need k1 filing info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "when will I get my k-1 asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "fee charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "ledger in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me is there a management fee asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when will I get my k-1?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please how is this SPV valued now asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "up marked mark"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "capital contributed contributions"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "why did Meridian Labs get marked down for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need return irs april info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me total fees on my $10,000 investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know fair value of this SPV"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Halcyon Bio mark markdown marks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know capital account for last year?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "is my k1 late thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about ledger account"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, what fees am I paying on this SPV asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about 1099 april"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me how much did I put into the Series B deal asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "is my k1 late?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with return 1099 state"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my paid in capital please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "where is my k1 for this year please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please how much did I put into Northwind Robotics"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "cost account paid"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "where is my k1 for 2025?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with value up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: how much have I contributed in total?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need k1 april info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "up for the Series B deal"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "the climate deal return taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "tax treatment of my spv"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with management fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about management setup"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need ledger contributed info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please total fees on my $25k investment please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "fee drag on my returns please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with contributions basis"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with up revalued"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Sable Grid 1099 return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "mark up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me how much did I put into Ledgerline please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about up down methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "k-1 1099 for Quillstack"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Vantage Security paid"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please is my k1 late for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know my paid in capital asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know do I need to file a k-1 for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about management expenses fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: is there a management fee thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with contributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with valuation written"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "charges management"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when will I get my k-1 asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for the fintech company"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what is my capital account balance asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please total fees on my $50k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know was Meridian Labs written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know tax documents for Quillstack please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "fair value of Cobalt Health"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "fair value of Orbital Freight"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: was Vantage Security written up for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: total fees on my 25 thousand investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "methodology down nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "drag blue for Northwind Robotics"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: qsbs eligibility for Halcyon Bio for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me how much carry do the leads take please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: was Halcyon Bio written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "tax documents for Cobalt Health"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Quillstack markdown up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how is Quillstack valued now"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "total fees on my $25k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, was Orbital Freight written up?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for the AI infrastructure deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much is the setup fee please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Sable Grid return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "statement account"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please do I need to file a k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with marks markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know my contributions and distributions ledger for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Meridian Labs paid statement contributions"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know how is the fintech company valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please show my capital account statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me tax treatment of my spv please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about april k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with percent management fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about ownership in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with sky annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need schedule info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "was the fintech company written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "return irs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me my paid in capital asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, what's the current mark on the fintech company"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need ownership in info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need down info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: how much is the setup fee thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the current mark on the AI infrastructure deal?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "tax schedule for the climate deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: capital account for 2026 asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "why did Meridian Labs get marked down please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need sky expenses info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Cobalt Health schedule taxes filing"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need capital account balance info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about irs taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: how is my latest deal valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, is my k1 late"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me what fees am I paying on my latest deal for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how is Northwind Robotics valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: what's the current mark on my latest deal"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about capital contributed account"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Northwind Robotics sky expenses"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please my contributions and distributions ledger for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: how much did I put into the climate deal for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about contributions in paid"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "was Northwind Robotics written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know qsbs eligibility for the Series B deal please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for Ledgerline thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much did I put into the fintech company"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: total fees on my $10,000 investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: fair value of Ledgerline thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: valuation methodology for my holdings for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Orbital Freight charges carry"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "contributions in for Meridian Labs"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know qsbs eligibility for the AI infrastructure deal?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Ledgerline percent charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with paid ownership"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what's the current mark on Northwind Robotics?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "how much did I put into Vantage Security"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with written up value"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please fair value of this SPV"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "revalued for Sable Grid"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please tax documents for this SPV please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: qsbs eligibility for the AI infrastructure deal please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me what fees am I paying on Cobalt Health thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: how much is the setup fee please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, fair value of Orbital Freight please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "qsbs eligibility for this SPV thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with blue expenses"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "is my k1 late please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "annual sky for this SPV"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with drag sky costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please how much have I contributed in total?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "account contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "where is my k1 for 2026"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "this SPV setup fee blue"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need marked fair info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Orbital Freight state"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "carry costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, total fees on my $25k investment please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much carry do the leads take thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Northwind Robotics state filing"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how is Ledgerline valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, qsbs eligibility for Quillstack"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: fee drag on my returns?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much carry do the leads take?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me capital account for this year asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with marks valuation methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please capital account for Q3 thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please what's the current mark on this SPV?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need in info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much did I put into Sable Grid asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "do I need to file a k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "how much did I put into Vantage Security"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me where is my k1 for 2026"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "this SPV k1 taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about april"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please what fees am I paying on Quillstack?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about basis account"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please how is the fintech company valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: how is the climate deal valued now for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "return for Orbital Freight"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "capital account for 2026 thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: what's the current mark on the AI infrastructure deal for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know how much is the setup fee please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "mark nav for Quillstack"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "ledger in for the fintech company"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "total fees on my $25k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know my contributions and distributions ledger asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the Series B deal nav down up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: is there a management fee thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what fees am I paying on the AI infrastructure deal for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with costs blue"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please what fees am I paying on Halcyon Bio"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need 1099 qsbs info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about fee management"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Cobalt Health fees expenses"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about 1099 taxes return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about marks revalued"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know what fees am I paying on the Series B deal for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need fees expenses info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: are there annual fees asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with balance in statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "when will I get my k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "costs annual for the AI infrastructure deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: is my k1 late for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me fee drag on my returns for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, is there a management fee for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, when do marks update for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me tax documents for the fintech company"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, how is Vantage Security valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, tax documents for the Series B deal please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "when will I get my k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what fees am I paying on Sable Grid"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: why did the climate deal get marked down asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "account basis ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: where is my k1 for 2025"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "is my k1 late"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, my contributions and distributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about contributed in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Ledgerline drag annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please when do marks update please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know tax treatment of my spv asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me show my capital account statement thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "do I need to file a k-1?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "show my capital account statement thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "tax documents for Ledgerline"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about setup annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Sable Grid in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how is Meridian Labs valued now asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "value marked for Northwind Robotics"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need carry charges annual info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please qsbs eligibility for Cobalt Health for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the Series B deal mark marked nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help: was Orbital Freight written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need up value fair info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: my paid in capital please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please do I need to file a k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me how much did I put into Vantage Security asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about marks up down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about methodology down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with methodology fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "where is my k1 for last quarter?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, fair value of Orbital Freight thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about mark markdown marks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "carry costs charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much did I put into Cobalt Health please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with k-1 qsbs return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "carry"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me do I need to file a k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please show my capital account statement please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: how much is the setup fee for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "in contributions contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "the Series B deal irs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "tax treatment of my spv please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: do I need to file a k-1 for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: capital account for Q3 please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me show my capital account statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: total fees on my $10,000 investment thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Ledgerline statement cost"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please why did Vantage Security get marked down thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, tax treatment of my spv"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: how much have I contributed in total please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "irs for the Series B deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: how much is the setup fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: total fees on my $100k investment?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please is there a management fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: do I need to file a k-1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about k1 state schedule"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: what's the current mark on Ledgerline?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "1099 filing return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "is there a management fee for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need contributed balance info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with methodology marks fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "1099 irs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about carry sky"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please show my capital account statement for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: what's the current mark on the fintech company thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Vantage Security marked"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need methodology revalued info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about fair nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need marked info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: tax documents for Halcyon Bio"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please when do marks update thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me how much is the setup fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i'd like to know valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please how is Halcyon Bio valued now thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please what's the current mark on the Series B deal for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: where is my k1 for Q3 please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "can you tell me valuation methodology for my holdings please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need account capital info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: my paid in capital please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about markdown methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "capital account for last quarter thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me how much carry do the leads take asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with balance statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about cost account basis"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "is my k1 late thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know tax treatment of my spv"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about filing taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about tax schedule taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with tax return qsbs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know qsbs eligibility for Meridian Labs?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "tax documents for Vantage Security asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about return filing"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about return schedule"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about written methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "how is my latest deal valued now?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know when will I get my k-1?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about statement cost"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about capital contributed ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, my contributions and distributions ledger please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "the fintech company fair methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "contributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Halcyon Bio blue expenses annual"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me how much have I contributed in total please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about mark fair"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: tax treatment of my spv thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: how much did I put into Quillstack please"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "where is my k1 for last year"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about tax state"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know show my capital account statement thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "capital account for Q3"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "when do marks update please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about setup blue"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me was Vantage Security written up thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me fee drag on my returns for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please fair value of Cobalt Health for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need down nav revalued info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the current mark on Northwind Robotics thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: how much have I contributed in total thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me is my k1 late please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: what is my capital account balance?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me what fees am I paying on the AI infrastructure deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "fee drag on my returns?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "was Quillstack written up"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "tax documents for Cobalt Health asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, is my k1 late asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, how is Sable Grid valued now please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "ledger ownership capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Meridian Labs annual expenses costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "my paid in capital asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about account cost"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i'd like to know how much is the setup fee asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me my contributions and distributions ledger"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need tax info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "Vantage Security balance in statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, capital account for this year thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "k1 tax schedule"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about costs"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "when do marks update for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: valuation methodology for my holdings"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need percent fees drag info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "how much have I contributed in total"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "do I need to file a k-1 please"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "valuation value mark for Ledgerline"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: fair value of Cobalt Health thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "contributed statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: what's the current mark on my latest deal"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about schedule april filing"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "can you tell me tax documents for Halcyon Bio asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "please when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "where is my k1 for Q3 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what fees am I paying on Vantage Security please"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: total fees on my $25k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "i need qsbs schedule info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "total fees on my $200k investment"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what about qsbs taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, are there annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "how much did I put into the Series B deal"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about fair markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about ledger capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with return irs 1099"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "markdown down marked"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me when do marks update?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "Vantage Security setup drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: qsbs eligibility for Vantage Security thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "methodology"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "what about sky percent"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "help with valuation marked markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, fee drag on my returns asap"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "irs tax for the fintech company"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "capital account for last year"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, my paid in capital for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "question about qsbs schedule return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "is there a management fee"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "what's the current mark on Quillstack asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help with drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: my paid in capital thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about basis contributed capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "what about drag management"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please how much have I contributed in total asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about qsbs return"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: when will I get my k-1 thanks"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what about capital contributed statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need tax filing info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i'd like to know how much did I put into Ledgerline?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about sky percent"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please how much have I contributed in total for me"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "hey, where is my k1 for last quarter"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, why did Quillstack get marked down?"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need april taxes state info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "hey, was Ledgerline written up please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "quick question: was Orbital Freight written up for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "question about valuation down"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i need blue charges info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Northwind Robotics percent expenses drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, my paid in capital asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much did I put into Quillstack asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "why did Halcyon Bio get marked down thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "capital account for 2025?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help: qsbs eligibility for my latest deal"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "i need setup costs info"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "please what fees am I paying on Orbital Freight"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: what is my capital account balance"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with k-1 return k1"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "the Series B deal valuation"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "please tax documents for the Series B deal for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "markdown"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, fair value of Sable Grid"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "are there annual fees for me"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "capital ledger for the AI infrastructure deal"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need marks mark info"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "when do marks update"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, how much is the setup fee thanks"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "quick question: was my latest deal written up please"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "help: what fees am I paying on the Series B deal"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "can you tell me show my capital account statement asap"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "quick question: is my k1 late asap"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "question about annual drag"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "how much is the setup fee?"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "my latest deal basis statement"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need account in info"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "please why did Cobalt Health get marked down for me"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "i'd like to know my paid in capital"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with balance in"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "i need k-1 tax info"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help: what's the current mark on Cobalt Health thanks"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "the Series B deal schedule"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "1099 for Meridian Labs"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "Cobalt Health paid contributed"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "how much carry do the leads take"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "tax treatment of my spv?"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "quick question: what is my capital account balance?"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "where is my k1 for last year"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "what's the current mark on Northwind Robotics asap"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "hey, fee drag on my returns"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "Cobalt Health marked value nav"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal fair nav value"}], "intent": "nav_marks"}
+{"messages": [{"role": "user", "content": "can you tell me do I need to file a k-1 for me"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "help with taxes"}], "intent": "k1_tax"}
+{"messages": [{"role": "user", "content": "basis contributed balance for Northwind Robotics"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "question about costs annual fees"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "my contributions and distributions ledger thanks"}], "intent": "capital_account"}
+{"messages": [{"role": "user", "content": "help with charges"}], "intent": "fees_expenses"}
+{"messages": [{"role": "user", "content": "hey, total fees on my 25 thousand investment?"}], "intent": "fees_expenses"}

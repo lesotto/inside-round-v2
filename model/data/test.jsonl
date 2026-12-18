@@ -1,0 +1,480 @@
+{"text": "co-invest rights side letter for me", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "downside scenario for Cobalt Health asap", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "hey, how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "help: edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "quick question: what are the terms of the climate deal?", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "can you tell me how many spots are left", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "how much is my portfolio worth now for me", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "how many spots are left", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "form d deadline for this spv?", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "i'd like to know rank the open deals", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "break down the spv expenses asap", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "quick question: side by side Halcyon Bio and peers", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "hey, form d deadline for this spv", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "quick question: is this a conflict with my employer?", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "help: side by side my latest deal and peers thanks", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "hey, how does the AI infrastructure deal make money", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "was the Quillstack acquisition paid to investors thanks", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "quick question: schedule a call with the Orbital Freight founder thanks", "intent": "update_request", "expert": "investor_relations"}
+{"text": "please downside scenario for Cobalt Health", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "quick question: does my series 65 count for accreditation?", "intent": "accreditation", "expert": "compliance"}
+{"text": "hey, where do I wire fifty grand thanks", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "hey, side by side Halcyon Bio and peers thanks", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "net proceeds after carry", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "which documents are pending signature", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "i'd like to know how many spots are left?", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "can you tell me what is my ownership percentage of the spv asap", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "hey, where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "what does the lpa say about follow ons for me", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "what's new at Meridian Labs please", "intent": "news_update", "expert": "investor_relations"}
+{"text": "help: can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "i'd like to know where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "form d deadline for this spv asap", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "i'd like to know explain the cap and discount on Vantage Security for me", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "can I get the latest investor update for Northwind Robotics", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, net proceeds after carry for me", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "quick question: form d deadline for this spv for me", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "break down the spv expenses?", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "help: e-sign the documents for the climate deal", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "hey, what's my cost basis in this SPV", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "am I up or down overall thanks", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "i'd like to know what does the lpa say about follow ons", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "hey, liquidity before exit", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please was the Sable Grid acquisition paid to investors thanks", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "please is my kyc approved asap", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "is this SPV a vendor to my bank for me", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "hey, explain the cap and discount on the climate deal", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "summarize Ledgerline in two sentences asap", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "hey, where do I wire $25k please", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "please liquidity before exit for me", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "side by side Vantage Security and peers", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "i'd like to know rank the open deals?", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "i'd like to know is the climate deal a vendor to JPMorgan", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "quick question: downside scenario for Halcyon Bio asap", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "where do I wire $100k", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "quick question: can the manager change terms", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "quick question: schedule a call with the this SPV founder for me", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, net proceeds after carry asap", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "e-sign the documents for Orbital Freight for me", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "please what is my ownership percentage of the spv?", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "help: side by side Orbital Freight and peers thanks", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "quick question: how much is my portfolio worth now asap", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "did my latest deal announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "can you tell me transfer my interest to my trust asap", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "help: liquidity before exit asap", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please was the Meridian Labs acquisition paid to investors for me", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "explain the cap and discount on the Series B deal", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "quick question: where is my payout for me", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "quick question: schedule a call with the my latest deal founder", "intent": "update_request", "expert": "investor_relations"}
+{"text": "please where is my payout for me", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "am I up or down overall", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "schedule a call with the the Series B deal founder please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, does my series 65 count for accreditation thanks", "intent": "accreditation", "expert": "compliance"}
+{"text": "please rank the open deals for me", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "can you tell me what are the terms of Ledgerline", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "quick question: what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "how much is left in the allocation please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "transfer my interest to my trust for me", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "what's new at Ledgerline asap", "intent": "news_update", "expert": "investor_relations"}
+{"text": "help: break down the spv expenses thanks", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "quick question: where is my payout asap", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "please what is my ownership percentage of the spv", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "hey, summarize the fintech company in two sentences", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "quick question: schedule a call with the this SPV founder for me", "intent": "update_request", "expert": "investor_relations"}
+{"text": "how does my latest deal make money", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "help: fill out the subscription documents thanks", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "downside scenario for Northwind Robotics thanks", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "can you tell me what does the lpa say about follow ons?", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "can you tell me can I get the latest investor update for Northwind Robotics please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "co-invest rights side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "edgar filing status?", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "can the manager change terms please", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "help: red flags in Sable Grid diligence?", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "can you tell me is this a conflict with my company please", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can you tell me am I up or down overall", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "help: transfer my interest to my trust please", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "break down the spv expenses asap", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "can you tell me net proceeds after carry?", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "quick question: co-invest rights side letter for me", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "i'd like to know fill out the subscription documents thanks", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "help: what does the lpa say about follow ons asap", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "please does my series 65 count for accreditation thanks", "intent": "accreditation", "expert": "compliance"}
+{"text": "is the AI infrastructure deal a vendor to JPMorgan thanks", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "please rank the open deals thanks", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "quick question: what are the terms of my latest deal", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "i'd like to know how many spots are left please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "i'd like to know schedule a call with the Halcyon Bio founder", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, which documents are pending signature for me", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "where do I wire $250,000?", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "can you tell me downside scenario for Northwind Robotics please", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "is Cobalt Health a vendor to my bank", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "please rank the open deals", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "fill out the subscription documents?", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "what representations am I making please", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "downside scenario for the fintech company", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "hey, how many spots are left for me", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "i'd like to know is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "how much do I keep after carry on a 3x asap", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "help: will the k1 be ready before april thanks", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "hey, where is my payout thanks", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "what representations am I making thanks", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "can you tell me explain the cap and discount on Orbital Freight", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "i'd like to know edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "help: summarize the Series B deal in two sentences asap", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "help: net proceeds after carry?", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "was the Orbital Freight acquisition paid to investors", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "i'd like to know does my series 65 count for accreditation for me", "intent": "accreditation", "expert": "compliance"}
+{"text": "please has my wire arrived asap", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "side by side the climate deal and peers for me", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "quick question: what state tax returns do I owe?", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "will the k1 be ready before april asap", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "quick question: can I get the latest investor update for the fintech company please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "can you tell me has my wire arrived", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "i'd like to know co-invest rights side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "help: identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "i'd like to know do I qualify with my salary?", "intent": "accreditation", "expert": "compliance"}
+{"text": "hey, what state tax returns do I owe asap", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "please which documents are pending signature?", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "can you tell me am I up or down overall for me", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "downside scenario for my latest deal asap", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "help: nav of the spv", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "liquidity before exit please", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "i'd like to know which documents are pending signature", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "hey, will the k1 be ready before april asap", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "please how much is left in the allocation", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "hey, what is my ownership percentage of the spv asap", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "i'd like to know what's new at this SPV", "intent": "news_update", "expert": "investor_relations"}
+{"text": "help: net proceeds after carry for me", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "can you tell me how does Sable Grid make money asap", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "quick question: summarize the fintech company in two sentences", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "how does Northwind Robotics make money asap", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "did the AI infrastructure deal announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "can you tell me nav of the spv", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "how does Orbital Freight make money thanks", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "hey, rank the open deals asap", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "i'd like to know transfer my interest to my trust thanks", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please is this a conflict with my employer asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "quick question: what's my cost basis in Cobalt Health", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "help: has my wire arrived thanks", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "hey, nav of the spv?", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "hey, what is my ownership percentage of the spv?", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "please form d deadline for this spv asap", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "form d deadline for this spv please", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "quick question: do I qualify with my salary please", "intent": "accreditation", "expert": "compliance"}
+{"text": "how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "i'd like to know summarize Meridian Labs in two sentences?", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "help: summarize the fintech company in two sentences please", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "i'd like to know nav of the spv asap", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "help: can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "please liquidity before exit for me", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please e-sign the documents for Cobalt Health please", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "quick question: what's my cost basis in Cobalt Health for me", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "please co-invest rights side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "help: is this SPV a vendor to Microsoft asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "red flags in Meridian Labs diligence please", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "side by side Orbital Freight and peers please", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "help: did Northwind Robotics announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "please what is my ownership percentage of the spv?", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "can the manager change terms", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "co-invest rights side letter?", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "how many spots are left please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "hey, side by side Sable Grid and peers", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "can you tell me schedule a call with the Cobalt Health founder?", "intent": "update_request", "expert": "investor_relations"}
+{"text": "can you tell me am I up or down overall?", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "please rank the open deals?", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "quick question: is Quillstack a vendor to my employer", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "quick question: has my wire arrived asap", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "i'd like to know is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "quick question: nav of the spv", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "do I qualify with my salary please", "intent": "accreditation", "expert": "compliance"}
+{"text": "how much is left in the allocation for me", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "i'd like to know what does the lpa say about follow ons", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "quick question: nav of the spv for me", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "summarize my latest deal in two sentences", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "help: side by side Northwind Robotics and peers?", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "hey, was the Northwind Robotics acquisition paid to investors thanks", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "i'd like to know can I get a side letter thanks", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "can you tell me what does the lpa say about follow ons for me", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "has my wire arrived thanks", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "can you tell me where do I wire $50k thanks", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "do I qualify with my salary", "intent": "accreditation", "expert": "compliance"}
+{"text": "quick question: is this a conflict with Microsoft asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can you tell me where do I wire $200k asap", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "break down the spv expenses?", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "does my series 65 count for accreditation for me", "intent": "accreditation", "expert": "compliance"}
+{"text": "break down the spv expenses for me", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "quick question: what is my ownership percentage of the spv", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "explain the cap and discount on the fintech company", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "quick question: what did the blue sky fees cost thanks", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "please transfer my interest to my trust please", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please what representations am I making asap", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "help: can I get a side letter thanks", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "what's new at Halcyon Bio", "intent": "news_update", "expert": "investor_relations"}
+{"text": "hey, how much is my portfolio worth now please", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "does my series 65 count for accreditation", "intent": "accreditation", "expert": "compliance"}
+{"text": "quick question: what are the terms of Sable Grid", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "summarize Quillstack in two sentences?", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "is this a conflict with my bank", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "hey, has my wire arrived please", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "i'd like to know was the my latest deal acquisition paid to investors", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "please does my series 65 count for accreditation please", "intent": "accreditation", "expert": "compliance"}
+{"text": "can you tell me will the k1 be ready before april for me", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "i'd like to know what state tax returns do I owe?", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "i'd like to know how much is left in the allocation", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "red flags in Northwind Robotics diligence", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "please what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "quick question: what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "quick question: do I qualify with my salary?", "intent": "accreditation", "expert": "compliance"}
+{"text": "help: nav of the spv please", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "downside scenario for Meridian Labs asap", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "quick question: transfer my interest to my trust", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "quick question: liquidity before exit", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "help: how does Sable Grid make money", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "can you tell me schedule a call with the the AI infrastructure deal founder thanks", "intent": "update_request", "expert": "investor_relations"}
+{"text": "help: where do I wire $50k?", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "co-invest rights side letter asap", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "please liquidity before exit for me", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please where do I wire $50k", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "nav of the spv", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "quick question: e-sign the documents for the AI infrastructure deal for me", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "fill out the subscription documents", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "what state tax returns do I owe?", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "please how much is left in the allocation please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "i'd like to know is my kyc approved please", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "hey, form d deadline for this spv for me", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "i'd like to know identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "i'd like to know form d deadline for this spv asap", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "i'd like to know is this a conflict with Pfizer?", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "fill out the subscription documents thanks", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "what is my ownership percentage of the spv for me", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "please did Vantage Security announce anything for me", "intent": "news_update", "expert": "investor_relations"}
+{"text": "please what's new at Ledgerline for me", "intent": "news_update", "expert": "investor_relations"}
+{"text": "i'd like to know is this a conflict with my employer asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can you tell me was the Cobalt Health acquisition paid to investors", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "please which documents are pending signature", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "can you tell me how are private marks calculated", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "hey, how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "quick question: e-sign the documents for this SPV", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "which documents are pending signature please", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "please can I get the latest investor update for Halcyon Bio for me", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, what does the lpa say about follow ons thanks", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "i'd like to know how much do I keep after carry on a 3x", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "will the k1 be ready before april", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "quick question: e-sign the documents for Orbital Freight thanks", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "i'd like to know how much do I keep after carry on a 3x please", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "hey, what are the terms of this SPV?", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "please is Sable Grid a vendor to JPMorgan", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can the manager change terms?", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "help: co-invest rights side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "help: net proceeds after carry please", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "please explain the cap and discount on my latest deal", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "help: edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "will the k1 be ready before april", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "please what's new at Cobalt Health?", "intent": "news_update", "expert": "investor_relations"}
+{"text": "hey, what does the lpa say about follow ons please", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "help: fill out the subscription documents please", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "i'd like to know has my wire arrived", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "hey, transfer my interest to my trust?", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "summarize Ledgerline in two sentences?", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "red flags in Vantage Security diligence for me", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "help: identity verification for investing for me", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "what does the lpa say about follow ons", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "can the manager change terms", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "can you tell me schedule a call with the Halcyon Bio founder", "intent": "update_request", "expert": "investor_relations"}
+{"text": "how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "help: edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "please e-sign the documents for Orbital Freight?", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "did Ledgerline announce anything for me", "intent": "news_update", "expert": "investor_relations"}
+{"text": "hey, how many spots are left", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "i'd like to know what state tax returns do I owe", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "quick question: how does the Series B deal make money?", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "hey, what are the terms of Orbital Freight thanks", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "quick question: am I up or down overall?", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "i'd like to know what representations am I making", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "quick question: how much do I keep after carry on a 3x?", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "i'd like to know how are private marks calculated thanks", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "help: nav of the spv please", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "what are the terms of Cobalt Health thanks", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "hey, break down the spv expenses", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "transfer my interest to my trust", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "please did the Series B deal announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "how are private marks calculated", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "quick question: transfer my interest to my trust", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "i'd like to know can the manager change terms thanks", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "please do I qualify with my salary", "intent": "accreditation", "expert": "compliance"}
+{"text": "i'd like to know can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "nav of the spv", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "i'd like to know rank the open deals?", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "can you tell me is the fintech company a vendor to my bank please", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "am I up or down overall thanks", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "e-sign the documents for my latest deal", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "i'd like to know will the k1 be ready before april", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "help: how does this SPV make money", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "red flags in Ledgerline diligence thanks", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "hey, does my series 65 count for accreditation", "intent": "accreditation", "expert": "compliance"}
+{"text": "can you tell me can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "hey, can I get the latest investor update for Ledgerline thanks", "intent": "update_request", "expert": "investor_relations"}
+{"text": "how much do I keep after carry on a 3x", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "quick question: how many spots are left", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "what representations am I making", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "how much is left in the allocation", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "hey, is my kyc approved thanks", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "did Northwind Robotics announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "i'd like to know did Northwind Robotics announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "quick question: what's my cost basis in the fintech company please", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "please how much is left in the allocation asap", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "quick question: will the k1 be ready before april thanks", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "i'd like to know can I get the latest investor update for Orbital Freight please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, can I get the latest investor update for Quillstack please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "am I up or down overall?", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "explain the cap and discount on the Series B deal", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "please what's new at my latest deal?", "intent": "news_update", "expert": "investor_relations"}
+{"text": "hey, what are the terms of Vantage Security thanks", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "will the k1 be ready before april", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "help: how much do I keep after carry on a 3x?", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "what's my cost basis in Sable Grid for me", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "rank the open deals for me", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "hey, form d deadline for this spv asap", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "schedule a call with the my latest deal founder", "intent": "update_request", "expert": "investor_relations"}
+{"text": "i'd like to know form d deadline for this spv?", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "can you tell me what's new at this SPV", "intent": "news_update", "expert": "investor_relations"}
+{"text": "help: am I up or down overall?", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "how are private marks calculated asap", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "hey, what's my cost basis in the Series B deal please", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "can you tell me what's my cost basis in Orbital Freight", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "hey, e-sign the documents for the climate deal", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "help: what are the terms of this SPV asap", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "edgar filing status?", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "quick question: rank the open deals for me", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "help: red flags in Cobalt Health diligence", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "help: what did the blue sky fees cost asap", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "can you tell me am I up or down overall", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "help: can I get the latest investor update for Vantage Security", "intent": "update_request", "expert": "investor_relations"}
+{"text": "was the the fintech company acquisition paid to investors", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "is the climate deal a vendor to Pfizer", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "hey, which documents are pending signature?", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "quick question: how much do I keep after carry on a 3x?", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "can you tell me can I get a side letter for me", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "hey, fill out the subscription documents?", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "hey, can I get the latest investor update for Quillstack please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "hey, can the manager change terms", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "what's new at Meridian Labs asap", "intent": "news_update", "expert": "investor_relations"}
+{"text": "net proceeds after carry please", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "help: is my kyc approved", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "what representations am I making", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "quick question: do I qualify with my salary", "intent": "accreditation", "expert": "compliance"}
+{"text": "i'd like to know what is my ownership percentage of the spv", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "i'd like to know has my wire arrived?", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "what state tax returns do I owe", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "hey, transfer my interest to my trust", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "can you tell me where do I wire 25 thousand", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "i'd like to know red flags in Orbital Freight diligence please", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "break down the spv expenses", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "can you tell me how much is my portfolio worth now please", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "what's my cost basis in Sable Grid for me", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "break down the spv expenses", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "liquidity before exit please", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "hey, what state tax returns do I owe", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "co-invest rights side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "can you tell me red flags in the AI infrastructure deal diligence for me", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "what are the terms of Ledgerline", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "help: has my wire arrived?", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "downside scenario for Quillstack", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "hey, has my wire arrived", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "quick question: which documents are pending signature asap", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "can you tell me red flags in my latest deal diligence thanks", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "please net proceeds after carry", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "how are private marks calculated asap", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "i'd like to know how many spots are left for me", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "help: what's my cost basis in Orbital Freight", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "please what's new at the AI infrastructure deal?", "intent": "news_update", "expert": "investor_relations"}
+{"text": "how much is my portfolio worth now", "intent": "portfolio_performance", "expert": "investor_relations"}
+{"text": "hey, liquidity before exit asap", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "can I get the latest investor update for Quillstack please", "intent": "update_request", "expert": "investor_relations"}
+{"text": "please is my kyc approved thanks", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "i'd like to know what is my ownership percentage of the spv", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "help: red flags in this SPV diligence asap", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "net proceeds after carry thanks", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "hey, do I qualify with my salary please", "intent": "accreditation", "expert": "compliance"}
+{"text": "i'd like to know fill out the subscription documents", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "quick question: what representations am I making for me", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "hey, what state tax returns do I owe please", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "quick question: can the manager change terms thanks", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "help: what does the lpa say about follow ons thanks", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "quick question: break down the spv expenses?", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "help: where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "edgar filing status", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "hey, does my series 65 count for accreditation", "intent": "accreditation", "expert": "compliance"}
+{"text": "liquidity before exit for me", "intent": "transfer_secondary", "expert": "fund_admin"}
+{"text": "quick question: is this a conflict with a Fortune 500 company asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can you tell me where do I wire $50k", "intent": "capital_call_wire", "expert": "fund_admin"}
+{"text": "help: what did the blue sky fees cost for me", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "can you tell me how does this SPV make money for me", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "can you tell me is this a conflict with Pfizer", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "fill out the subscription documents asap", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "i'd like to know how are private marks calculated for me", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "can you tell me how much is left in the allocation for me", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "did the AI infrastructure deal announce anything", "intent": "news_update", "expert": "investor_relations"}
+{"text": "can you tell me was the Sable Grid acquisition paid to investors?", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "hey, how are private marks calculated thanks", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "i'd like to know side by side Vantage Security and peers thanks", "intent": "deal_compare", "expert": "deal_analyst"}
+{"text": "quick question: how many spots are left please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "hey, does my series 65 count for accreditation", "intent": "accreditation", "expert": "compliance"}
+{"text": "hey, e-sign the documents for my latest deal?", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "which documents are pending signature please", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "identity verification for investing thanks", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "hey, what representations am I making", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "fill out the subscription documents please", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "hey, how does Halcyon Bio make money", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "hey, what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "identity verification for investing please", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "is the fintech company a vendor to Pfizer asap", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "explain the cap and discount on Orbital Freight", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "how much do I keep after carry on a 3x", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "what did the blue sky fees cost", "intent": "fees_expenses", "expert": "bookkeeping"}
+{"text": "hey, how are private marks calculated thanks", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "help: do I qualify with my salary for me", "intent": "accreditation", "expert": "compliance"}
+{"text": "hey, edgar filing status?", "intent": "form_d_bluesky", "expert": "compliance"}
+{"text": "please what representations am I making please", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "help: how much do I keep after carry on a 3x please", "intent": "waterfall_carry", "expert": "fund_admin"}
+{"text": "help: do I qualify with my salary asap", "intent": "accreditation", "expert": "compliance"}
+{"text": "how are private marks calculated", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "hey, what's my cost basis in this SPV?", "intent": "capital_account", "expert": "bookkeeping"}
+{"text": "i'd like to know what state tax returns do I owe", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "was the Quillstack acquisition paid to investors thanks", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "can you tell me what state tax returns do I owe?", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "please how much is left in the allocation please", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "quick question: can I get a side letter", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "please what representations am I making", "intent": "sub_agreement", "expert": "legal_docs"}
+{"text": "please co-invest rights side letter for me", "intent": "side_letter", "expert": "legal_docs"}
+{"text": "where is my payout", "intent": "distribution_status", "expert": "investor_relations"}
+{"text": "i'd like to know explain the cap and discount on Vantage Security please", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "help: downside scenario for Vantage Security", "intent": "deal_risk", "expert": "deal_analyst"}
+{"text": "please how much is left in the allocation?", "intent": "closing_timeline", "expert": "fund_admin"}
+{"text": "can the manager change terms", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "hey, will the k1 be ready before april?", "intent": "k1_tax", "expert": "bookkeeping"}
+{"text": "can you tell me summarize Sable Grid in two sentences asap", "intent": "company_explain", "expert": "deal_analyst"}
+{"text": "can you tell me which documents are pending signature please", "intent": "esign_status", "expert": "legal_docs"}
+{"text": "can you tell me identity verification for investing", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "can you tell me identity verification for investing?", "intent": "kyc_aml", "expert": "compliance"}
+{"text": "quick question: can the manager change terms please", "intent": "operating_agreement", "expert": "legal_docs"}
+{"text": "quick question: did Cobalt Health announce anything thanks", "intent": "news_update", "expert": "investor_relations"}
+{"text": "help: explain the cap and discount on my latest deal please", "intent": "deal_terms", "expert": "deal_analyst"}
+{"text": "hey, is this a conflict with my company thanks", "intent": "conflicts_restrictions", "expert": "compliance"}
+{"text": "can you tell me how are private marks calculated?", "intent": "nav_marks", "expert": "bookkeeping"}
+{"text": "help: how much do I keep after carry on a 3x asap", "intent": "waterfall_carry", "expert": "fund_admin"}

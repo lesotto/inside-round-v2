@@ -1,0 +1,23 @@
+# IR-MoE-6x1.5B: six domain experts, top-2 routing, base model kept as shared expert.
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+architecture: qwen
+gate_mode: hidden          # router initialised from hidden states of the prompts below
+dtype: bfloat16
+experts_per_token: 2
+shared_experts:
+  - source_model: Qwen/Qwen2.5-1.5B-Instruct
+    positive_prompts: ["Hello, I have a question about my private investments"]
+    residual_scale: 0.1
+experts:
+  - source_model: ./experts/deal_analyst
+    positive_prompts: ["what is the valuation and liquidation preference", "biggest risks with this company", "compare this deal to competitors", "explain what the company does"]
+  - source_model: ./experts/investor_relations
+    positive_prompts: ["how is my portfolio performing tvpi irr", "any news on my companies today", "when will I get my distribution", "send me the latest investor update"]
+  - source_model: ./experts/bookkeeping
+    positive_prompts: ["what is my capital account balance", "what fees am I paying", "when will I get my k-1", "current mark on this holding"]
+  - source_model: ./experts/compliance
+    positive_prompts: ["am I an accredited investor", "kyc identity verification", "when is form d due blue sky", "can I invest given my employer policy pre-clearance"]
+  - source_model: ./experts/fund_admin
+    positive_prompts: ["wire instructions for my capital call", "when does the deal close", "transfer my units to my trust", "how is carry calculated waterfall"]
+  - source_model: ./experts/legal_docs
+    positive_prompts: ["generate my subscription agreement", "summarize the operating agreement", "can I get a side letter", "docusign status of my documents"]

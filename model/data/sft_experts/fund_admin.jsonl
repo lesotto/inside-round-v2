@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "quick question: deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "liquidity for my latest deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hurdle rate on Cobalt Health"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need subscribed info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I exit early from Orbital Freight"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal ach funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "closing date for the spv asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I still get in to Orbital Freight please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "the climate deal assign exit transfer"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about net profit"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, assign my interest to my spouse?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "bank payment wire for the Series B deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about date subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: capital call for my latest deal asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire capital for Quillstack"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "closing date for the spv please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with commit subscribed allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "of return carry for Meridian Labs"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, confirm receipt of my funds thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about receipt transfer"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about carried hurdle multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about timing spots"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "capital call for Quillstack"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "assign for the AI infrastructure deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "tender liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need liquidity sell tender info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, tender offer for the climate deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about ira secondary sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "transfer sell for the climate deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "stake early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about trust"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about deadline spots"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about waterfall profit of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with return"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me tender offer for my latest deal thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can I still get in to the AI infrastructure deal"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about timing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: can I exit early from the climate deal?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please when does carry kick in for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please carry on $50k at 5x asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please carry on fifty grand at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "capital call for Orbital Freight please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need money info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: can I sell my stake in the Series B deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need date closing info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "transfer request"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please can I still get in to my latest deal asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me how do I fund my commitment?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hurdle rate on my latest deal?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know secondary sale options for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: is carry deal by deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I still get in to Northwind Robotics"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Quillstack closing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me move my spv units to my ira for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: capital call for Quillstack thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about interest of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "the climate deal capital ach instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about return waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me transfer request?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, assign my interest to my spouse asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: when does Cobalt Health close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about early tender"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Halcyon Bio multiple net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "deadline to commit?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "how is carry calculated?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "wire deadline thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please transfer request"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about close date"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need subscribed info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me move my spv units to my ira for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about timing second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "confirm receipt of my funds please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal net waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "is carry deal by deal?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "close commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about subscribed closing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know move my spv units to my ira?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, hurdle rate on the AI infrastructure deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "secondary sale options?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need wire bank info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "closing date for the spv?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, confirm receipt of my funds?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: can I sell my stake in Northwind Robotics for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when is funding due for Sable Grid please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about units early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "second left"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: tender offer for this SPV"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need deadline close subscribed info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I exit early from Northwind Robotics please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: is carry deal by deal?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about funding arrived money"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, when is funding due for Vantage Security please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: carry on $50k at 5x?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: carry on $200k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "when does the climate deal close asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: move my spv units to my ira thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "return for this SPV"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with bank payment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about timing allocation close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: capital call for Vantage Security"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I exit early from the fintech company"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "return of capital before carry please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need transfer commitment info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "tender offer for Meridian Labs"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need arrived info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when will the deal close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "transfer for the Series B deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Halcyon Bio exit stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "deadline left"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with waterfall multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, deadline to commit please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when is funding due for Northwind Robotics please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me hurdle rate on Meridian Labs"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: can I pay by ach?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need fund info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "is carry deal by deal thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "payment instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: can I exit early from Meridian Labs"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "carried interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about hurdle interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about capital of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need ira secondary tender info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Halcyon Bio units"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, wire deadline"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know deadline to commit for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Vantage Security interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about date commit close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about early transfer"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: when is funding due for this SPV for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: can I sell my stake in Halcyon Bio asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about capital waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with arrived capital receipt"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me wire instructions for the climate deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I sell my stake in Sable Grid asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: assign my interest to my spouse please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "units stake exit for Vantage Security"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: can I exit early from the fintech company please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: when does Vantage Security close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me can I still get in to this SPV asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need of net info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about hurdle carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me hurdle rate on this SPV asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know return of capital before carry thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about multiple carried of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, how is carry calculated asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "tender offer for Cobalt Health thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know wire deadline for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about profit carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "stake for Northwind Robotics"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me wire instructions for Halcyon Bio"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "second for the AI infrastructure deal"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please hurdle rate on Sable Grid"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "confirm receipt of my funds please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: when is funding due for Northwind Robotics"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "explain the distribution waterfall thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "Quillstack timing second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: hurdle rate on Halcyon Bio thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me can I sell my stake in Sable Grid"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please return of capital before carry for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please hurdle rate on Sable Grid?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please tender offer for this SPV asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "money call for the climate deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please explain the distribution waterfall please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about arrived funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please can I sell my stake in the Series B deal thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me capital call for Halcyon Bio?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please wire deadline for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: hurdle rate on Northwind Robotics please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "ira sell units for Vantage Security"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need funding ach info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know carry on fifty grand at 5x asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can I sell my stake in the Series B deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about close allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about of hurdle waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need trust assign sell info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about wire payment call"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: is the round fully subscribed thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know is the round fully subscribed for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "my latest deal deadline spots timing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please can I sell my stake in the Series B deal?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Ledgerline multiple proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "when does Orbital Freight close asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "carry carried interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "carried of capital for Orbital Freight"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, transfer request asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, when does the climate deal close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: when does Meridian Labs close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please carry on $25k at 5x thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: is the round fully subscribed asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me is the round fully subscribed?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about funding wire arrived"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "how is carry calculated thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about proceeds carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "transfer request"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please secondary sale options asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "secondary sale options for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please when does carry kick in?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: explain the distribution waterfall for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with timing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with sell units"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "the fintech company assign early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when will the deal close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with waterfall profit multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "is carry deal by deal for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know capital call for Halcyon Bio for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with deadline allocation close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know can I still get in to Meridian Labs?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please when is funding due for the AI infrastructure deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: is carry deal by deal please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "waterfall for Orbital Freight"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "Northwind Robotics call instructions payment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Quillstack close close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "close deadline for Ledgerline"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, deadline to commit thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please can I pay by ach asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "how is carry calculated please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can I pay by ach thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please carry on $50k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with commit closing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does Orbital Freight close asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does Northwind Robotics close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "transfer request please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with exit transfer"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: can I exit early from Northwind Robotics"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: assign my interest to my spouse thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me tender offer for Sable Grid for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: deadline to commit thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "payment funding for my latest deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, can I pay by ach asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "capital call for this SPV"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need commitment arrived info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, can I still get in to Ledgerline thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, return of capital before carry for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with close allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: move my spv units to my ira asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about fund commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need waterfall return info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please how is carry calculated"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with of proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "carry on $50k at 5x thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "closing commit subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, transfer request for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "split hurdle"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, how is carry calculated?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know return of capital before carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: when is funding due for Meridian Labs please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need units secondary stake info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "transfer secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with receipt instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need allocation info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: explain the distribution waterfall please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "my latest deal ach wire"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "spots timing second for Sable Grid"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me confirm receipt of my funds asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire deadline please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire instructions for Orbital Freight asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about trust early liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: wire instructions for the fintech company thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when will the deal close please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "ira units"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "capital call for the Series B deal thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "carry on fifty grand at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: hurdle rate on Sable Grid?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "ira early sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please carry on fifty grand at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can I pay by ach asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know is the round fully subscribed thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need of net info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please how do I fund my commitment for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about proceeds waterfall return"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "waterfall for Quillstack"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me transfer request asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need multiple info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with close subscribed date"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "transfer request thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about trust"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "my latest deal closing deadline"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "is carry deal by deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about trust secondary assign"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: how is carry calculated please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "money for Orbital Freight"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Ledgerline instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, when is funding due for Cobalt Health?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "how is carry calculated?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I sell my stake in Halcyon Bio for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need waterfall carried split info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: carry on $200k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: when does my latest deal close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Halcyon Bio allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: deadline to commit for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Northwind Robotics carry multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "subscribed close second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, is carry deal by deal asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know wire deadline for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "return of capital before carry asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "secondary early sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, hurdle rate on Cobalt Health thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: capital call for Meridian Labs asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about commit close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know when will the deal close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "allocation close spots"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about profit"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: wire instructions for my latest deal?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need capital split info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need timing left info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about instructions transfer"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hurdle interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "proceeds net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: can I exit early from Vantage Security?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about liquidity units"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can I exit early from Sable Grid"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with stake trust tender"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "how is carry calculated please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need left info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with transfer units early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "transfer tender trust"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: wire deadline thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "carry carried for Halcyon Bio"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with second spots close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please when will the deal close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know can I pay by ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire deadline"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about wire fund"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "sell trust for Quillstack"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when is funding due for the AI infrastructure deal thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about call bank"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when does Halcyon Bio close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: explain the distribution waterfall thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, how do I fund my commitment for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me secondary sale options for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: wire instructions for Sable Grid asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with hurdle"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me tender offer for the climate deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is carry deal by deal please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with money arrived"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me tender offer for Cobalt Health thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with arrived call"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: capital call for my latest deal?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need liquidity assign info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "explain the distribution waterfall asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: can I sell my stake in Ledgerline thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about carried interest multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with left"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need call funding money info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about profit carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "spots close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: carry on $100k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please is there a second close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about call capital"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when does carry kick in asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, can I sell my stake in the Series B deal please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: return of capital before carry?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, can I pay by ach please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need money ach info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire instructions for Meridian Labs thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Ledgerline arrived wire"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "payment funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "the fintech company tender"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know deadline to commit asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "wire deadline"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "the Series B deal of carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about units sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please wire deadline?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: explain the distribution waterfall asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need secondary info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about early assign stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about subscribed timing close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know transfer request for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please confirm receipt of my funds please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know return of capital before carry for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: is carry deal by deal please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "capital call for the Series B deal thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please wire deadline please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need secondary info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "date spots deadline"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please hurdle rate on the fintech company"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about closing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "wire instructions for the climate deal?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with net of proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "closing date for the spv please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "deadline to commit please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know is carry deal by deal thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "secondary sale options?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please when does carry kick in thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about close left allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: explain the distribution waterfall please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: assign my interest to my spouse please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is there a second close please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about allocation close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "return of capital before carry please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know when is funding due for the climate deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I sell my stake in Northwind Robotics thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about liquidity units early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me transfer request thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "my latest deal arrived transfer funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please capital call for the fintech company asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about trust liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Ledgerline funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about tender secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "timing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please secondary sale options asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, transfer request please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "my latest deal transfer instructions fund"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I exit early from Meridian Labs"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need capital wire info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: when is funding due for the Series B deal thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: tender offer for the climate deal please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "left date for Vantage Security"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, return of capital before carry please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please transfer request please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when does carry kick in?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about transfer early"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, wire instructions for Orbital Freight?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need tender info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with interest proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about allocation second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please can I exit early from the climate deal?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Orbital Freight commitment receipt"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "is there a second close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about multiple interest hurdle"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: when is funding due for Northwind Robotics"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please when does Vantage Security close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with close allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does carry kick in thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about split"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: carry on $25k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know secondary sale options asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "money instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about return"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can I still get in to this SPV asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about secondary ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Quillstack wire funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please carry on $250,000 at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, return of capital before carry asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know when is funding due for Vantage Security?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a second close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me when does the fintech company close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need commit left info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a second close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, is there a second close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, when will the deal close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need split info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need timing close info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: wire deadline please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know can I exit early from Meridian Labs"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "deadline to commit for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I sell my stake in Vantage Security"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please tender offer for Cobalt Health thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when does the fintech company close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about proceeds carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "transfer request thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when is funding due for the fintech company"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please can I pay by ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know capital call for Orbital Freight asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "stake early for Vantage Security"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "instructions wire for Orbital Freight"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know hurdle rate on Northwind Robotics for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: when is funding due for my latest deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about receipt instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "profit split"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please when is funding due for the fintech company asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Northwind Robotics assign"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need tender secondary info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "instructions receipt for Ledgerline"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please when is funding due for Halcyon Bio?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "is carry deal by deal please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can I still get in to the climate deal for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: how is carry calculated"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: carry on $250,000 at 5x please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "Meridian Labs capital fund"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about transfer wire"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please can I exit early from Orbital Freight for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with timing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "deadline to commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Cobalt Health fund"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me wire deadline asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about left deadline"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does carry kick in asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, wire deadline please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me can I still get in to Halcyon Bio thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: secondary sale options?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "return proceeds for the Series B deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "wire instructions for Cobalt Health?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, when does carry kick in asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "deadline to commit?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please is carry deal by deal please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "call for Orbital Freight"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please return of capital before carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: how is carry calculated please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, transfer request"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: can I still get in to the Series B deal for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "is carry deal by deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about carried proceeds"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "how is carry calculated asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: how is carry calculated?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "Ledgerline close deadline"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about close close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me wire instructions for the AI infrastructure deal?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need left second closing info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about carry split"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know deadline to commit please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I pay by ach please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: deadline to commit please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please how do I fund my commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please tender offer for the Series B deal?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me when will the deal close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: when does my latest deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "how is carry calculated thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need second commit subscribed info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: wire deadline thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "this SPV split of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, is the round fully subscribed thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "fund payment commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i need sell tender info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, can I sell my stake in Cobalt Health please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with net waterfall of"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: is the round fully subscribed please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know confirm receipt of my funds?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please hurdle rate on Halcyon Bio please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please can I pay by ach thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know when does Vantage Security close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about liquidity ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know can I sell my stake in Ledgerline"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: how do I fund my commitment please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "return of capital before carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: can I still get in to Vantage Security?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: capital call for Orbital Freight for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Northwind Robotics ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: wire instructions for my latest deal please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "assign stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "capital call for Orbital Freight thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about trust liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "receipt capital payment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "units secondary for Meridian Labs"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "tender offer for Meridian Labs please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "commitment instructions for my latest deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "tender offer for Vantage Security"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, is there a second close please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "early stake"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with liquidity assign"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal interest"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "how do I fund my commitment asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "close commit timing for Meridian Labs"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: tender offer for Halcyon Bio"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i'd like to know confirm receipt of my funds thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "i need spots info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know confirm receipt of my funds asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "secondary sale options please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: when does Orbital Freight close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: when does carry kick in please"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i'd like to know wire instructions for Sable Grid for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know return of capital before carry thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I pay by ach please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "deadline commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "quick question: can I sell my stake in Sable Grid?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "sell"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me wire instructions for Halcyon Bio"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "is carry deal by deal?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please when is funding due for my latest deal please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please explain the distribution waterfall?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please move my spv units to my ira for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "when does carry kick in for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need of profit info"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know when will the deal close please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about capital"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with waterfall hurdle"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "Northwind Robotics exit early secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me closing date for the spv please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "commitment for Quillstack"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "second close date"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, can I still get in to Orbital Freight"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please can I sell my stake in Orbital Freight please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about funding payment money"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "closing date for the spv asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "profit net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: hurdle rate on the fintech company?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with bank transfer"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, wire instructions for Ledgerline for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Ledgerline transfer commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "transfer request please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about instructions money"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hurdle rate on Ledgerline?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about payment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know move my spv units to my ira?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can I exit early from Halcyon Bio?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "money for Northwind Robotics"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with spots closing"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know carry on $100k at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "of carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about receipt ach call"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me can I exit early from the Series B deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Quillstack ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "wire instructions for my latest deal?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: capital call for the fintech company?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "how is carry calculated thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: can I sell my stake in this SPV"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about assign secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please hurdle rate on my latest deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: when does carry kick in"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, assign my interest to my spouse"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: confirm receipt of my funds asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I still get in to the Series B deal please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "please return of capital before carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "arrived money"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: explain the distribution waterfall asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: closing date for the spv"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need units info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about return net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about transfer bank"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please when does carry kick in thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with assign liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "multiple hurdle for Meridian Labs"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need exit stake info"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please carry on fifty grand at 5x"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: can I still get in to the fintech company"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a second close?"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "hey, wire deadline"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know how is carry calculated for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about return carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about arrived instructions"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "quick question: closing date for the spv for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about early tender exit"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me assign my interest to my spouse thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me is there a second close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Meridian Labs money transfer fund"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please transfer request please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help: return of capital before carry"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "second deadline commit for the AI infrastructure deal"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about waterfall carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "is there a second close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i'd like to know can I pay by ach please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "Northwind Robotics bank money"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "how is carry calculated for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me when will the deal close please"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about multiple"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "can you tell me can I pay by ach?"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help: explain the distribution waterfall?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "please explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "question about capital call"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "please can I still get in to the fintech company thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "closing date for the spv for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: can I exit early from Sable Grid?"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can I pay by ach thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "question about left allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me hurdle rate on my latest deal thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need commit info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "question about secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please can I pay by ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: capital call for Quillstack"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can I exit early from Ledgerline"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me tender offer for my latest deal"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "the fintech company profit net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "i need payment wire info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "help with capital bank funding"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about hurdle net"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about of hurdle carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help with payment commitment"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "what about liquidity"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "is there a second close asap"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "Cobalt Health capital receipt"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, when will the deal close thanks"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "is the round fully subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "second"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can you tell me secondary sale options"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with stake secondary units"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with funding arrived"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with stake tender"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "close close subscribed"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "tender offer for Northwind Robotics"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "move my spv units to my ira please"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "help with liquidity exit"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can I pay by ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire instructions for the climate deal"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "return of capital before carry thanks"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, can I pay by ach asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, how is carry calculated asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "confirm receipt of my funds"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "can you tell me is carry deal by deal for me"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "explain the distribution waterfall"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: is carry deal by deal"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about close allocation"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "carry on fifty grand at 5x asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, tender offer for Quillstack asap"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "Northwind Robotics close subscribed commit"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need timing info"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "when does Sable Grid close for me"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "what about waterfall profit"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "help: can I pay by ach please"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "i'd like to know when will the deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "i need receipt payment info"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, move my spv units to my ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "closing date for the climate deal"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help: can I exit early from Vantage Security thanks"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "can you tell me return of capital before carry asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "transfer request for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "question about ach"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "when does the Series B deal close"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "assign early for Quillstack"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "quick question: wire deadline thanks"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "wire instructions for this SPV"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "hey, can I still get in to Cobalt Health"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "can I still get in to Cobalt Health"}], "intent": "closing_timeline"}
+{"messages": [{"role": "user", "content": "help with of carried"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "what about early ira"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "hey, wire deadline for me"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "tender secondary"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "please is carry deal by deal?"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "hey, how do I fund my commitment asap"}], "intent": "capital_call_wire"}
+{"messages": [{"role": "user", "content": "quick question: when does carry kick in asap"}], "intent": "waterfall_carry"}
+{"messages": [{"role": "user", "content": "assign my interest to my spouse for me"}], "intent": "transfer_secondary"}
+{"messages": [{"role": "user", "content": "what about stake transfer"}], "intent": "transfer_secondary"}

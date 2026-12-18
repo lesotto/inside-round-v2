@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "hey, has this SPV paid out thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "has the AI infrastructure deal paid out?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "any news on Quillstack?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please what happened with this SPV this week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know share the monthly update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me when do we hear from this SPV next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when is the next founder update please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me exit proceeds for the fintech company"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about best performing performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: I want the latest kpis from Cobalt Health asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "Ledgerline returns tvpi winners"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "when will I get my distribution asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "announcement week latest for Sable Grid"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: where are the investor updates thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know show my moic please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "moic performing overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: status of my exit proceeds please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about raised news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with tvpi overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about week announced"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "exit payout for Cobalt Health"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about round announcement"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please which of my investments is performing best please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "request the board deck summary for Meridian Labs please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me any news on the AI infrastructure deal asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: news feed for my portfolio today for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "overall winners portfolio for the climate deal"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me any news on Meridian Labs"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need distribution received exit info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about proceeds received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "performance of my private investments asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about briefing news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please distribution timing after the acquisition asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "distribution sale cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, has the climate deal paid out thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know when do we hear from Ledgerline next please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about cash acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "when do I get cash back from the fintech company"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know did Northwind Robotics raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know when do we hear from Cobalt Health next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please distribution timing after the acquisition please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "today this"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need letter monthly info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about received back paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "exit received proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, I want the latest kpis from Sable Grid"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "update quarterly for the fintech company"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do we hear from Northwind Robotics next for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me any news on Vantage Security asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from the climate deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about sale escrow"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need media info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with latest briefing"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about winners down performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know show my moic please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please how is my portfolio doing asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know when do we hear from Meridian Labs next thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from the AI infrastructure deal thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please latest headlines for my companies asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know when will I get my distribution thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of Vantage Security"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know what's my irr across deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know what is my tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about paid received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal press headlines latest"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need press news briefing info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, status of my exit proceeds asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "latest briefing for the climate deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: did Orbital Freight raise a new round asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need kpis info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "media round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "did this SPV raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me any news on Northwind Robotics"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Northwind Robotics latest headlines"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, which of my investments is performing best for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about payout acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about update founder monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with proceeds distribution sale"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about press today news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about headlines round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about proceeds exit"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about proceeds sale back"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "call investor"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "share the monthly update please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know any news on the fintech company thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please news feed for my portfolio today?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me latest headlines for my companies"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about announced press"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "performance of my private investments asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what is my tvpi please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: unrealized gains on my deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "the climate deal up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need call info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need overall up returns info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "this press"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with escrow payout sale"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of the Series B deal please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "payout"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: did my latest deal raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, unrealized gains on my deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Halcyon Bio news raised briefing"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Quillstack worth overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me latest headlines for my companies?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "latest headlines for my companies"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please is there press about Ledgerline thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about best tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: has this SPV paid out?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, how is my portfolio doing for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, what is my tvpi please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about announcement briefing media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of Meridian Labs for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me where are the investor updates asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of my latest deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: show my moic for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "request founder deck for the Series B deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know exit proceeds for the fintech company for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "where are the investor updates asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "paid distribution proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: latest headlines for my companies please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please show my moic asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Northwind Robotics up overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need request info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know share the monthly update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me did Northwind Robotics raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, share the monthly update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "up performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "where are the investor updates asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with winners up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about acquisition back cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me share the monthly update thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "media news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me when do I get cash back from my latest deal thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me what's my irr across deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "when do I get cash back from this SPV thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Cobalt Health performing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me when do I get cash back from Orbital Freight thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: request the board deck summary for Vantage Security"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do I get cash back from Sable Grid?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i need week raised info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "latest headlines for my companies please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Meridian Labs back paid sale"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "escrow proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need meeting board quarterly info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need kpis update info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please is there press about Ledgerline asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "performance of my private investments for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about exit distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "exit proceeds for my latest deal please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "paid back for this SPV"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Halcyon Bio headlines today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: what happened with Meridian Labs this week please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: performance of my private investments please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, unrealized gains on my deals asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about founder"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "share the monthly update thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about week raised"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me daily briefing on my holdings?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "down up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about letter call"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about report board"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please I want the latest kpis from the fintech company?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: when do we hear from the climate deal next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, request the board deck summary for Orbital Freight thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know is there press about Quillstack for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know when do we hear from the fintech company next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with request call"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: when will I get my distribution?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: is there press about Cobalt Health asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: I want the latest kpis from Orbital Freight"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: has Sable Grid paid out"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "value winners"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know what is my tvpi for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "paid distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know request the board deck summary for my latest deal please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about call"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: has the fintech company paid out thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "media headlines announcement"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with value worth gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know what's my irr across deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what's my irr across deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "value returns irr for Cobalt Health"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about request kpis"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: which of my investments is performing best please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need call meeting report info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, news feed for my portfolio today?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "did my latest deal raise a new round thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please what happened with the fintech company this week?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, news feed for my portfolio today asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about press"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "news feed for my portfolio today asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please unrealized gains on my deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: did Northwind Robotics raise a new round thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please share the monthly update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with report"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: share the monthly update thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with acquisition distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me when do we hear from this SPV next please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about founder monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Orbital Freight kpis update deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please unrealized gains on my deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "how is my portfolio doing thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, where are the investor updates please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me latest headlines for my companies?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with moic winners performing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from Vantage Security"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need quarterly update info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please which of my investments is performing best for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me how is my portfolio doing asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "the fintech company performing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me what's my irr across deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, performance of my private investments asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about report meeting"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need news info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about latest round article"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Orbital Freight update call"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need exit info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please what happened with Quillstack this week?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "call meeting for the Series B deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: how much will I receive from the sale of Cobalt Health thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with quarterly investor"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about irr up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: is there press about Cobalt Health"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when will I get my distribution thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "press this for the Series B deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "call for the AI infrastructure deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: unrealized gains on my deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know latest headlines for my companies for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "my latest deal down winners"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "exit proceeds for this SPV thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i need update monthly info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about moic overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about article headlines"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when do we hear from Ledgerline next asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do I get cash back from Sable Grid?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "cash paid for Orbital Freight"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know when do we hear from Orbital Freight next asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "show my moic asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, how much will I receive from the sale of Vantage Security thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about value gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "announced"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: I want the latest kpis from Quillstack asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "Northwind Robotics proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "request the board deck summary for the AI infrastructure deal thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, unrealized gains on my deals asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "when do I get cash back from Halcyon Bio"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me what is my tvpi?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with up irr"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: when will I get my distribution please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "paid escrow payout for Vantage Security"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "exit proceeds for Vantage Security"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know did Northwind Robotics raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: exit proceeds for my latest deal asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about letter deck request"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about investor kpis"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about meeting quarterly investor"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me any news on Vantage Security please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know request the board deck summary for Cobalt Health"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "latest headlines for my companies please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "request the board deck summary for the fintech company"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do I get cash back from this SPV"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about media announcement"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need quarterly info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: request the board deck summary for the fintech company?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please request the board deck summary for Sable Grid asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "request the board deck summary for the climate deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: how is my portfolio doing?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: news feed for my portfolio today?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about founder board letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "portfolio worth"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need best info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: how much will I receive from the sale of Ledgerline for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: daily briefing on my holdings asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "acquisition paid for my latest deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please what is my tvpi please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me what is my tvpi please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about tvpi up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "exit paid cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "is there press about Northwind Robotics thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when do we hear from Quillstack next?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: exit proceeds for Sable Grid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about sale"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "escrow paid back"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "when is the next founder update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: daily briefing on my holdings please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know what happened with the fintech company this week thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Quillstack irr"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need media announced info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "any news on Vantage Security"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me how is my portfolio doing please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please status of my exit proceeds for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with briefing announced"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know daily briefing on my holdings for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "performance of my private investments?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need back info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what happened with Meridian Labs this week for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with payout back cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, exit proceeds for my latest deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: I want the latest kpis from the climate deal for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do we hear from Sable Grid next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from the climate deal please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need up performing best info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "news announced for my latest deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "where are the investor updates asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "is there press about Vantage Security"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: status of my exit proceeds for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "article round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about report"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please any news on Ledgerline"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please what happened with my latest deal this week thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: news feed for my portfolio today asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: exit proceeds for the Series B deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "escrow cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, when do I get cash back from Vantage Security?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: what happened with the Series B deal this week please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need article today this info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Meridian Labs up irr"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, request the board deck summary for Northwind Robotics"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, has the climate deal paid out?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Cobalt Health founder investor letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please performance of my private investments asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me did Sable Grid raise a new round please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know latest headlines for my companies for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: what's my irr across deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "kpis quarterly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about monthly update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need investor info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what is my tvpi asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about latest raised"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about call deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know is there press about Ledgerline?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about down tvpi gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "latest headlines for my companies asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about announcement press today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need best value gains info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal raised"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know what is my tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, latest headlines for my companies"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need investor kpis report info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need kpis board info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: status of my exit proceeds for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please when do I get cash back from Cobalt Health"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, news feed for my portfolio today for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me did Orbital Freight raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with media briefing"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "where are the investor updates thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about escrow cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: which of my investments is performing best?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "which of my investments is performing best asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: what happened with my latest deal this week please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "board monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "winners up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me how is my portfolio doing thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what happened with Northwind Robotics this week for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "any news on Orbital Freight"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Meridian Labs value winners"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with value moic gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about meeting request"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, which of my investments is performing best?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please share the monthly update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about worth performing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: request the board deck summary for Quillstack please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "escrow paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me what's my irr across deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Cobalt Health portfolio performing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me has Cobalt Health paid out"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about this"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "call report"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about best down value"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need round this headlines info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, exit proceeds for Sable Grid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "news feed for my portfolio today for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know any news on Orbital Freight for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about irr performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need best value info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need founder update info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please when do I get cash back from the AI infrastructure deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: how much will I receive from the sale of Meridian Labs please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about value tvpi irr"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please status of my exit proceeds please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about exit"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please exit proceeds for Ledgerline"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: when will I get my distribution for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Meridian Labs round headlines article"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when do we hear from Vantage Security next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: unrealized gains on my deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of my latest deal?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: send me the quarterly letter asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me what's my irr across deals?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need returns up info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, share the monthly update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, share the monthly update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about latest raised article"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Sable Grid founder kpis board"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about press news round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with performance tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need best tvpi info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about acquisition exit payout"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: when do we hear from Halcyon Bio next?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please request the board deck summary for Cobalt Health for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know how much will I receive from the sale of Cobalt Health please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "update board letter for the climate deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "monthly deck update for Cobalt Health"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "returns moic worth for Meridian Labs"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know unrealized gains on my deals asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "week announced announcement for Ledgerline"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of the climate deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Quillstack kpis deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, did the Series B deal raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me performance of my private investments please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, status of my exit proceeds for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what happened with this SPV this week thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "has the fintech company paid out thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "show my moic asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: unrealized gains on my deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me any news on Orbital Freight for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "did Meridian Labs raise a new round asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need distribution exit info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from Meridian Labs"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please how is my portfolio doing for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need performing info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know what happened with the Series B deal this week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: what happened with this SPV this week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, share the monthly update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "is there press about Northwind Robotics please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "is there press about Orbital Freight"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: what is my tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me I want the latest kpis from the climate deal"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "exit proceeds for Orbital Freight please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "is there press about the Series B deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "news announcement this for Northwind Robotics"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "worth value for Northwind Robotics"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, show my moic?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about best portfolio"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "irr performing returns"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about winners moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please when is the next founder update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need headlines info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need report update info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "the climate deal letter founder"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do I get cash back from Orbital Freight?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about gains performing portfolio"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "exit proceeds for the AI infrastructure deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with performance moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, what is my tvpi?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know when do I get cash back from my latest deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "briefing raised headlines"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about board update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, when will I get my distribution please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, when do I get cash back from this SPV"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "update letter deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what is my tvpi asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with cash escrow"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about portfolio"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: what's my irr across deals thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what happened with Orbital Freight this week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "the climate deal moic returns"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with briefing week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about back proceeds cash"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "exit proceeds for the AI infrastructure deal thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me performance of my private investments asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know latest headlines for my companies?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: what happened with Orbital Freight this week?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: show my moic please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "irr gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about briefing"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "the Series B deal meeting quarterly investor"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need call info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about escrow"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know how much will I receive from the sale of the Series B deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please when do we hear from the AI infrastructure deal next"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do we hear from Ledgerline next for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need escrow back received info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Meridian Labs letter update kpis"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: what's my irr across deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "announcement latest today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "any news on Ledgerline"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: exit proceeds for the AI infrastructure deal for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "where are the investor updates"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "exit"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please send me the quarterly letter thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me where are the investor updates please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: share the monthly update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "tvpi for Cobalt Health"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need quarterly investor info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need irr up info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when will I get my distribution thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know has the AI infrastructure deal paid out"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "gains for Sable Grid"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "announced week for the Series B deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need distribution info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: did Cobalt Health raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with today this"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what is my tvpi thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what happened with Cobalt Health this week thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about paid received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about sale back escrow"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, did Meridian Labs raise a new round please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what is my tvpi for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help with headlines latest media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know when will I get my distribution for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "this SPV press briefing"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about monthly call founder"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, when do I get cash back from the AI infrastructure deal asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about worth performing tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "acquisition exit for the fintech company"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about gains performance moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: when will I get my distribution for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with acquisition paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please is there press about Quillstack"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i'd like to know I want the latest kpis from Sable Grid please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "cash received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please what happened with Meridian Labs this week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "exit proceeds for the climate deal"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me when is the next founder update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "paid proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me distribution timing after the acquisition for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i need received exit info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "news media latest"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Halcyon Bio today announced"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: news feed for my portfolio today asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "quick question: is there press about this SPV asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, latest headlines for my companies?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "what about value worth moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me has Halcyon Bio paid out?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "today latest for the AI infrastructure deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me exit proceeds for Sable Grid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with briefing announced week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "news feed for my portfolio today for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "latest headlines for my companies asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, is there press about Ledgerline?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please where are the investor updates for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "announced today for this SPV"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me performance of my private investments"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know how much will I receive from the sale of Halcyon Bio thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please what's my irr across deals asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about exit sale"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please is there press about my latest deal for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need acquisition proceeds info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about announced"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about distribution received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me show my moic asap"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help with overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "show my moic?"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know distribution timing after the acquisition thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: when will I get my distribution for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what's my irr across deals please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Cobalt Health escrow paid acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about investor monthly deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "deck board quarterly for this SPV"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "performance of my private investments thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about worth value"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "did Sable Grid raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about today headlines"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Cobalt Health winners portfolio up"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "when is the next founder update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "my latest deal article week"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, what is my tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "question about paid proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "update request deck"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "hey, when do I get cash back from this SPV asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: latest headlines for my companies thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need investor board info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: how much will I receive from the sale of Cobalt Health"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, is there press about Vantage Security"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "payout acquisition distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "is there press about Meridian Labs for me"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what about paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, latest headlines for my companies"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need update deck info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know request the board deck summary for Vantage Security thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please I want the latest kpis from the AI infrastructure deal asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "what is my tvpi"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of the AI infrastructure deal thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please share the monthly update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about latest today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need escrow received back info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "any news on Quillstack"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need latest raised info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need announced info"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please daily briefing on my holdings asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from the Series B deal?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: where are the investor updates thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about raised latest press"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "share the monthly update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know news feed for my portfolio today"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Sable Grid briefing headlines media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "the Series B deal deck monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: show my moic"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what is my tvpi for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "received sale for Sable Grid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know performance of my private investments thanks"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about irr overall"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "request the board deck summary for my latest deal?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: how much will I receive from the sale of Sable Grid please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me send me the quarterly letter thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please what's my irr across deals"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "distribution timing after the acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about gains"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "quick question: did Quillstack raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: any news on Halcyon Bio please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about press briefing news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Northwind Robotics exit received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about quarterly call update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "Quillstack report update monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "Northwind Robotics cash distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "the climate deal kpis"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: has Meridian Labs paid out"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me daily briefing on my holdings asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when is the next founder update?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "how is my portfolio doing for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: when do I get cash back from Northwind Robotics"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about winners performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: latest headlines for my companies asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "I want the latest kpis from Meridian Labs?"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with acquisition"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "quick question: I want the latest kpis from Cobalt Health"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "moic for Halcyon Bio"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, when is the next founder update please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need performing info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "help: what is my tvpi for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "Sable Grid sale distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me request the board deck summary for Orbital Freight thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "has Orbital Freight paid out please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me show my moic please"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "can you tell me any news on the climate deal"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "i need update quarterly investor info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "Sable Grid exit proceeds payout"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: status of my exit proceeds?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "please when will I get my distribution"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "can you tell me how is my portfolio doing"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "share the monthly update"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please request the board deck summary for my latest deal for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "the AI infrastructure deal report"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do we hear from Quillstack next asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "when do I get cash back from Halcyon Bio for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "exit proceeds for Orbital Freight asap"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "can you tell me daily briefing on my holdings please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please did this SPV raise a new round please"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "any news on Meridian Labs"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "question about gains performance"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i need worth info"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "what about tvpi moic down"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "can you tell me has the AI infrastructure deal paid out for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help: did Vantage Security raise a new round"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "please daily briefing on my holdings"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "where are the investor updates for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "share the monthly update please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "unrealized gains on my deals for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "i'd like to know status of my exit proceeds?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "how much will I receive from the sale of Sable Grid?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know when is the next founder update asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help with meeting request letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: which of my investments is performing best"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "please distribution timing after the acquisition thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "question about round media"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, request the board deck summary for Vantage Security asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: has Quillstack paid out please"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i'd like to know distribution timing after the acquisition?"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "any news on my latest deal?"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when is the next founder update thanks"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "question about kpis monthly"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "status of my exit proceeds"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "when do we hear from Orbital Freight next asap"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i'd like to know performance of my private investments for me"}], "intent": "portfolio_performance"}
+{"messages": [{"role": "user", "content": "hey, is there press about Quillstack thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "has Orbital Freight paid out"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i need cash proceeds info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "Northwind Robotics latest week this"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "Orbital Freight meeting founder"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "i need report info"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "quick question: daily briefing on my holdings thanks"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "send me the quarterly letter"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "news latest for Orbital Freight"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "help: has the AI infrastructure deal paid out thanks"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "hey, has the AI infrastructure deal paid out for me"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what about this latest news"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "when is the next founder update for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "help: I want the latest kpis from Vantage Security for me"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "please share the monthly update please"}], "intent": "update_request"}
+{"messages": [{"role": "user", "content": "received"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "i need cash distribution info"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "help with paid"}], "intent": "distribution_status"}
+{"messages": [{"role": "user", "content": "what happened with this SPV this week asap"}], "intent": "news_update"}
+{"messages": [{"role": "user", "content": "hey, how much will I receive from the sale of Sable Grid asap"}], "intent": "distribution_status"}

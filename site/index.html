@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inside Round — Private growth, inside access</title>
+<meta name="description" content="Deal-by-deal access to private growth companies for senior corporate professionals, run on an automated, AI-routed back office.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050505'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%233BF08A'/%3E%3Cpath d='M9 23V9' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="intro-on">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Inside Round home"><span class="brand-dot"></span>Inside Round</a>
+  <nav class="links" aria-label="Primary">
+    <a href="#performance">Performance</a><a href="#platform">Platform</a><a href="#stories">Portfolio</a><a href="#growth">Growth</a><a href="#leadership">Leadership</a><a href="#materials">Investors</a>
+  </nav>
+  <div class="nav-cta">
+    <a class="btn ghost sm" href="#dataroom">Data room</a>
+    <a class="btn solid sm" href="portal/index.html">Member portal <span class="arr">→</span></a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="mnav" id="mnav">
+  <a href="#performance">Performance</a><a href="#platform">Platform</a><a href="#stories">Portfolio</a><a href="#growth">Growth</a><a href="#leadership">Leadership</a><a href="#materials">Investors</a><a href="#dataroom">Data room</a><a href="portal/index.html">Member portal →</a>
+</div>
+
+<main id="top">
+<!-- HERO / FILM -->
+<section class="hero" id="hero">
+  <div class="film-wrap">
+    <video id="film" class="film" muted playsinline preload="auto" poster="assets/poster.jpg" aria-hidden="true"><source src="assets/film.mp4" type="video/mp4"></video>
+  </div>
+  <div class="film-shade"></div>
+  <div class="captions" id="captions" aria-live="polite">
+    <p class="cap" data-at="0.4">Private growth companies.</p>
+    <p class="cap" data-at="2.9">For the people who run the public ones.</p>
+    <p class="cap mark" data-at="5.4">INSIDE ROUND</p>
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span>Deal-by-deal · Members only · Est. 2024</p>
+    <h1 class="h1"><span class="line"><span>Private growth,</span></span><span class="line"><span class="mute">inside access.</span></span></h1>
+    <p class="lede">One exceptional private company at a time, chosen for the people who run America's largest businesses. Every deal is diligenced, documented and administered by a software back office that answers to a human approval gate.</p>
+    <div class="hero-cta">
+      <a class="btn solid" href="#dataroom">Request access <span class="arr">→</span></a>
+      <button class="btn ghost" id="replay"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg> Watch the film</button>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <div><b class="num" data-count="42.6" data-pre="$" data-suf="M" data-dec="1">$42.6M</b><span>Capital committed</span></div>
+    <div><b class="num" data-count="1240">1,240</b><span>Members</span></div>
+    <div><b class="num" data-count="31">31</b><span>Deals closed</span></div>
+    <div><b class="num" data-count="1.62" data-suf="x" data-dec="2">1.62x</b><span>Net TVPI</span></div>
+    <div class="sim-note">Illustrative figures · simulated</div>
+  </div>
+  <button class="skip" id="skip">Skip intro</button>
+</section>
+
+<!-- PERFORMANCE -->
+<section class="sec" id="performance">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">01 — Performance</p>
+      <h2 class="h2">The numbers,<br><span class="mute">quarter by quarter.</span></h2>
+      <p class="sub">Financial results and operating efficiency since the first close. Choose a metric; hover the chart for each quarter.</p>
+    </div>
+    <div class="metrics">
+      <div class="m-top">
+        <div class="seg" role="tablist" id="mGroup">
+          <button role="tab" class="on" data-g="fin">Financial</button><button role="tab" data-g="ops">Operating</button>
+        </div>
+        <div class="seg small" id="mRange">
+          <button data-r="4">1Y</button><button data-r="8">2Y</button><button class="on" data-r="12">Since inception</button>
+        </div>
+      </div>
+      <div class="m-pills" id="mPills"></div>
+      <div class="m-body">
+        <div class="m-read">
+          <p class="m-label" id="mLabel">Capital committed</p>
+          <p class="m-big num" id="mBig">$42.6M</p>
+          <p class="m-delta" id="mDelta"></p>
+          <p class="m-note" id="mNote"></p>
+        </div>
+        <div class="m-chart" id="mChart" role="img" aria-label="Metric chart"></div>
+      </div>
+      <div class="m-grid" id="mGrid"></div>
+      <p class="fine">All platform figures are simulated for this demo. Net TVPI = total value ÷ paid-in capital after fees and carry. DPI = cash distributed ÷ paid-in capital.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM ARCHITECTURE -->
+<section class="sec" id="platform">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">02 — Platform</p>
+      <h2 class="h2">A back office<br><span class="mute">that runs itself.</span></h2>
+      <p class="sub">Every member question and every operating task is routed by IR-MoE-6, our six-expert model, to one of five agent lanes. Anything that leaves the building waits for a person.</p>
+    </div>
+    <div class="arch">
+      <div class="arch-live">
+        <div><b class="num" id="lvTasks">0</b><span>Tasks run today</span></div>
+        <div><b class="num" id="lvWait">0</b><span>Awaiting approval</span></div>
+        <div><b class="num" id="lvAuto">91%</b><span>Automated end to end</span></div>
+        <div><b class="num" id="lvLat">0.9 ms</b><span>Median routing time</span></div>
+      </div>
+      <div class="arch-stage">
+        <svg id="archSvg" viewBox="0 0 1200 560" role="img" aria-label="Animated platform architecture: members and deal flow feed the app, the IR-MoE-6 router sends work to five agent lanes, a human approval gate releases it to systems of record."></svg>
+      </div>
+      <div class="arch-detail" id="archDetail"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="sec" id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">03 — Portfolio</p>
+      <h2 class="h2">Outcomes<br><span class="mute">by industry.</span></h2>
+      <p class="sub">Members invest where they have an edge from their day job. Five sectors, five stories, including what didn't work.</p>
+    </div>
+    <div class="ind-tabs" id="indTabs" role="tablist"></div>
+    <div class="story" id="story"></div>
+  </div>
+</section>
+
+<!-- GROWTH -->
+<section class="sec" id="growth">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">04 — Growth</p>
+      <h2 class="h2">A large audience,<br><span class="mute">barely served.</span></h2>
+      <p class="sub">Corporate leaders qualify to invest privately in large numbers, yet almost none have a channel built for their schedule, their compliance rules and their expertise.</p>
+    </div>
+    <div class="tam">
+      <div class="tam-c"><b class="num" data-count="24.3" data-suf="M" data-dec="1">24.3M</b><span>US households that qualify as accredited investors, 18.5% of all households</span><a href="https://www.sec.gov/data-research/statistics-data-visualizations/qualifying-households-under-accredited-investor-financial-criteria" target="_blank" rel="noopener">SEC, 2022 data</a></div>
+      <div class="tam-c"><b class="num" data-count="30.5" data-suf="M" data-dec="1">30.5M</b><span>People employed worldwide by the Fortune 500</span><a href="https://fortune.com/ranking/fortune500/" target="_blank" rel="noopener">Fortune 500, 2026 list</a></div>
+      <div class="tam-c"><b class="num" data-count="320" data-pre="$" data-suf="B">$320B</b><span>US venture deal value in 2025, second only to 2021</span><a href="https://nvca.org/wp-content/uploads/2026/04/2026-YB-Public-PDF.pdf" target="_blank" rel="noopener">NVCA 2026 Yearbook</a></div>
+      <div class="tam-c"><b class="num" data-count="94.9" data-pre="$" data-suf="B" data-dec="1">$94.9B</b><span>US venture secondary market, an exit path for members</span><a href="https://nvca.org/wp-content/uploads/2026/01/q4-2025-pitchbook-nvca-venture-monitor.pdf" target="_blank" rel="noopener">PitchBook-NVCA Venture Monitor</a></div>
+    </div>
+    <div class="grow">
+      <div class="grow-model">
+        <h3 class="h3">Revenue model</h3>
+        <p class="sub small">Move the sliders. The math updates below.</p>
+        <label class="sl"><span>Target members (senior corporate professionals)</span><output id="oMem">5,000</output><input type="range" id="sMem" min="1000" max="50000" step="1000" value="5000"></label>
+        <label class="sl"><span>Average check per deal</span><output id="oChk">$25,000</output><input type="range" id="sChk" min="10000" max="200000" step="5000" value="25000"></label>
+        <label class="sl"><span>Deals per member per year</span><output id="oFreq">2.0</output><input type="range" id="sFreq" min="0.5" max="6" step="0.5" value="2"></label>
+        <label class="sl"><span>Platform fee (share of each raise)</span><output id="oFee">1.5%</output><input type="range" id="sFee" min="0.5" max="3" step="0.25" value="1.5"></label>
+        <pre class="math" id="gMath"></pre>
+        <p class="fine">Planning model, not a forecast. Carried interest excluded; it is paid only on realized gains.</p>
+      </div>
+      <div class="grow-road">
+        <h3 class="h3">Expansion path</h3>
+        <ol class="road" id="road"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="sec" id="leadership">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">05 — Leadership</p>
+      <h2 class="h2">Management<br><span class="mute">and board.</span></h2>
+      <p class="sub">Proposed roster. Open seats are under search and will be filled before the first external close.</p>
+    </div>
+    <div class="seg" id="peopleSeg"><button class="on" data-p="mgmt">Management</button><button data-p="board">Board &amp; advisors</button></div>
+    <div class="people" id="people"></div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="sec" id="materials">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">06 — Investors</p>
+      <h2 class="h2">Presentations<br><span class="mute">and materials.</span></h2>
+      <p class="sub">Public materials download directly. Deal documents and financials sit in the data room.</p>
+    </div>
+    <div class="docs" id="docs"></div>
+  </div>
+</section>
+
+<!-- DATA ROOM -->
+<section class="sec dr-sec" id="dataroom">
+  <div class="dr-bg" style="background-image:url(assets/dataroom.jpg)"></div>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="idx">07 — Data room</p>
+      <h2 class="h2">Secure<br><span class="mute">investor data room.</span></h2>
+      <p class="sub">Every view is logged and watermarked to the viewer. Access is granted per deal and per role.</p>
+    </div>
+    <div class="dr" id="dr"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-big">Inside Round</div>
+    <div class="foot-row">
+      <p>Demo build v2 · December 2026. Companies, deals, platform metrics, people's roles and investor data are simulated except where a source is linked. Not an offer to sell or a solicitation to buy any security. Offerings, if made, will be made only to verified accredited investors under Rule 506(c) through definitive documents.</p>
+      <p><a href="portal/index.html">Member portal</a> · <a href="#materials">Materials</a> · <a href="#dataroom">Data room</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle" hidden>
+  <div class="viewer">
+    <div class="v-head"><div><p class="idx" id="vPath"></p><h3 id="vTitle"></h3></div><button class="x" id="vClose" aria-label="Close">×</button></div>
+    <div class="v-body" id="vBody"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="portal/moe.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+ "train_rows": 4944,
+ "heldout_rows": 480,
+ "experts": [
+  "deal_analyst",
+  "investor_relations",
+  "bookkeeping",
+  "compliance",
+  "fund_admin",
+  "legal_docs"
+ ],
+ "intents": [
+  "company_explain",
+  "deal_compare",
+  "deal_risk",
+  "deal_terms",
+  "distribution_status",
+  "news_update",
+  "portfolio_performance",
+  "update_request",
+  "capital_account",
+  "fees_expenses",
+  "k1_tax",
+  "nav_marks",
+  "accreditation",
+  "conflicts_restrictions",
+  "form_d_bluesky",
+  "kyc_aml",
+  "capital_call_wire",
+  "closing_timeline",
+  "transfer_secondary",
+  "waterfall_carry",
+  "esign_status",
+  "operating_agreement",
+  "side_letter",
+  "sub_agreement"
+ ],
+ "results": {
+  "train": {
+   "intent_acc_dense": 0.9983818770226537,
+   "intent_acc_top2": 0.9983818770226537,
+   "routing_acc": 0.9890776699029126
+  },
+  "heldout": {
+   "intent_acc_dense": 0.8729166666666667,
+   "intent_acc_top2": 0.83125,
+   "routing_acc": 0.8416666666666667
+  }
+ },
+ "per_expert_heldout_acc": {
+  "deal_analyst": 0.85,
+  "investor_relations": 0.75,
+  "bookkeeping": 0.6875,
+  "compliance": 0.925,
+  "fund_admin": 0.8,
+  "legal_docs": 0.975
+ },
+ "expert_activation_share": {
+  "deal_analyst": 0.3541666666666667,
+  "investor_relations": 0.33125,
+  "bookkeeping": 0.4354166666666667,
+  "compliance": 0.3541666666666667,
+  "fund_admin": 0.30833333333333335,
+  "legal_docs": 0.21666666666666667
+ },
+ "params_total": 157344,
+ "params_active_per_query": 56544,
+ "train_seconds": 9.0,
+ "config": {
+  "D": 1024,
+  "H": 24,
+  "E": 6,
+  "C": 24,
+  "top_k": 2,
+  "lambda_gate": 0.5,
+  "epochs": 30
+ }
+}

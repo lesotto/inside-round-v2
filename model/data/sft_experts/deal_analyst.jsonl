@@ -1,0 +1,824 @@
+{"messages": [{"role": "user", "content": "pro cap preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about burn"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "who competes with Halcyon Bio for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: compare the fintech company to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: is there a discount on Cobalt Health round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me explain Ledgerline business model simply thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what kills Northwind Robotics"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what liquidation preference does the AI infrastructure deal have thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "benchmark the fintech company revenue multiple versus comps asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what does Halcyon Bio actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please compare the climate deal to its competitors thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what is the valuation on Vantage Security"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in Sable Grid"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: how much runway does the fintech company have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "benchmark the Series B deal revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in Halcyon Bio please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know key risk factors Sable Grid asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what could go wrong with this SPV?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, is Orbital Freight a safe or priced round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "priced preferred rata"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "bear case for Orbital Freight thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what problem does the fintech company solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need founders product info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please key risk factors the climate deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what does Cobalt Health actually do for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "which open deal is strongest for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: what kills Orbital Freight"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about class priced"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about solve explain problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, how does Meridian Labs stack up against peers?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need liquidation discount info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with cash runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about comparison compare"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know who are Orbital Freight customers thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, how much runway does the climate deal have asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, is there a discount on Halcyon Bio round for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know which open deal is strongest please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need model problem info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "which open deal is strongest for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, how does this valuation compare to similar companies thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "Sable Grid benchmark strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with share terms"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about market customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please explain Sable Grid business model simply?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me how does Vantage Security stack up against peers?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about dilution"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the fintech company stack competitors vs"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about dilution price preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what liquidation preference does Vantage Security have?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: who competes with Quillstack please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Cobalt Health have?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what is the valuation on Meridian Labs"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, is Cobalt Health a safe or priced round thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need kill threat info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, how much runway does Cobalt Health have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: what is Cobalt Health product please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with compare"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "who are Northwind Robotics customers please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me what is the Series B deal product?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about dilution preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: what could go wrong with Meridian Labs?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "cash worry red for Orbital Freight"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "tell me about the founders of the AI infrastructure deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please is Northwind Robotics burning too much cash for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need money info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me is Sable Grid better than the last deal?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know how does Vantage Security stack up against peers for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please key risk factors Cobalt Health asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: key risk factors Sable Grid please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with risk concerns worry"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me who competes with Northwind Robotics"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, what share class are we buying in Cobalt Health for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: bear case for Meridian Labs?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with the fintech company thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what is Ledgerline product thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please is Halcyon Bio burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with this SPV for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "weakness concerns"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "how does Ledgerline stack up against peers thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "ranking alternatives up"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what kills Halcyon Bio?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need comparison alternatives info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what's the pre-money and post-money for this SPV asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about round valuation preference"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about problem make product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about flags fail case"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with Cobalt Health"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need cash red flags info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "tell me about the founders of Northwind Robotics thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please which open deal is strongest for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, who competes with Sable Grid thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about model"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me how does this valuation compare to similar companies"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need risks info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what share class are we buying in my latest deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, explain Meridian Labs business model simply thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me what problem does Halcyon Bio solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "explain the climate deal like I'm a cfo?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about round valuation share"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need peers up compare info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in Ledgerline please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please what liquidation preference does Northwind Robotics have thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: how does Quillstack stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me do we get pro rata rights in my latest deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what share class are we buying in this SPV"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: who competes with Halcyon Bio"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what is Quillstack product for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: key risk factors Cobalt Health thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "compare Northwind Robotics to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, compare my latest deal to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "how does Cobalt Health stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about liquidation round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with valuation"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "explain Cobalt Health like I'm a cfo please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what share class are we buying in my latest deal asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me how does this valuation compare to similar companies asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "make for this SPV"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please is the AI infrastructure deal better than the last deal thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please what problem does Northwind Robotics solve thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "this SPV priced cap safe"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "problem for the fintech company"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "my latest deal vs better"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "explain this SPV business model simply for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "explain"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "the Series B deal market model money"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know how does this SPV stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, what are the biggest risks with Orbital Freight thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please what could go wrong with the fintech company asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "my latest deal per cap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "compare the Series B deal to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about risk bear"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need red info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "class"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what share class are we buying in Ledgerline"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, explain Cobalt Health business model simply asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know explain Halcyon Bio like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, what problem does the climate deal solve asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please who competes with the fintech company thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "which open deal is strongest asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please do we get pro rata rights in the climate deal thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what is the valuation on Meridian Labs thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about post-money share pro"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about terms"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how does the climate deal stack up against peers please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what share class are we buying in my latest deal for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: what does the climate deal actually do thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about risk weakness red"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Orbital Freight safe pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me is there a discount on Ledgerline round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how much runway does Orbital Freight have?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: compare Cobalt Health to its competitors please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me compare the AI infrastructure deal to its competitors thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "compare for Sable Grid"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please is Ledgerline better than the last deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in Halcyon Bio?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: what are the biggest risks with the AI infrastructure deal?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: explain Northwind Robotics like I'm a cfo?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need per info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the climate deal bear"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about ranking better vs"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, is my latest deal better than the last deal asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Vantage Security have please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how much runway does Ledgerline have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about preference"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: do we get pro rata rights in the AI infrastructure deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with Halcyon Bio?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: who are the fintech company customers?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: what kills Orbital Freight thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please what is the valuation on Meridian Labs"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "bear case for Ledgerline"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "kill flags runway for Northwind Robotics"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, is there a discount on this SPV round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Meridian Labs risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: do we get pro rata rights in my latest deal?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about terms rata per"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "compare Quillstack to its competitors thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need alternatives peers info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about model do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what's the pre-money and post-money for Northwind Robotics"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about alternatives ranking"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: tell me about the founders of Sable Grid"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please how much runway does Vantage Security have?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "is Northwind Robotics a safe or priced round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, benchmark the Series B deal revenue multiple versus comps asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what does the Series B deal actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what could go wrong with the AI infrastructure deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what's the pre-money and post-money for Northwind Robotics"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "who are Quillstack customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: key risk factors Quillstack"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about safe pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is Meridian Labs better than the last deal thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, what does the fintech company actually do asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "who competes with the climate deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please what could go wrong with Quillstack please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me how does Meridian Labs stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what problem does Cobalt Health solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "cap priced pre-money for the climate deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "comparison ranking stack for this SPV"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please benchmark my latest deal revenue multiple versus comps for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me key risk factors my latest deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what are the biggest risks with my latest deal thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: how much runway does Orbital Freight have please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about strongest benchmark competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "business team solve for the AI infrastructure deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me compare Vantage Security to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with explain customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: do we get pro rata rights in my latest deal asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "red threat"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need per valuation rata info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please what is the valuation on Vantage Security"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about pro pre-money preference"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need ranking info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about product do what"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "bear case for Ledgerline"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what kills the climate deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "bear case for the fintech company"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "key risk factors Quillstack"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with worry"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: tell me about the founders of Cobalt Health please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: what is the valuation on Ledgerline for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how much runway does Cobalt Health have for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "benchmark strongest for the AI infrastructure deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about kill"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: bear case for Ledgerline"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what problem does this SPV solve for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "explain summarize product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the pre-money and post-money for Ledgerline please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a discount on the AI infrastructure deal round thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, do we get pro rata rights in the AI infrastructure deal thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need compare info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need business money info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what kills the Series B deal asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Sable Grid explain business"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with concerns kill"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "preference for Quillstack"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what kills Ledgerline"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about strongest compare"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what is the valuation on Sable Grid"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know do we get pro rata rights in the Series B deal asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please key risk factors Meridian Labs"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about runway worry"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please is Meridian Labs burning too much cash for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with competitors comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what problem does Halcyon Bio solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "the Series B deal flags threat"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what are the biggest risks with Ledgerline please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: what's the pre-money and post-money for Halcyon Bio asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about risks concerns worry"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "explain the AI infrastructure deal like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please who competes with the Series B deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "team"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "terms"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "this SPV do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know who competes with Sable Grid asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what problem does Halcyon Bio solve asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about case concerns"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: bear case for my latest deal for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about pre-money discount"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: tell me about the founders of Sable Grid asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "price priced"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know explain Quillstack business model simply asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "ranking strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "explain Northwind Robotics business model simply"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "how much runway does Quillstack have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know is Quillstack better than the last deal for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please what does Sable Grid actually do for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with model"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with customers product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: is there a discount on Halcyon Bio round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about vs"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me key risk factors Quillstack for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need compare rank ranking info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: who competes with the AI infrastructure deal?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, explain Quillstack like I'm a cfo thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "downside worry for Halcyon Bio"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what liquidation preference does Quillstack have thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about priced rata"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "bear for Halcyon Bio"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "is Ledgerline burning too much cash asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: how much runway does Sable Grid have thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about ranking"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, who competes with Sable Grid?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: tell me about the founders of Northwind Robotics"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a discount on Vantage Security round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about customers does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please who are Meridian Labs customers please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "Vantage Security make business does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about competitors peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need risk risks info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what does the climate deal actually do thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "benchmark Halcyon Bio revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about business model founders"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me is Quillstack better than the last deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with valuation"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is Ledgerline a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what share class are we buying in my latest deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "compare my latest deal to its competitors thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "tell me about the founders of the climate deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about vs peers stack"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about problem do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with downside runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please what are the biggest risks with Vantage Security"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me what is Cobalt Health product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "per price terms for the AI infrastructure deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about market solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "explain Ledgerline like I'm a cfo thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "is Northwind Robotics burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, is Quillstack burning too much cash thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Vantage Security make"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "safe cap for the climate deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "ranking comparison for Vantage Security"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, what kills the Series B deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what problem does the climate deal solve for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "which open deal is strongest please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, is there a discount on Northwind Robotics round asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with make"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what share class are we buying in my latest deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the fintech company valuation liquidation"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how does Vantage Security stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about vs comparison peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with solve business"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "is there a discount on Sable Grid round?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the pre-money and post-money for Orbital Freight please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with the fintech company"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please is there a discount on Cobalt Health round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about price"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about price pro pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know do we get pro rata rights in the AI infrastructure deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "bear case for Orbital Freight please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, who competes with Quillstack please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "who are Halcyon Bio customers for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need model info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please is Vantage Security a safe or priced round?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please key risk factors the AI infrastructure deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "explain Cobalt Health business model simply"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me what share class are we buying in Ledgerline please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what does Quillstack actually do asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need comparison info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "this SPV downside red"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please benchmark the AI infrastructure deal revenue multiple versus comps asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what could go wrong with Halcyon Bio"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, explain Meridian Labs business model simply"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "my latest deal peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: how does this valuation compare to similar companies please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with rata pro"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, key risk factors the climate deal asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me what's the pre-money and post-money for Cobalt Health"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know tell me about the founders of the climate deal thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what kills the fintech company for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what problem does Northwind Robotics solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: how does this valuation compare to similar companies asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, bear case for the climate deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what could go wrong with Halcyon Bio?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with this SPV for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about concerns risk fail"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Orbital Freight benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: explain the AI infrastructure deal like I'm a cfo please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need cash info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need stack competitors info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please is the Series B deal better than the last deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what is the valuation on my latest deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "explain Vantage Security like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need burn threat info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: bear case for Ledgerline thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what could go wrong with Meridian Labs please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what is Ledgerline product?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "dilution priced price for Halcyon Bio"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is the climate deal a safe or priced round asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know do we get pro rata rights in Ledgerline for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how much runway does this SPV have?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what are the biggest risks with Vantage Security for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what is the AI infrastructure deal product please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me explain Meridian Labs business model simply"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about risks red burn"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "do customers does for Cobalt Health"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please benchmark the climate deal revenue multiple versus comps?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with post-money pro"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with market summarize"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what is the valuation on the AI infrastructure deal for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "priced cap terms for Sable Grid"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what are the biggest risks with the Series B deal asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, explain Northwind Robotics like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me is Vantage Security a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what problem does Orbital Freight solve please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "burn case bear for Northwind Robotics"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about pre-money valuation"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the climate deal founders problem money"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what does Meridian Labs actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with downside"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please who are Sable Grid customers thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what is the valuation on the climate deal please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about rata"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know explain the AI infrastructure deal like I'm a cfo thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what is the valuation on Ledgerline for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: key risk factors Northwind Robotics thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "compare the fintech company to its competitors please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know is Meridian Labs better than the last deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what's the pre-money and post-money for the Series B deal?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "explain Quillstack business model simply asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "explain Vantage Security business model simply thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "compare"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is there a discount on Northwind Robotics round?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please compare the Series B deal to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "red for Orbital Freight"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need per info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: is the Series B deal burning too much cash?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "red threat for Sable Grid"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what liquidation preference does Quillstack have please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Quillstack liquidation post-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with better alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me tell me about the founders of Quillstack"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, explain my latest deal business model simply asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "compare Halcyon Bio to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what share class are we buying in the Series B deal asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what is Northwind Robotics product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need rank info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me tell me about the founders of Northwind Robotics"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need ranking alternatives benchmark info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know is Quillstack burning too much cash for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: how does this valuation compare to similar companies thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, bear case for Sable Grid asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: how does this valuation compare to similar companies"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know explain Ledgerline business model simply"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me benchmark Sable Grid revenue multiple versus comps for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what does the climate deal actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, what could go wrong with Quillstack"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "who competes with Northwind Robotics please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what liquidation preference does the fintech company have"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need valuation share cap info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: how does Northwind Robotics stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, how does this valuation compare to similar companies for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with share discount"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need fail bear info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Sable Grid round cap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: what is the valuation on Sable Grid"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "explain make"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "benchmark the Series B deal revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need versus competitors info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is my latest deal better than the last deal asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please explain the Series B deal like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "who are Halcyon Bio customers for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know what could go wrong with the fintech company for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Meridian Labs up ranking strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, what kills Quillstack please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: compare Northwind Robotics to its competitors please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "benchmark competitors strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about post-money pre-money discount"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: is the fintech company a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what liquidation preference does the fintech company have asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is my latest deal a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "benchmark the Series B deal revenue multiple versus comps thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "Sable Grid problem make"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "solve summarize customers for Quillstack"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: is the fintech company better than the last deal asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "bear case for Halcyon Bio for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with rata"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about cash fail"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Ledgerline have for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about peers strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about threat risks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, explain Meridian Labs business model simply asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: what does the fintech company actually do?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need solve info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with solve does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about priced liquidation"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "versus vs for the Series B deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: how does Ledgerline stack up against peers for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know which open deal is strongest?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "comparison compare versus"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Meridian Labs have"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "bear case for the AI infrastructure deal for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Ledgerline vs stack benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, do we get pro rata rights in this SPV thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "up benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please is Quillstack burning too much cash asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what's the pre-money and post-money for this SPV thanks"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what share class are we buying in the climate deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what share class are we buying in this SPV asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Meridian Labs vs strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what does Ledgerline actually do asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Ledgerline have for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: how much runway does the fintech company have asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "please explain Quillstack like I'm a cfo thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, what kills Halcyon Bio"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what kills the Series B deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "is Vantage Security a safe or priced round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is Ledgerline a safe or priced round asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with benchmark better strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is Cobalt Health a safe or priced round for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with flags threat"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about red concerns weakness"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what liquidation preference does the AI infrastructure deal have asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please what is Orbital Freight product please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please which open deal is strongest thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know tell me about the founders of Sable Grid?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me who competes with Sable Grid"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a discount on Halcyon Bio round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "this SPV priced"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about post-money pre-money preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: what's the pre-money and post-money for the AI infrastructure deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Vantage Security kill case"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what's the pre-money and post-money for the fintech company for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "share dilution"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, what are the biggest risks with the Series B deal please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me which open deal is strongest please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is Orbital Freight burning too much cash for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what is the valuation on the AI infrastructure deal for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "product solve customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about valuation pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: compare Northwind Robotics to its competitors for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need model team what info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please what does Halcyon Bio actually do for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about case downside"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: compare Cobalt Health to its competitors please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me is Northwind Robotics better than the last deal please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: what share class are we buying in Halcyon Bio for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, who are the fintech company customers?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "bear case for Quillstack please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, tell me about the founders of my latest deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "is my latest deal better than the last deal please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about founders"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what kills the AI infrastructure deal for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about share preference"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with weakness threat"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Vantage Security problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: what problem does Vantage Security solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "who are Meridian Labs customers please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what liquidation preference does Northwind Robotics have please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is Quillstack burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with peers comparison"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about compare benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what kills Vantage Security"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "liquidation pre-money for Cobalt Health"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what could go wrong with Ledgerline thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what liquidation preference does Sable Grid have asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need kill info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what does Halcyon Bio actually do asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need vs info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know explain Sable Grid like I'm a cfo asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need do info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please explain Meridian Labs like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about discount share preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what does Quillstack actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "is Vantage Security burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what liquidation preference does the Series B deal have"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know is the AI infrastructure deal better than the last deal thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "weakness case for Sable Grid"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about red"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what's the pre-money and post-money for the climate deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with class"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "which open deal is strongest thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the pre-money and post-money for my latest deal please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about strongest competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "Northwind Robotics weakness cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with kill cash threat"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "who competes with Orbital Freight"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is the fintech company burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me is Halcyon Bio better than the last deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what's the pre-money and post-money for the climate deal"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "worry"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with weakness runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "weakness cash for the AI infrastructure deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know how much runway does the climate deal have please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me is there a discount on Halcyon Bio round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need founders team problem info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: what could go wrong with Orbital Freight"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "this SPV versus strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what share class are we buying in Cobalt Health for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "is the climate deal burning too much cash asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "solve explain"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "vs compare for the Series B deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need does product info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about burn risks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what is this SPV product thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about what problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need explain founders problem info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about model money"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with cash kill"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what is the valuation on Vantage Security asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what is the valuation on my latest deal for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please is the Series B deal burning too much cash thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know how does this valuation compare to similar companies asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with worry risks red"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "benchmark the fintech company revenue multiple versus comps please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what problem does Sable Grid solve asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a discount on Halcyon Bio round?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with rank benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "pre-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: explain my latest deal business model simply?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "customers explain for the Series B deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me is there a discount on Halcyon Bio round for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Halcyon Bio strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with comps comparison"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "is Vantage Security a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know who are Quillstack customers for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: do we get pro rata rights in Quillstack?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what does Northwind Robotics actually do thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what's the pre-money and post-money for Cobalt Health"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: is Vantage Security burning too much cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with money summarize"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about preferred price"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what problem does Orbital Freight solve?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: is Meridian Labs better than the last deal?"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "weakness"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Ledgerline peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "the Series B deal dilution priced cap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what is the Series B deal product?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what is Halcyon Bio product?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "solve business"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about runway"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with comps stack"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "preference round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me what problem does Sable Grid solve for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, how does my latest deal stack up against peers asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about versus competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "Halcyon Bio business product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "key risk factors Northwind Robotics for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me is Orbital Freight better than the last deal please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need concerns info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "red risk for the fintech company"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know what could go wrong with Meridian Labs"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about pro liquidation class"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how much runway does Cobalt Health have asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "Northwind Robotics make"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "product solve problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with peers strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: key risk factors the Series B deal?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need per preferred share info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "stack competitors compare for Vantage Security"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "key risk factors my latest deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, tell me about the founders of the Series B deal for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what problem does Meridian Labs solve for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "compare the fintech company to its competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what are the biggest risks with Vantage Security"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "tell me about the founders of Ledgerline please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about product customers problem"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what's the pre-money and post-money for Orbital Freight"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with discount"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "model money"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: is Cobalt Health a safe or priced round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what is this SPV product?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need model founders team info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "the climate deal problem customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about team what solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "Vantage Security make summarize"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "market for Vantage Security"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please how much runway does the Series B deal have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about risks concerns risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, who are Ledgerline customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about dilution round preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "my latest deal compare benchmark"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: who competes with Cobalt Health"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "runway kill flags for Vantage Security"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "question about product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what could go wrong with Halcyon Bio"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about case weakness"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with dilution"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, is Meridian Labs a safe or priced round?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what liquidation preference does the fintech company have asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "priced cap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "please what problem does this SPV solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about runway risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what is the climate deal product"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what about share rata"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "team for Vantage Security"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please what kills the fintech company asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: which open deal is strongest for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please how much runway does Northwind Robotics have asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need alternatives strongest info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please what share class are we buying in Halcyon Bio"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "how does Vantage Security stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about versus competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "who are Vantage Security customers thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about what problem solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what is the valuation on my latest deal for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "up versus for the AI infrastructure deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "question about round class"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know how much runway does Sable Grid have"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "benchmark Quillstack revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, is there a discount on the Series B deal round for me"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the fintech company explain does solve"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what is the fintech company product thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me how does Ledgerline stack up against peers for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: what is the valuation on this SPV"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: do we get pro rata rights in Halcyon Bio?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "question about up alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "runway for Sable Grid"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what is the valuation on Northwind Robotics asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know tell me about the founders of Quillstack"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me what share class are we buying in Ledgerline"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about better compare"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: benchmark my latest deal revenue multiple versus comps asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "Vantage Security explain team does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know who competes with the climate deal for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: key risk factors the Series B deal thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: who are my latest deal customers asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know who are Cobalt Health customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "cash bear"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, who are Ledgerline customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in this SPV"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "the Series B deal competitors comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "please what kills this SPV for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "tell me about the founders of the climate deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please what's the pre-money and post-money for the AI infrastructure deal?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: bear case for the climate deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know who are Ledgerline customers"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: what are the biggest risks with Meridian Labs"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need liquidation info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me benchmark Sable Grid revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "bear case for Halcyon Bio?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me what does the AI infrastructure deal actually do"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need solve problem info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "burn downside"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, what is Halcyon Bio product asap"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me what kills the climate deal please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help: what is the Series B deal product thanks"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help with safe valuation post-money"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, bear case for Ledgerline?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know benchmark Meridian Labs revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need terms post-money safe info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need vs stack info"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: explain the Series B deal like I'm a cfo?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know what does Cobalt Health actually do?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about founders does"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please is this SPV a safe or priced round please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "what about up competitors"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "explain the climate deal like I'm a cfo please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need valuation info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "can you tell me how does Orbital Freight stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what share class are we buying in Cobalt Health"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need case kill info"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "is this SPV burning too much cash asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "what about burn fail concerns"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with peers strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: benchmark Orbital Freight revenue multiple versus comps asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about risk burn"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "explain the fintech company business model simply?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "please who are Meridian Labs customers for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about risk"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i'd like to know is Quillstack better than the last deal please"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, key risk factors the climate deal for me"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: what could go wrong with Ledgerline?"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "better up"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "tell me about the founders of Orbital Freight for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "hey, is Ledgerline burning too much cash asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "is there a discount on Orbital Freight round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "rata pro"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "quick question: how does this valuation compare to similar companies thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what about comparison versus"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help with alternatives"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "what kills Northwind Robotics"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, tell me about the founders of the fintech company for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "question about better strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know what could go wrong with Vantage Security thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with ranking comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "quick question: benchmark the climate deal revenue multiple versus comps"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "explain Orbital Freight like I'm a cfo"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "is Cobalt Health a safe or priced round asap"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help: is this SPV a safe or priced round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i'd like to know what could go wrong with the AI infrastructure deal"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "how does this valuation compare to similar companies for me"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "hey, who competes with the AI infrastructure deal"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "can you tell me what are the biggest risks with Quillstack asap"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me how does Sable Grid stack up against peers"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "bear case for Northwind Robotics please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "hey, how much runway does Quillstack have thanks"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "help with product founders"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know is there a discount on Vantage Security round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "i need explain team info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "bear concerns for Cobalt Health"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "my latest deal cash weakness"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "quick question: what is Vantage Security product please"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "can you tell me how does the climate deal stack up against peers thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need team founders info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i'd like to know what share class are we buying in Northwind Robotics please"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "hey, what are the biggest risks with the Series B deal please"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "i need product make info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "do we get pro rata rights in Cobalt Health"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Cobalt Health runway cash"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me benchmark Cobalt Health revenue multiple versus comps thanks"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: what's the pre-money and post-money for Meridian Labs?"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "help with preferred"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "ranking for Orbital Freight"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i'd like to know which open deal is strongest"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "i need discount terms info"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "Cobalt Health summarize money explain"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "quick question: compare Ledgerline to its competitors asap"}], "intent": "deal_compare"}
+{"messages": [{"role": "user", "content": "help: bear case for Sable Grid"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "can you tell me what could go wrong with this SPV"}], "intent": "deal_risk"}
+{"messages": [{"role": "user", "content": "explain Ledgerline business model simply for me"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "what problem does Quillstack solve?"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "i need product solve info"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "round"}], "intent": "deal_terms"}
+{"messages": [{"role": "user", "content": "team for the Series B deal"}], "intent": "company_explain"}
+{"messages": [{"role": "user", "content": "help: what liquidation preference does Halcyon Bio have?"}], "intent": "deal_terms"}

@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500;600&family=Geist+Mono:wght@400;500&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#050505;color:#F4F4F2;font-family:Geist,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.k{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#3BF08A}
+.k{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#83FC6D}
 .m{font-family:'Geist Mono',monospace}
-.g{color:#3BF08A}.mut{color:#9A9A96}
-a{color:#3BF08A}
+.g{color:#83FC6D}.mut{color:#9A9A96}
+a{color:#83FC6D}
 table{border-collapse:collapse;width:100%}
 td,th{text-align:left;padding:8px 0;border-bottom:1px solid #222;font-size:13px;vertical-align:top}
 th{font-family:'Geist Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#86868A;font-weight:400}

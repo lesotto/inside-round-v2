@@ -9,7 +9,7 @@ Matte-black institutional investor site for Inside Round, a deal-by-deal private
 - `model/`, `slm/` — IR-MoE-6 training, distillation and mergekit-moe plan (unchanged from v1).
 
 ## Themes
-Dark (matte black) and light (Apple-style: #FFFFFF and #F5F5F7 bands, #1D1D1F type, system SF Pro font with Inter fallback, electric green #3BF08A accent shared with dark) share one codebase. Switch with the sun/moon button in the nav or `?theme=light`. The opening film stays dark in both. `./build-light.sh` writes `dist-light/`, an identical copy that opens in light by default (deployed as the "Inside Round v2 Light" preview).
+Dark (matte black) and light (Apple-style: #FFFFFF and #F5F5F7 bands, #1D1D1F type, system SF Pro font with Inter fallback, electric green #83FC6D accent shared with dark) share one codebase. Switch with the sun/moon button in the nav or `?theme=light`. The opening film stays dark in both. `./build-light.sh` writes `dist-light/`, an identical copy that opens in light by default (deployed as the "Inside Round v2 Light" preview).
 
 ## Run locally
 `cd site && python3 -m http.server 8766`

@@ -1,12 +1,12 @@
 :root{
   --font-display:'Geist','Segoe UI',sans-serif; --font-body:'Geist','Segoe UI',sans-serif; --font-mono:'Geist Mono',ui-monospace,monospace;
   --bg:#050505; --surface:#0E0E0E; --surface-2:#161616; --ink:#F4F4F2; --ink-2:#B8B8B4; --ink-3:#86868A; --line:#222222;
-  --accent:#3BF08A; --accent-soft:rgba(59,240,138,.12); --brass:#3BF08A; --brass-soft:rgba(59,240,138,.12); --neg:#FF6B5E; --neg-soft:rgba(255,107,94,.12); --pos:#3BF08A;
+  --accent:#83FC6D; --accent-soft:rgba(131,252,109,.12); --brass:#83FC6D; --brass-soft:rgba(131,252,109,.12); --neg:#FF6B5E; --neg-soft:rgba(255,107,94,.12); --pos:#83FC6D;
   --r:12px; --shadow:none; --on-accent:#03130A;
 }
 html[data-theme=light]{
   --bg:#F5F5F7; --surface:#FFFFFF; --surface-2:#F5F5F7; --ink:#1D1D1F; --ink-2:#424245; --ink-3:#6E6E73; --line:#E5E5EA;
-  --accent:#3BF08A; --accent-soft:#F5F5F7; --brass:#3BF08A; --brass-soft:#F5F5F7; --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#3BF08A;
+  --accent:#83FC6D; --accent-soft:#F5F5F7; --brass:#83FC6D; --brass-soft:#F5F5F7; --neg:#D70015; --neg-soft:rgba(215,0,21,.07); --pos:#83FC6D;
   --shadow:0 2px 6px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.1); --on-accent:#03130A;
   --font-display:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Helvetica Neue',sans-serif; --font-body:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Helvetica Neue',sans-serif;
 }
@@ -142,6 +142,6 @@ input[type=text],input[type=number],select,textarea{width:100%;font:inherit;back
 
 
 /* Light: green lettering, neutral fills */
-html[data-theme=light] .nav button.on,html[data-theme=light] .mtabs button.on{background:#F5F5F7;color:#3BF08A}
-html[data-theme=light] .tag.live,html[data-theme=light] .tag.sim,html[data-theme=light] .st.done,html[data-theme=light] .st.wait{background:#FFFFFF;box-shadow:inset 0 0 0 1px #3BF08A;color:#3BF08A}
+html[data-theme=light] .nav button.on,html[data-theme=light] .mtabs button.on{background:#F5F5F7;color:#83FC6D}
+html[data-theme=light] .tag.live,html[data-theme=light] .tag.sim,html[data-theme=light] .st.done,html[data-theme=light] .st.wait{background:#FFFFFF;box-shadow:inset 0 0 0 1px #83FC6D;color:#83FC6D}
 html[data-theme=light] .pos,html[data-theme=light] .trace .ok,html[data-theme=light] .path div.now,html[data-theme=light] .arch .full{font-weight:600}

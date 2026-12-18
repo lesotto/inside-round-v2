@@ -4,7 +4,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fmt = (n, d = 0) => n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const FGR = () => getComputedStyle(document.documentElement).getPropertyValue("--fg-rgb").trim() || "244,244,242";
-const GC = () => getComputedStyle(document.documentElement).getPropertyValue("--g").trim() || "#3BF08A";
+const GC = () => getComputedStyle(document.documentElement).getPropertyValue("--g").trim() || "#83FC6D";
 const usd = n => n >= 1e9 ? "$" + fmt(n / 1e9, 2) + "B" : n >= 1e6 ? "$" + fmt(n / 1e6, 1) + "M" : n >= 1e3 ? "$" + fmt(n / 1e3, 0) + "k" : "$" + fmt(n);
 
 /* ---------- count-up ---------- */
@@ -144,7 +144,7 @@ function drawChart(m, d, labels) {
   const W = chartEl.clientWidth || 700, H = chartEl.clientHeight || 340, mg = { t: 16, r: 12, b: 30, l: 48 };
   d3.select(chartEl).select("svg").remove();
   const svg = d3.select(chartEl).insert("svg", ":first-child").attr("viewBox", `0 0 ${W} ${H}`);
-  const G = cssVar("--g") || "#3BF08A";
+  const G = cssVar("--g") || "#83FC6D";
   const x = m.type === "bar" ? d3.scaleBand().domain(labels).range([mg.l, W - mg.r]).padding(0.38) : d3.scalePoint().domain(labels).range([mg.l + 6, W - mg.r - 6]);
   const lo = m.base ? Math.min(0.9, d3.min(d)) : 0, hi = m.max || d3.max(d) * 1.12;
   const y = d3.scaleLinear().domain([lo, hi]).nice(5).range([H - mg.b, mg.t]);
@@ -168,7 +168,7 @@ function drawChart(m, d, labels) {
     const p = svg.append("path").datum(d).attr("fill", "none").attr("stroke", G).attr("stroke-width", 2).attr("d", line);
     const L = p.node().getTotalLength();
     if (!RM) p.attr("stroke-dasharray", L).attr("stroke-dashoffset", L).transition().duration(1200).ease(d3.easeCubicOut).attr("stroke-dashoffset", 0);
-    svg.append("circle").attr("cx", cx(d.length - 1)).attr("cy", y(d[d.length - 1])).attr("r", 4).attr("fill", G).style("filter", "drop-shadow(0 0 6px rgba(59,240,138,.8))");
+    svg.append("circle").attr("cx", cx(d.length - 1)).attr("cy", y(d[d.length - 1])).attr("r", 4).attr("fill", G).style("filter", "drop-shadow(0 0 6px rgba(131,252,109,.8))");
   }
   const hair = svg.append("line").attr("y1", mg.t).attr("y2", H - mg.b).attr("stroke", "rgba(" + FGR() + ",.25)").style("opacity", 0);
   const dot = svg.append("circle").attr("r", 5).attr("fill", cssVar("--bg")).attr("stroke", G).attr("stroke-width", 2).style("opacity", 0);
@@ -247,7 +247,7 @@ function firePulse() {
   const src = Math.random() < 0.7 ? 0 : 1;
   const segs = chain([W1[src], W2[0], W3[lane], W4[lane]]);
   const c = el("circle", { r: 3.2, class: "pulse" }, pulses);
-  c.style.filter = "drop-shadow(0 0 5px rgba(59,240,138,.9))";
+  c.style.filter = "drop-shadow(0 0 5px rgba(131,252,109,.9))";
   const total = segs.reduce((a, s) => a + s.L, 0), speed = 0.42, t0 = performance.now(), stop = Math.random() < 0.12;
   let lit = false;
   const st = t => {

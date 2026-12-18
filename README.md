@@ -8,6 +8,9 @@ Matte-black institutional investor site for Inside Round, a deal-by-deal private
 - `site/materials/` — investor presentation, Q4 2026 fact sheet, IR-MoE-6 model card (PDF), platform blueprint (DOCX). Sources in `materials-src/`.
 - `model/`, `slm/` — IR-MoE-6 training, distillation and mergekit-moe plan (unchanged from v1).
 
+## Themes
+Dark (matte black) and light (warm white, deep green) share one codebase. Switch with the sun/moon button in the nav or `?theme=light`. The opening film stays dark in both. `./build-light.sh` writes `dist-light/`, an identical copy that opens in light by default (deployed as the "Inside Round v2 Light" preview).
+
 ## Run locally
 `cd site && python3 -m http.server 8766`
 

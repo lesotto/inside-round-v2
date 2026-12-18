@@ -3,6 +3,8 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fmt = (n, d = 0) => n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const FGR = () => getComputedStyle(document.documentElement).getPropertyValue("--fg-rgb").trim() || "244,244,242";
+const GC = () => getComputedStyle(document.documentElement).getPropertyValue("--g").trim() || "#3BF08A";
 const usd = n => n >= 1e9 ? "$" + fmt(n / 1e9, 2) + "B" : n >= 1e6 ? "$" + fmt(n / 1e6, 1) + "M" : n >= 1e3 ? "$" + fmt(n / 1e3, 0) + "k" : "$" + fmt(n);
 
 /* ---------- count-up ---------- */
@@ -59,6 +61,18 @@ mb.addEventListener("click", () => setMenu(mb.getAttribute("aria-expanded") !== 
 $$("#mnav a").forEach(a => a.addEventListener("click", () => setMenu(false)));
 window.addEventListener("keydown", e => { if (e.key === "Escape") { setMenu(false); closeViewer(); } });
 
+/* ---------- theme ---------- */
+$("#themeBtn").addEventListener("click", () => {
+  const d = document.documentElement, t = d.dataset.theme === "light" ? "dark" : "light";
+  d.dataset.theme = t; try { localStorage.setItem("ir-theme-" + (d.dataset.default || "dark"), t); } catch (e) {}
+  if (metricsDrawn) updateMetric();
+  if (typeof showStory === "function") showStory(storyI);
+  if (typeof renderPills === "function" && metricsDrawn) renderPills(), updateMetric();
+  try { const f = $("#appFrame"); f.contentWindow.document.documentElement.dataset.theme = t; f.contentWindow.location.reload(); } catch (e) {}
+  setFull();
+});
+function setFull() { const v = ($("#featUrl") && $("#featUrl").textContent.split("/")[1]) || "today"; const o = $("#featOpen"); if (o) o.href = "portal/index.html?theme=" + document.documentElement.dataset.theme + "#" + v; }
+
 /* ---------- reveal on scroll ---------- */
 $$(".sec-head, .app-shell, .metrics, .arch, .story, .tam, .grow, .people, .docs, .dr").forEach(el => el.classList.add("reveal"));
 const io = new IntersectionObserver(es => es.forEach(e => {
@@ -101,7 +115,7 @@ function renderPills() {
 function spark(d, lower) {
   const w = 200, h = 30, mn = Math.min(...d), mx = Math.max(...d), sx = i => i / (d.length - 1) * w, sy = v => h - 3 - (v - mn) / ((mx - mn) || 1) * (h - 6);
   const p = d.map((v, i) => (i ? "L" : "M") + sx(i).toFixed(1) + "," + sy(v).toFixed(1)).join("");
-  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${p}" fill="none" stroke="${lower ? "#3BF08A" : "#3BF08A"}" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${p}" fill="none" stroke="${GC()}" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`;
 }
 function animateNumber(el, from, to, f) {
   if (RM) { el.textContent = f(to); return; }
@@ -138,15 +152,15 @@ function drawChart(m, d, labels) {
   const lg = defs.append("linearGradient").attr("id", gid).attr("x1", 0).attr("x2", 0).attr("y1", 0).attr("y2", 1);
   lg.append("stop").attr("offset", "0%").attr("stop-color", G).attr("stop-opacity", .22);
   lg.append("stop").attr("offset", "100%").attr("stop-color", G).attr("stop-opacity", 0);
-  svg.append("g").attr("class", "axis").attr("transform", `translate(${mg.l - 8},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - mg.l - mg.r + 8)).tickFormat(v => m.f(v).replace(" days", "d"))).call(g => g.select(".domain").remove()).call(g => g.selectAll("line").attr("stroke", "rgba(244,244,242,.07)"));
+  svg.append("g").attr("class", "axis").attr("transform", `translate(${mg.l - 8},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - mg.l - mg.r + 8)).tickFormat(v => m.f(v).replace(" days", "d"))).call(g => g.select(".domain").remove()).call(g => g.selectAll("line").attr("stroke", "rgba(" + FGR() + ",.07)"));
   const step = Math.ceil(labels.length / (W < 520 ? 4 : 12));
   svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - mg.b + 8})`).call(d3.axisBottom(x).tickSize(0).tickValues(labels.filter((_, i) => i % step === 0 || i === labels.length - 1))).call(g => g.select(".domain").remove());
   const cx = i => m.type === "bar" ? x(labels[i]) + x.bandwidth() / 2 : x(labels[i]);
-  if (m.base) svg.append("line").attr("x1", mg.l).attr("x2", W - mg.r).attr("y1", y(m.base)).attr("y2", y(m.base)).attr("stroke", "rgba(244,244,242,.35)").attr("stroke-dasharray", "3 4");
-  if (m.base) svg.append("text").attr("x", W - mg.r).attr("y", y(m.base) - 6).attr("text-anchor", "end").attr("class", "axis").style("font-family", "Geist Mono").style("font-size", "10px").style("fill", "rgba(244,244,242,.45)").text("1.0x break-even");
+  if (m.base) svg.append("line").attr("x1", mg.l).attr("x2", W - mg.r).attr("y1", y(m.base)).attr("y2", y(m.base)).attr("stroke", "rgba(" + FGR() + ",.35)").attr("stroke-dasharray", "3 4");
+  if (m.base) svg.append("text").attr("x", W - mg.r).attr("y", y(m.base) - 6).attr("text-anchor", "end").attr("class", "axis").style("font-family", "Geist Mono").style("font-size", "10px").style("fill", "rgba(" + FGR() + ",.45)").text("1.0x break-even");
   if (m.type === "bar") {
     svg.append("g").selectAll("rect").data(d).join("rect").attr("x", (v, i) => x(labels[i])).attr("width", x.bandwidth()).attr("rx", 3)
-      .attr("y", H - mg.b).attr("height", 0).attr("fill", (v, i) => i === d.length - 1 ? G : "rgba(244,244,242,.16)")
+      .attr("y", H - mg.b).attr("height", 0).attr("fill", (v, i) => i === d.length - 1 ? G : "rgba(" + FGR() + ",.16)")
       .transition().duration(RM ? 0 : 900).delay((v, i) => RM ? 0 : i * 45).ease(d3.easeCubicOut).attr("y", v => y(v)).attr("height", v => y(lo) - y(v));
   } else {
     const line = d3.line().x((v, i) => cx(i)).y(v => y(v)).curve(d3.curveMonotoneX);
@@ -156,8 +170,8 @@ function drawChart(m, d, labels) {
     if (!RM) p.attr("stroke-dasharray", L).attr("stroke-dashoffset", L).transition().duration(1200).ease(d3.easeCubicOut).attr("stroke-dashoffset", 0);
     svg.append("circle").attr("cx", cx(d.length - 1)).attr("cy", y(d[d.length - 1])).attr("r", 4).attr("fill", G).style("filter", "drop-shadow(0 0 6px rgba(59,240,138,.8))");
   }
-  const hair = svg.append("line").attr("y1", mg.t).attr("y2", H - mg.b).attr("stroke", "rgba(244,244,242,.25)").style("opacity", 0);
-  const dot = svg.append("circle").attr("r", 5).attr("fill", "#050505").attr("stroke", G).attr("stroke-width", 2).style("opacity", 0);
+  const hair = svg.append("line").attr("y1", mg.t).attr("y2", H - mg.b).attr("stroke", "rgba(" + FGR() + ",.25)").style("opacity", 0);
+  const dot = svg.append("circle").attr("r", 5).attr("fill", cssVar("--bg")).attr("stroke", G).attr("stroke-width", 2).style("opacity", 0);
   svg.append("rect").attr("x", mg.l).attr("y", mg.t).attr("width", W - mg.l - mg.r).attr("height", H - mg.t - mg.b).attr("fill", "transparent")
     .on("pointermove", ev => {
       const [px] = d3.pointer(ev); let bi = 0, bd = 1e9;
@@ -284,7 +298,7 @@ function showStory(i) {
 function valPath(p) {
   const w = 500, h = 70, mx = Math.max(...p), sx = i => 6 + i / (p.length - 1) * (w - 12), sy = v => h - 10 - v / mx * (h - 24);
   let d = ""; p.forEach((v, i) => { d += (i ? "H" + sx(i) + "V" : "M" + sx(i) + ",") + sy(v); });
-  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><path d="${d}" fill="none" stroke="#3BF08A" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${p.map((v, i) => `<circle cx="${sx(i)}" cy="${sy(v)}" r="2.5" fill="#3BF08A"/>`).join("")}<text x="6" y="${h - 1}" font-family="Geist Mono" font-size="10" fill="rgba(244,244,242,.4)">ENTRY $${p[0]}M</text><text x="${w - 6}" y="${h - 1}" text-anchor="end" font-family="Geist Mono" font-size="10" fill="rgba(244,244,242,.4)">LATEST $${p[p.length - 1]}M</text></svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><path d="${d}" fill="none" stroke="${GC()}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${p.map((v, i) => `<circle cx="${sx(i)}" cy="${sy(v)}" r="2.5" fill="${GC()}"/>`).join("")}<text x="6" y="${h - 1}" font-family="Geist Mono" font-size="10" fill="rgba(${FGR()},.4)">ENTRY $${p[0]}M</text><text x="${w - 6}" y="${h - 1}" text-anchor="end" font-family="Geist Mono" font-size="10" fill="rgba(${FGR()},.4)">LATEST $${p[p.length - 1]}M</text></svg>`;
 }
 showStory(0);
 
@@ -322,11 +336,11 @@ const FEATS = [
   ["research", "Research", "Market landscape, competitor pricing and the securities rules the platform is built on, with sources."],
 ];
 $("#featList").innerHTML = FEATS.map((f, i) => `<button role="tab" data-v="${f[0]}" class="${i ? "" : "on"}"><span class="n">0${i + 1}</span><b>${f[1]}</b><span class="d">${f[2]}</span></button>`).join("");
-const frame = $("#appFrame");
+const frame = $("#appFrame"); frame.src = "portal/index.html?theme=" + document.documentElement.dataset.theme + "#today"; setFull();
 $$("#featList button").forEach(b => b.onclick = () => {
   const v = b.dataset.v;
   $$("#featList button").forEach(x => x.classList.toggle("on", x === b));
-  $("#featUrl").textContent = "insideround.app/" + v; $("#featOpen").href = "portal/index.html#" + v;
+  $("#featUrl").textContent = "insideround.app/" + v; setFull();
   try { frame.contentWindow.location.hash = v; } catch (e) { frame.src = "portal/index.html#" + v; }
 });
 

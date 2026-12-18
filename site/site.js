@@ -304,6 +304,7 @@ showStory(0);
 
 
 /* ---------- USE CASES (public facts, illustrative member positions) ---------- */
+const CASE_IDS = ["spx", "anth", "coh", "oai"];
 const CASES = [
   { n: "SpaceX", img: "assets/case-space.jpg", tag: "Public since June 2026 · Launch, Starlink, xAI",
     h: "Entered at $1T.<br><span class=\"mute\">Listed at $1.77T.</span>",
@@ -359,7 +360,14 @@ function showCase(i) {
   <p class="edge">${c.edge}<span>Member edge · illustrative</span></p>
   <div class="mini-line" aria-label="Valuation path">${casePath(c.path, c.lab)}</div>
   <p class="lesson">${c.lesson}</p>
-  <p class="case-src">Sources: ${c.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" · ")}</p></div>`;
+  <p class="case-src">Sources: ${c.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" · ")}</p>
+  <div class="case-cta"><button class="btn solid" id="caseOpen">Open the live deal in the member app →</button><a class="btn" href="portal/index.html?theme=${document.documentElement.dataset.theme}#deals/${CASE_IDS[i]}" target="_blank" rel="noopener">Full screen ↗</a></div></div>`;
+  $("#caseOpen").onclick = () => {
+    const id = CASE_IDS[i], fb = document.querySelector('#featList button[data-v="deals"]');
+    if (fb) { $$("#featList button").forEach(x => x.classList.toggle("on", x === fb)); $("#featUrl").textContent = "insideround.app/deals"; setFull(); }
+    try { frame.contentWindow.location.hash = "deals/" + id; } catch (e) { frame.src = "portal/index.html?theme=" + document.documentElement.dataset.theme + "#deals/" + id; }
+    document.getElementById("app").scrollIntoView({ behavior: RM ? "auto" : "smooth" });
+  };
   const img = $("#case img"); const on = () => requestAnimationFrame(() => img.classList.add("in"));
   if (img.complete) on(); else img.onload = on;
 }

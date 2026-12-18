@@ -2,7 +2,7 @@
 const D = window.IR_DATA, TODAY = new Date("2026-12-17T12:00:00");
 const $ = s => document.querySelector(s);
 const usd = (n, d = 0) => (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
-const usdK = n => Math.abs(n) >= 1e6 ? "$" + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : "$" + Math.round(n / 1000) + "k";
+const usdK = n => Math.abs(n) >= 1e12 ? "$" + (n / 1e12).toFixed(2).replace(/\.?0+$/, "") + "T" : Math.abs(n) >= 1e9 ? "$" + (n / 1e9).toFixed(1).replace(/\.0$/, "") + "B" : Math.abs(n) >= 1e6 ? "$" + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : "$" + Math.round(n / 1000) + "k";
 const pct = (n, d = 1) => (n * 100).toFixed(d) + "%";
 const S = k => `<a href="${D.sources[k].url}" target="_blank" rel="noopener">${D.sources[k].label}</a>`;
 const yrs = d => (TODAY - new Date(d)) / (365.25 * 864e5);
@@ -91,7 +91,7 @@ RENDER.today = () => {
           <li><div class="imp">2</div><div><div class="t">Employer pre-clearance for Northwind</div><div class="w">Your employer's outside-investment policy may apply. Autopilot drafted the request.</div><button class="btn sm ghost" style="margin-top:6px" data-go="autopilot">Review draft</button></div></li>
           <li><div class="imp">3</div><div><div class="t">Lesson: reading a liquidation stack</div><div class="w">3 minutes · +50 XP</div><button class="btn sm ghost" style="margin-top:6px" data-go="iq">Start</button></div></li>
         </ul></div>
-      <div class="card"><h3>Ask anything</h3><div class="chips">${["What are the biggest risks with Northwind Robotics?", "When will I get my K-1?", "Can I invest given my job at a Fortune 500 company?", "How is carry calculated?"].map(q => `<button class="chip" data-q="${q}">${q}</button>`).join("")}</div></div>
+      <div class="card"><h3>Ask anything</h3><div class="chips">${["What are the biggest risks with Northwind Robotics?", "When will I get my K-1?", "Can I invest given my job at a Fortune 500 company?", "How is carry calculated?", "Why not just buy SPCX on Nasdaq?", "Should I worry that OpenAI's round is unfilled?"].map(q => `<button class="chip" data-q="${q}">${q}</button>`).join("")}</div></div>
     </div>
   </div>
   <h3 style="margin:22px 0 10px;font-size:15px">Open deals</h3><div class="grid g3">${open}</div>`;
@@ -107,10 +107,11 @@ function wire() {
 // ---------- DEALS ----------
 RENDER.deals = () => {
   const d = D.deals.find(x => x.id === state.deal);
+  if (d.marquee) return marqueeDeal(d);
   const sc = Object.entries(d.score).map(([k, v]) => `<div class="score"><span>${{ team: "Team", market: "Market", traction: "Traction", terms: "Terms", fit: "Your edge" }[k]}</span><div class="b"><i style="width:${v / 5 * 100}%"></i></div><span class="mono">${v.toFixed(1)}</span></div>`).join("");
   const avg = Object.values(d.score).reduce((a, b) => a + b, 0) / 5;
   $("#v-deals").innerHTML = `
-  <div class="row" style="margin-bottom:14px">${D.deals.map(x => `<button class="chip ${x.id === d.id ? "on" : ""}" style="${x.id === d.id ? "border-color:var(--accent);color:var(--accent);font-weight:600" : ""}" data-pick="${x.id}">${x.name}</button>`).join("")}<span class="tag sim">Simulated companies</span></div>
+  ${dealPicker(d)}
   <div class="grid g-side">
     <div class="grid" style="align-content:start">
       <div class="card"><div class="row between"><div><h2>${d.name}</h2><div class="muted">${d.stage} · ${d.sector} · ${d.lead}</div></div><span class="tag live">Score ${avg.toFixed(1)} / 5</span></div>
@@ -165,6 +166,72 @@ RENDER.deals = () => {
   if (window.Chart) new Chart($("#compChart"), { type: "bar", data: { labels: d.comps.map(c => c.n), datasets: [{ data: d.comps.map(c => c.m), backgroundColor: d.comps.map((c, i) => i === 2 ? getCss("--accent") : getCss("--line")), borderRadius: 4 }] },
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.raw + "x ARR" } } }, scales: { x: { grid: { color: getCss("--line") }, ticks: { color: getCss("--ink-3"), callback: v => v + "x" } }, y: { grid: { display: false }, ticks: { color: getCss("--ink-2") } } } } });
 };
+
+function dealPicker(d) {
+  const b = x => `<button class="chip ${x.id === d.id ? "on" : ""}" style="${x.id === d.id ? "border-color:var(--accent);color:var(--accent);font-weight:600" : ""}" data-pick="${x.id}">${x.name}</button>`;
+  return `<div class="row" style="margin-bottom:8px">${D.deals.filter(x => !x.marquee).map(b).join("")}<span class="tag sim">Simulated companies</span></div>
+  <div class="row" style="margin-bottom:14px">${D.deals.filter(x => x.marquee).map(b).join("")}<span class="tag live">Marquee · real companies, cited facts</span><span class="tag sim">Allocations simulated</span></div>`;
+}
+function marqueeDeal(d) {
+  const sc = Object.entries(d.score).map(([k, v]) => `<div class="score"><span>${{ team: "Team", market: "Market", traction: "Traction", terms: "Terms", fit: "Your edge" }[k]}</span><div class="b"><i style="width:${v / 5 * 100}%"></i></div><span class="mono">${v.toFixed(1)}</span></div>`).join("");
+  const avg = Object.values(d.score).reduce((a, b) => a + b, 0) / 5;
+  const qs = [...d.faq.map(f => f.q), `What are the terms of ${d.name}?`, `Bear case for ${d.name}`, `Compare ${d.name} to its competitors`, `Explain ${d.name} like I'm a CFO`];
+  $("#v-deals").innerHTML = `${dealPicker(d)}
+  <div class="grid g-side">
+    <div class="grid" style="align-content:start">
+      <div class="card"><div class="row between"><div><h2>${d.name}</h2><div class="muted">${d.stage} · ${d.sector} · ${d.lead}</div></div><span class="tag live">Score ${avg.toFixed(1)} / 5 <span style="opacity:.7">(simulated)</span></span></div>
+        <p style="margin:12px 0">${d.thesis}</p>
+        <div class="note"><b>Why your seat matters:</b> ${d.whyYou}</div>
+        <div class="grid g2" style="margin-top:14px">
+          <div><h3>Key terms <span class="tag sim">Simulated terms</span></h3><div class="terms">
+            <div><span>Instrument</span>${d.instrument}</div><div><span>${d.postLabel}</span><b class="mono">${usdK(d.post)}</b></div>
+            <div><span>Preference</span>${d.pref}</div><div><span>Pro rata</span>${d.proRata ? "Yes" : "No"}</div>
+            <div><span>Carry / mgmt fee</span>${pct(d.carry, 0)} / ${d.mgmt ? pct(d.mgmt) : "none"}</div><div><span>SPV fee (one-time)</span>${usd(d.spvFee)} (${pct(d.spvFee / d.raise)} of raise)</div>
+            <div><span>Minimum</span>${usd(d.minimum)}</div><div><span>Closes</span>${fmtDate(new Date(d.closes + "T12:00"))}</div></div>
+            <p class="src" style="margin-top:8px">${d.priceNote}</p></div>
+          <div><h3>Scorecard</h3>${sc}</div>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="card"><h3>Public record <span class="tag live">Sourced</span></h3><div class="facts">${d.facts.map(f => `<div><span>${f[0]}</span><div>${f[1]}</div><div class="src">${S(f[2])}</div></div>`).join("")}</div>
+          <h3 style="margin-top:14px">Valuation path ($B)</h3><div class="chartbox" style="height:160px"><canvas id="pathChart"></canvas></div></div>
+        <div class="card"><h3>Risks we found</h3><ul style="padding-left:18px;font-size:14px">${d.risks.map(r => `<li style="margin:6px 0">${r}</li>`).join("")}</ul>
+          <p class="src">Sources: ${d.riskSrc.map(S).join(", ")}</p>
+          <h3 style="margin-top:14px">Ask this deal</h3><div class="chips">${qs.map(q => `<button class="chip" data-q="${q}">${q}</button>`).join("")}</div></div>
+      </div>
+      <div class="card"><h3>Investment memo <span class="row"><span class="tag">MEMO-${d.id.toUpperCase()}-1</span><span class="tag sim">Analysis, not advice</span></span></h3>
+        <div class="memo">${d.memo.map(m => `<div><h4>${m[0]}</h4><p>${m[1]}</p></div>`).join("")}</div></div>
+    </div>
+    <div class="grid" style="align-content:start">
+      <div class="card"><h3>What you'd actually take home <span class="tag">Visible math</span></h3>
+        <label class="f">Investment: <b id="amtL"></b></label><input type="range" id="amt" min="${d.minimum}" max="250000" step="5000" value="50000">
+        <label class="f">Multiple on your entry price: <b id="mulL"></b></label><input type="range" id="mul" min="0" max="5" step="0.1" value="1.5">
+        <label class="f">Years to exit: <b id="yrL"></b></label><input type="range" id="yr" min="1" max="8" step="1" value="2">
+        <div class="grid g2" style="margin:12px 0"><div class="kpi"><div class="l">Net to you</div><div class="v" id="netV"></div></div><div class="kpi"><div class="l">Net multiple / IRR</div><div class="v" id="moicV" style="font-size:20px"></div></div></div>
+        <div class="math" id="math"></div>
+        <div class="row" style="margin-top:12px"><button class="btn" id="commitBtn">Commit to ${d.name}</button><button class="btn ghost" id="passBtn">Pass, with a reason</button></div>
+        <p class="src" style="margin-top:8px">Illustrative allocation. Inside Round is not affiliated with ${d.name}. Fee benchmarks: ${S("sydecar")}, ${S("angellist")}.</p>
+      </div>
+      <div class="card"><h3>Allocation <span class="tag sim">Simulated</span></h3><div class="prog"><i style="width:${d.committed / d.allocation * 100}%"></i></div>
+        <div class="row between muted"><span>${usd(d.committed)} committed</span><span>${usd(d.allocation - d.committed)} left</span></div>
+        <p class="muted" style="margin-top:8px">${Math.round(d.committed / 52000)} corporate investors in so far (simulated). Investor cap check: under 250 holders and $12M qualifying-fund limit (${S("qvcf")}).</p></div>
+    </div>
+  </div>`;
+  document.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { state.deal = b.dataset.pick; RENDER.deals(); });
+  const calc = () => {
+    const a = +$("#amt").value, m = +$("#mul").value, y = +$("#yr").value, o = netOutcome(a, m, y, d);
+    $("#amtL").textContent = usd(a); $("#mulL").textContent = m.toFixed(1) + "x"; $("#yrL").textContent = y;
+    $("#netV").textContent = usd(o.net); $("#netV").className = "v " + (o.net >= a ? "pos" : "neg");
+    $("#moicV").textContent = o.moic.toFixed(2) + "x / " + (o.moic > 0 ? pct(o.irr) : "−100%");
+    $("#math").textContent = `SPV fee share  ${usd(a)} × ${pct(o.feePct, 2)} = ${usd(o.fee)}\nInvested       ${usd(a)} − ${usd(o.fee)} = ${usd(o.invested)}\nGross exit     ${usd(o.invested)} × ${m.toFixed(1)}x = ${usd(o.gross)}\nProfit         ${usd(o.gross)} − ${usd(a)} = ${usd(o.profit)}\nCarry          ${usd(o.profit)} × ${pct(d.carry, 0)} = ${usd(o.carry)}\nNet to you     ${usd(o.gross)} − ${usd(o.carry)} = ${usd(o.net)}\nIRR            ${o.moic.toFixed(2)}^(1/${y}) − 1 = ${o.moic > 0 ? pct(o.irr) : "n/a"}`;
+  };
+  ["amt", "mul", "yr"].forEach(i => $("#" + i).oninput = calc); calc();
+  $("#commitBtn").onclick = () => commitFlow(d, +$("#amt").value);
+  $("#passBtn").onclick = () => { addXP(30, "Logged a pass reason. Good discipline"); };
+  wire();
+  if (window.Chart) new Chart($("#pathChart"), { type: "line", data: { labels: d.path.l, datasets: [{ data: d.path.v, borderColor: getCss("--accent"), backgroundColor: getCss("--accent"), borderWidth: 2, pointRadius: 4, tension: 0, fill: false }] },
+    options: { maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => "$" + c.raw.toLocaleString() + "B" } } }, scales: { x: { grid: { display: false }, ticks: { color: getCss("--ink-3"), font: { size: 10 } } }, y: { beginAtZero: true, grid: { color: getCss("--line") }, ticks: { color: getCss("--ink-3"), callback: v => "$" + v + "B" } } } } });
+}
 const getCss = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
 function commitFlow(d, amt) {
@@ -223,12 +290,22 @@ RENDER.portfolio = () => {
 const EXPERT_NAME = { deal_analyst: "Deal analyst", investor_relations: "Investor relations", bookkeeping: "Bookkeeping & reporting", compliance: "Compliance", fund_admin: "Fund administration", legal_docs: "Legal & documents" };
 function findCo(text) {
   const t = text.toLowerCase();
+  if (t.includes("spcx")) return D.deals.find(d => d.id === "spx");
   return D.deals.find(d => t.includes(d.name.toLowerCase().split(" ")[0])) || D.holdings.find(h => t.includes(h.name.toLowerCase().split(" ")[0])) || null;
 }
 function answer(intent, text) {
   const co = findCo(text), deal = (co && co.thesis) ? co : D.deals.find(x => x.id === state.deal), hold = co && co.invested ? co : null;
   const p = portfolio(), tools = [];
   let a;
+  const mq = D.deals.filter(x => x.marquee).find(x => x.faq.some(f => f.q.toLowerCase() === text.trim().toLowerCase()));
+  if (mq) { const f = mq.faq.find(f => f.q.toLowerCase() === text.trim().toLowerCase()); return { a: f.a + `\nSources: ${mq.facts.map(x => x[2]).filter((v, i, s) => s.indexOf(v) === i).map(S).join(", ")} [doc:MEMO-${mq.id.toUpperCase()}-1]`, tools: f.tools }; }
+  if (deal.marquee && ["deal_risk", "deal_compare", "company_explain"].includes(intent)) {
+    const srcs = `\nSources: ${deal.facts.map(x => x[2]).filter((v, i, s) => s.indexOf(v) === i).map(S).join(", ")}`;
+    if (intent === "deal_risk") { a = `Top risks for ${deal.name}: ${deal.risks.join("; ")}. ${deal.memo[2][1]}` + srcs + ` [doc:MEMO-${deal.id.toUpperCase()}-4]`; tools.push("memo.risks", "news.query"); }
+    if (intent === "deal_compare") { a = deal.ask.compare + srcs + ` [doc:COMPS-${deal.id.toUpperCase()}]`; tools.push("comps.public", "valuation.path"); }
+    if (intent === "company_explain") { a = `${deal.name} in plain terms: ${deal.ask.explain} ${deal.whyYou}` + srcs + ` [doc:MEMO-${deal.id.toUpperCase()}-1]`; tools.push("memo.summary"); }
+    return { a, tools };
+  }
   switch (intent) {
     case "deal_terms": a = `${deal.name}: ${deal.instrument} at ${usdK(deal.post)} post-money, ${deal.pref}, pro rata ${deal.proRata ? "included" : "not included"}. Carry ${pct(deal.carry, 0)}, no management fee, one-time SPV fee ${usd(deal.spvFee)} (${pct(deal.spvFee / deal.raise)} of the raise). [doc:TS-${deal.id.toUpperCase()}-1]`; tools.push("termsheet.lookup"); break;
     case "deal_risk": a = `Top risks for ${deal.name}: ${deal.risks.join("; ")}. Runway is ${deal.runwayMo} months at $${deal.burn}M monthly burn. [doc:MEMO-${deal.id.toUpperCase()}-4]`; tools.push("memo.risks", "runway.calc"); break;
@@ -433,8 +510,8 @@ RENDER.research = () => {
 };
 
 // ---------- boot ----------
-const fromHash = () => { const v = location.hash.slice(1); return VIEWS.some(x => x[0] === v) ? v : null; };
+const fromHash = () => { const [v, id] = location.hash.slice(1).split("/"); if (id && D.deals.some(d => d.id === id)) state.deal = id; return VIEWS.some(x => x[0] === v) ? v : null; };
 nav(); go(fromHash() || "today");
-window.addEventListener("hashchange", () => { const v = fromHash(); if (v && v !== state.view) go(v); });
+window.addEventListener("hashchange", () => { const prev = state.deal, v = fromHash(); if (v && (v !== state.view || state.deal !== prev)) go(v); });
 IRMoE.load("moe-weights.json").then(() => { if (state.view === "model") RENDER.model(); }).catch(e => console.error(e));
 })();

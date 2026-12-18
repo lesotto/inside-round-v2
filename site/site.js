@@ -302,6 +302,69 @@ function valPath(p) {
 }
 showStory(0);
 
+
+/* ---------- USE CASES (public facts, illustrative member positions) ---------- */
+const CASES = [
+  { n: "SpaceX", img: "assets/case-space.jpg", tag: "Public since June 2026 · Launch, Starlink, xAI",
+    h: "Entered at $1T.<br><span class=\"mute\">Listed at $1.77T.</span>",
+    d: "SpaceX merged with xAI in February 2026 at a combined $1 trillion valuation. On June 11 it priced the largest IPO on record at $135 a share, raising $75 billion at a $1.77 trillion valuation; shares closed the first day at $160.95, about $2.1 trillion.",
+    kv: [["$1T", "Illustrative entry · Feb 2026"], ["1.77x", "Gross at IPO price"], ["6 mo", "Pre-IPO lock-up, staggered"]],
+    steps: [["Review", "Secondary block in a single-asset vehicle. Ask explains transfer limits, fees and lock-up terms."], ["Commit", "Accreditation check, subscription e-sign and wire in one flow."], ["Track", "Feed follows the S-1, pricing day and the lock-up calendar."], ["Exit", "After lock-up the vehicle sells or distributes shares in kind; the K-1 is generated automatically."]],
+    edge: "Members in aerospace, satellite telecom and defense supply chains can pressure-test launch cadence and Starlink unit economics.",
+    lesson: "<b>What to watch:</b> the debut rally put SpaceX at about 118 times sales, and Morningstar estimated fair value near $780 billion.",
+    path: [1000, 1000, 1770, 2100], lab: ["$1.0T", "$2.1T"],
+    src: [["Reuters, IPO pricing", "https://www.reuters.com/world/musks-spacex-prices-record-75-billion-ipo-135-share-2026-06-11"], ["SpaceX, IPO closing", "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/"], ["Reuters, debut and valuation", "https://www.reuters.com/legal/transactional/after-record-ipo-musks-spacex-faces-next-test-market-debut-2026-06-12/"], ["xAI merger and lock-up terms", "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"]] },
+  { n: "Anthropic", img: "assets/case-lab.jpg", tag: "Public since November 2026 · Claude",
+    h: "Series G to<br><span class=\"mute\">first trading day.</span>",
+    d: "Anthropic raised $30 billion at a $380 billion post-money valuation in February 2026, then $65 billion at $965 billion in May. It listed on Nasdaq on November 19, raising $81.3 billion and debuting at about $2 trillion.",
+    kv: [["$380B", "Illustrative entry · Series G"], ["5.3x", "Gross at debut value"], ["9 mo", "Entry to listing"]],
+    steps: [["Review", "Allocation in the Series G through a single-deal vehicle, with the memo, risks and terms in the deal room."], ["Commit", "Members choose a check size; the cap table and side letters are drafted automatically."], ["Track", "Series H mark, IPO filing and roadshow news land in the daily feed."], ["Exit", "Shares are held through lock-up, then sold or distributed on a member vote."]],
+    edge: "Members who run software, coding and security teams already buy Claude; their own usage data informs conviction.",
+    lesson: "<b>What we learned:</b> valuation guidance swung from about $2 trillion to $1.1–1.2 trillion during the roadshow before the shares priced above range. Size positions for that volatility.",
+    path: [380, 380, 965, 2000], lab: ["$380B", "$2.0T"],
+    src: [["Anthropic, Series G", "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"], ["Anthropic, Series H", "https://www.anthropic.com/news/series-h"], ["Reuters, IPO debut", "https://www.reuters.com/technology/anthropics-path-ai-startup-industry-defining-ipo-2026-09-28/"]] },
+  { n: "Cohere", img: "assets/case-enterprise.jpg", tag: "Private · Enterprise and sovereign AI",
+    h: "The enterprise<br><span class=\"mute\">AI specialist.</span>",
+    d: "Cohere raised $500 million at a $6.8 billion valuation in August 2025. On October 29, 2026 it announced the first close of a Series E targeting up to C$7 billion, which it says would value it at C$35.7 billion. Bloomberg put the value before the new money at $20.5 billion.",
+    kv: [["$6.8B", "Illustrative entry · Aug 2025"], ["3.0x", "Gross mark at $20.5B"], ["Private", "Exit path open"]],
+    steps: [["Review", "Members with regulated-industry roles get first look; Ask compares Cohere with other model vendors."], ["Commit", "Conflict screen runs first for members whose employers are Cohere customers."], ["Track", "Feed follows the Series E closes, acquisitions and government contracts."], ["Exit", "Tender offers and secondary sales are routed to the members' own desk."]],
+    edge: "Bank, insurer, telecom and public-sector technology leaders evaluate private-deployment AI for a living and can judge the sovereign AI pitch better than generalists.",
+    lesson: "<b>What we watch:</b> the Series E is not fully closed. Inside Round marks at the $20.5 billion pre-money figure, not the larger number that assumes the full raise.",
+    path: [6.8, 6.8, 20.5], lab: ["$6.8B", "$20.5B"],
+    src: [["Cohere, August 2025 round", "https://cohere.com/blog/august-2025-funding-round"], ["Bloomberg, Series E", "https://www.bloomberg.com/news/articles/2026-10-29/canada-nvidia-back-cohere-in-round-at-over-20-billion-value"], ["Cohere, Series E announcement", "https://www.morningstar.com/news/pr-newswire/20261029to84720/cohere-announces-series-e-fundraise-targeting-cad-7-billion-to-meet-surging-global-demand-for-secure-sovereign-ai"]] },
+  { n: "OpenAI", img: "assets/case-compute.jpg", tag: "Private · ChatGPT",
+    h: "A trillion-dollar mark,<br><span class=\"mute\">half filled.</span>",
+    d: "OpenAI closed $122 billion at an $852 billion post-money valuation in March 2026. In November it closed about $11 billion of a new round at $1.25 trillion, down from an earlier $1.4–1.5 trillion target. Fortune reported on December 16 that the round remains unfilled.",
+    kv: [["$852B", "Illustrative entry · Mar 2026"], ["1.47x", "Gross mark at $1.25T"], ["Private", "Exit via tender or IPO"]],
+    steps: [["Review", "Ask lays out the structure, the investor rights and how the latest round was priced."], ["Commit", "Minimums, fees and transfer approvals are shown before a member signs."], ["Track", "The feed flags the gap between the headline mark and how much of the round has closed."], ["Exit", "Members are alerted to tender windows and to any IPO filing."]],
+    edge: "Members who manage enterprise AI budgets can compare ChatGPT Enterprise adoption and spend across their own companies.",
+    lesson: "<b>What we watch:</b> a partly filled round is a soft mark. Inside Round would show the headline value next to a haircut value and flag the difference in the daily feed.",
+    path: [852, 852, 1250], lab: ["$852B", "$1.25T"],
+    src: [["OpenAI, March 2026 round", "https://openai.com/index/accelerating-the-next-phase-ai/"], ["Reuters, $1.25T round", "https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/"], ["Fortune, round unfilled", "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo"]] },
+];
+$("#caseTabs").innerHTML = CASES.map((c, i) => `<button role="tab" data-i="${i}" class="${i ? "" : "on"}">${c.n}</button>`).join("");
+$$("#caseTabs button").forEach(b => b.onclick = () => showCase(+b.dataset.i));
+function casePath(p, lab) {
+  const w = 500, h = 70, mx = Math.max(...p), sx = i => 6 + i / (p.length - 1) * (w - 12), sy = v => h - 10 - v / mx * (h - 24);
+  let d = ""; p.forEach((v, i) => { d += (i ? "H" + sx(i) + "V" : "M" + sx(i) + ",") + sy(v); });
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><path d="${d}" fill="none" stroke="${GC()}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>${p.map((v, i) => `<circle cx="${sx(i)}" cy="${sy(v)}" r="2.5" fill="${GC()}"/>`).join("")}<text x="6" y="${h - 1}" font-family="Geist Mono" font-size="10" fill="rgba(${FGR()},.45)">ENTRY ${lab[0]}</text><text x="${w - 6}" y="${h - 1}" text-anchor="end" font-family="Geist Mono" font-size="10" fill="rgba(${FGR()},.45)">LATEST ${lab[1]}</text></svg>`;
+}
+function showCase(i) {
+  const c = CASES[i];
+  $$("#caseTabs button").forEach(b => b.classList.toggle("on", +b.dataset.i === i));
+  $("#case").innerHTML = `<div class="story-img"><img src="${c.img}" alt="${c.n} use case — cinematic still"><span class="cap2">${c.n} · public figures · illustrative position</span></div>
+  <div class="story-txt"><span class="tag">${c.tag}</span><h3>${c.h}</h3><p class="d">${c.d}</p>
+  <div class="kv">${c.kv.map(k => `<div><b class="num">${k[0]}</b><span>${k[1]}</span></div>`).join("")}</div>
+  <ol class="case-steps">${c.steps.map(s => `<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join("")}</ol>
+  <p class="edge">${c.edge}<span>Member edge · illustrative</span></p>
+  <div class="mini-line" aria-label="Valuation path">${casePath(c.path, c.lab)}</div>
+  <p class="lesson">${c.lesson}</p>
+  <p class="case-src">Sources: ${c.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" · ")}</p></div>`;
+  const img = $("#case img"); const on = () => requestAnimationFrame(() => img.classList.add("in"));
+  if (img.complete) on(); else img.onload = on;
+}
+showCase(0);
+
 /* ---------- GROWTH ---------- */
 const sl = { mem: $("#sMem"), chk: $("#sChk"), freq: $("#sFreq"), fee: $("#sFee") };
 function paint(r) { const p = (r.value - r.min) / (r.max - r.min) * 100; r.style.setProperty("--p", p + "%"); }

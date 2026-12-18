@@ -436,3 +436,15 @@ html[data-theme=light] .mc.on{background:#FFFFFF;border-color:#34A824}
 html[data-theme=light] .ind-tabs button.on{border-color:#34A824;color:#1D1D1F}
 html[data-theme=light] .tam-c a:hover,html[data-theme=light] .foot-row a:hover{color:#34A824;border-color:#34A824}
 html[data-theme=light] .brand-dot,html[data-theme=light] .dot{box-shadow:none}
+
+/* Use cases */
+.case .story-img{min-height:560px}
+.case-steps{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;counter-reset:cs}
+.case-steps li{counter-increment:cs;font-size:13.5px;color:var(--fg-3);line-height:1.45}
+.case-steps b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg);font-weight:500;margin-bottom:4px}
+.case-steps b::before{content:"0" counter(cs) " ";color:var(--g-text)}
+.case-src{margin-top:14px;font-size:12px;color:var(--fg-4);line-height:1.6}
+.case-src a{color:var(--fg-3);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.case-src a:hover{color:var(--g-text)}
+.case-disc{margin-top:36px;max-width:60rem;font-size:12.5px;color:var(--fg-4);line-height:1.6}
+@media (max-width:700px){.case-steps{grid-template-columns:1fr}.case .story-img{min-height:300px}}

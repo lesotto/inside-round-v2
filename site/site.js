@@ -64,7 +64,7 @@ window.addEventListener("keydown", e => { if (e.key === "Escape") { setMenu(fals
 /* ---------- theme ---------- */
 $("#themeBtn").addEventListener("click", () => {
   const d = document.documentElement, t = d.dataset.theme === "light" ? "dark" : "light";
-  d.dataset.theme = t; try { localStorage.setItem("ir-theme-" + (d.dataset.default || "dark"), t); } catch (e) {}
+  d.dataset.theme = t; try { const u = new URL(location.href); u.searchParams.set("theme", t); history.replaceState(null, "", u); } catch (e) {}
   if (metricsDrawn) updateMetric();
   if (typeof showStory === "function") showStory(storyI);
   if (typeof renderPills === "function" && metricsDrawn) renderPills(), updateMetric();
